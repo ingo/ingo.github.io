@@ -295,6 +295,7 @@ def build_category_page(file):
         extra_args=[
             "--metadata-file", "config.yaml",
             "--metadata", "title=dummy",
+            "--metadata", "search=true",
             "--metadata", f"updatedtime={datetime.now().strftime('%Y-%m-%d')}",
             "--metadata-file", str(file),
             "--template", "_templates/category.template.html"
@@ -314,6 +315,7 @@ pandoc_convert(
     extra_args=[
         "--metadata-file", "config.yaml",
         "--metadata", "title=dummy",
+        "--metadata", "search=true",
         "--metadata", f"updatedtime={datetime.now().strftime('%Y-%m-%d')}",
         "--metadata-file", "_temp/index_filtered.json",
         "--template", "_templates/index.template.html"
@@ -328,6 +330,7 @@ pandoc_convert(
     extra_args=[
         "--metadata-file", "config.yaml",
         "--metadata", "title=dummy",
+        "--metadata", "search=true",
         "--metadata", f"updatedtime={datetime.now().strftime('%Y-%m-%d')}",
         "--metadata-file", "_temp/index.json",
         "--template", "_templates/index.template.all.html"

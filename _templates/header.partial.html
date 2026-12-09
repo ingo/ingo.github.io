@@ -1,0 +1,40 @@
+<header id="masthead" class="site-header u-header-background u-content-bottom-spacing" role="banner">
+    <div class="u-header-sides-spacing">
+        <div class="o-wrapper u-container-width c-navbar__wrapper">
+            <div class="c-navbar c-navbar--dropdown u-header-height">
+                <input class="c-navbar__checkbox" id="menu-toggle" type="checkbox">
+                <label class="c-navbar__label u-header-sides-spacing" for="menu-toggle">
+                    <span class="c-navbar__label-icon"><span class="c-burger c-burger--fade">
+                            <b class="c-burger__slice c-burger__slice--top"></b>
+                            <b class="c-burger__slice c-burger__slice--middle"></b>
+                            <b class="c-burger__slice c-burger__slice--bottom"></b>
+                        </span>
+                    </span>
+                    <span class="c-navbar__label-text screen-reader-text">Menu</span>
+                </label>
+                <div class="c-navbar__content u-header-background">
+                    <div class="c-navbar__zone c-navbar__zone--left u-justify-end"></div>
+                    <div class="c-navbar__zone c-navbar__zone--middle">
+                        <div class="header nav">
+                            <div class="c-branding">
+                                ${branding.partial.html()}
+                            </div>
+                        </div>
+                    </div>
+                    ${navigation.partial.html()}
+                </div>
+                <div class="c-branding c-branding--mobile">
+                    ${branding.partial.html()}
+                </div>
+                <div class="site-header-mobile u-container-sides-spacing"></div>
+            </div>
+        </div>
+    </div>
+$if(search)$
+    <aside class="search">
+        <input type="text" placeholder="$strings.search_placeholder$" id="search_input" disabled>
+        <div class="results" id="search_output"></div>
+        <script src="assets/search.js"></script>
+    </aside>
+$endif$
+</header>

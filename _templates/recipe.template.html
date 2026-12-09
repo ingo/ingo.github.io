@@ -1,14 +1,10 @@
 <!DOCTYPE html>
-<html lang="$lang$">
+<html lang="$lang$" class="is-ready is-loaded fade-in">
 
 <head>
     ${head.partial.html()}
+    <script src="assets/title-wrap.js" defer></script>
     <title>$title$$if(index_title)$ - $index_title$$endif$</title>
-    <script type="text/javascript" id="jetpack-recipes-js-js-extra">
-        /* <![CDATA[ */
-        var jetpack_recipes_vars = { "pageTitle": "$title$ | ", "loadCSS": "\/assets\/wp-content\/plugins\/jetpack\/modules\/shortcodes\/css\/recipes-print.min.css" };
-        /* ]]> */
-    </script>
     <style type="text/css">
         .sub-title {
             margin-bottom:20px !important; 
@@ -18,91 +14,14 @@
 
 <body
     class="post-template-default single single-post postid-307 single-format-standard assets/wp-custom-logo u-content-background singular $if(landscape)$ entry-image--landscape $else$ entry-image--portrait $endif$ u-site-header-sticky u-footer-layout-stacked u-underlined-links site-title-hidden u-full-width-header u-site-header-full-width u-buttons-1 customify"
-    data-parallax data-ajaxloading>
+   >
 
     <div id="barba-wrapper" class="site u-wrap-text u-header-height-padding-top u-border-width">
         <a class="skip-link screen-reader-text" href="#content">Skip to content</a>
 
 
 
-        <header id="masthead" class="site-header u-header-background u-content-bottom-spacing" role="banner">
-            <div class="u-header-sides-spacing">
-                <div class="o-wrapper  u-container-width  c-navbar__wrapper">
-
-
-                    <div class="c-navbar  c-navbar--dropdown  u-header-height">
-                        <input class="c-navbar__checkbox" id="menu-toggle" type="checkbox">
-                        <label class="c-navbar__label u-header-sides-spacing" for="menu-toggle">
-                            <span class="c-navbar__label-icon"><span class="c-burger c-burger--fade">
-                                    <b class="c-burger__slice c-burger__slice--top"></b>
-                                    <b class="c-burger__slice c-burger__slice--middle"></b>
-                                    <b class="c-burger__slice c-burger__slice--bottom"></b>
-                                </span>
-                            </span>
-                            <span class="c-navbar__label-text screen-reader-text">Menu</span>
-                        </label><!-- .c-navbar__label -->
-
-
-
-                        <div class="c-navbar__content  u-header-background">
-
-
-                            <div class="c-navbar__zone c-navbar__zone--left">
-                                <div class="header nav">
-
-                                    <div class="c-branding">
-
-
-                                        <div class="c-logo">
-                                            <div class="c-logo__default">
-                                                <a href="index.html" class="custom-logo-link" rel="home"><img
-                                                        width="1087" height="290" src="assets/images/tablem-logo2x.png"
-                                                        class="custom-logo" alt="Table M" decoding="async"
-                                                        srcset="assets/images/tablem-logo2x-800x213.png 800w"
-                                                        sizes="(max-width: 1087px) 100vw, 1087px"
-                                                        data-attachment-id="1764" data-permalink="assets/tablem-logo2x/"
-                                                        data-orig-file="assets/images/tablem-logo2x.png"
-                                                        data-orig-size="1087,290" data-comments-opened="1"
-                                                        data-image-meta="{&quot;aperture&quot;:&quot;0&quot;,&quot;credit&quot;:&quot;&quot;,&quot;camera&quot;:&quot;&quot;,&quot;caption&quot;:&quot;&quot;,&quot;created_timestamp&quot;:&quot;0&quot;,&quot;copyright&quot;:&quot;&quot;,&quot;focal_length&quot;:&quot;0&quot;,&quot;iso&quot;:&quot;0&quot;,&quot;shutter_speed&quot;:&quot;0&quot;,&quot;title&quot;:&quot;&quot;,&quot;orientation&quot;:&quot;0&quot;}"
-                                                        data-image-title="assets/images/tablem-logo2x"
-                                                        data-image-description="" data-image-caption=""
-                                                        data-medium-file="assets/images/tablem-logo2x-300x80.png"
-                                                        data-large-file="assets/images/tablem-logo2x-1024x273.png"></a>
-                                            </div>
-
-                                        </div>
-
-
-                                        <a href="/" rel="home">
-                                            <p class="site-title">Table M</p>
-                                        </a>
-
-                                        <p class="site-description site-description-text">FOOD x PHOTOGRAPHY</p>
-
-                                    </div>
-                                    <!-- .c-branding -->
-
-                                </div>
-                            </div>
-                            <!-- .c-navbar__zone -->
-
-
-                            <div class="c-navbar__zone c-navbar__zone--middle">
-                            </div>
-                            ${navigation.partial.html()}
-                        </div>
-                        <!-- .c-navbar__content -->
-
-
-                    </div>
-                    <!-- .c-navbar -->
-
-
-                </div>
-                <!-- .o-wrapper  .u-container-width -->
-            </div>
-            <!-- .u-header-sides-spacing -->
-        </header><!-- #masthead .site-header -->
+        ${header.partial.html()}<!-- #masthead .site-header -->
 
 
 
@@ -261,7 +180,7 @@
                                                     $endif$
                                                     <p></p>
                                                     <ul class="jetpack-recipe-meta">
-                                                        <li class="jetpack-recipe-print"><a href="#">Print</a></li>
+                                                        <li class="jetpack-recipe-print"><a href="#" onclick="window.print();return false">Print</a></li>
                                                     </ul>                                                    
                                                 </div>
 
@@ -419,7 +338,7 @@
                                                 $endif$
                                                 <p></p>
                                                 <ul class="jetpack-recipe-meta">
-                                                    <li class="jetpack-recipe-print"><a href="#">Print</a></li>
+                                                    <li class="jetpack-recipe-print"><a href="#" onclick="window.print();return false">Print</a></li>
                                                 </ul>                                                
                                             </div>
 
