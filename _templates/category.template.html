@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="$lang$" class="is-ready is-loaded fade-in">
+<html lang="$lang$">
 <head>
     ${head.partial.html()}
     <title>$category$$if(index_title)$ – $index_title$$endif$</title>
@@ -7,25 +7,25 @@
 <body>
     <main>
 
-        <div id="barba-wrapper" class="site u-wrap-text u-header-height-padding-top u-border-width">
+        <div class="site">
     
         ${header.partial.html()}
         <!-- #masthead .site-header -->
     
-        <div id="content" class="site-content barba-container u-content-background">
-            <div id="primary" class="content-area">
-                <div class="u-blog-sides-spacing">
-                    <div class="o-wrapper u-blog-grid-width">
-                        <div id="main" class="site-main u-content-top-spacing u-content-bottom-spacing" role="main">
-                            <div class="o-layout o-layout--blog">
-                                <div class="o-layout__main">
-                                    <h2 class="entry-title  u-page-title-color  h2">
-                                        <span class="archive-title__pre-title">Category: </span><span>${category}</span>
+        <div id="content" class="site-content page-bg">
+            <div id="primary">
+                <div class="gutter-wide">
+                    <div class="container">
+                        <div id="main" class="site-main" role="main">
+                            <div class="layout">
+                                <div class="layout__main">
+                                    <h2 class="recipe-title h2">
+                                        <span>Category: </span><span>${category}</span>
                                     </h2>
                                     ${if(featured_recipes)}
                                     <h3 class="h3" style="margin-top: 2rem; margin-bottom: 1rem;">Featured Recipes</h3>
                                     <div id="featured-posts-container"
-                                        class="c-gallery c-gallery--blog aspect-ratio-square c-gallery--regular c-gallery--cropped o-grid o-grid--3col-@desk o-grid--3col-@lap o-grid--3col-@small c-gallery--title-regular c-gallery--title-left">
+                                        class="cards grid grid-3-lg grid-3-md grid-3-sm">
                                             ${for(featured_recipes)}
                                                 ${it:recipe_list_item.partial.html()}
                                             ${endfor}
@@ -36,7 +36,7 @@
                                     <h3 class="h3" style="margin-top: 3rem; margin-bottom: 1rem;">All Recipes</h3>
                                     ${endif}
                                     <div id="posts-container"
-                                        class="c-gallery c-gallery--blog aspect-ratio-square c-gallery--regular c-gallery--cropped o-grid o-grid--3col-@desk o-grid--3col-@lap o-grid--3col-@small c-gallery--title-regular c-gallery--title-left">
+                                        class="cards grid grid-3-lg grid-3-md grid-3-sm">
                                             ${for(recipes)}
                                                 ${it:recipe_list_item.partial.html()}
                                             ${endfor}
@@ -50,11 +50,6 @@
             </div>
     
             ${footer.partial.html()}
-    
-            <span class="u-hidden  js-menu-mobile-label">Menu</span>
-    
-            <div class="c-border"></div>
-    
     
         </div>
         <!-- .barba-container -->

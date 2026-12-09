@@ -1,7 +1,7 @@
 // Navigation behaviour: the mobile menu toggle and sub-menus.
 (function () {
   var toggle = document.getElementById('menu-toggle');
-  var parents = document.querySelectorAll('.menu--primary .menu-item-has-children');
+  var parents = document.querySelectorAll('.menu .has-submenu');
   var isDesktop = function () { return window.matchMedia('(min-width: 62.5em)').matches; };
 
   // Mobile: while the menu is open the page behind it is dimmed and doesn't scroll.
@@ -28,7 +28,7 @@
 
   // Mobile: tapping a parent link that points nowhere ("#") opens or closes its sub-menu.
   document.addEventListener('click', function (e) {
-    var link = e.target.closest('.menu--primary .menu-item-has-children > a');
+    var link = e.target.closest('.menu .has-submenu > a');
     if (!link || isDesktop()) return;
     var href = link.getAttribute('href');
     if (href !== '' && href !== '#') return;

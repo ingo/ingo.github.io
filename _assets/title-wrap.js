@@ -1,8 +1,8 @@
 // On recipes with a portrait photo, keep a long title from running underneath it:
 // if the title overlaps the photo, move its last word onto a new line.
 (function () {
-  var title = document.querySelector('.entry-image--portrait .entry-title');
-  var photo = document.querySelector('.entry-image--portrait .entry-thumbnail');
+  var title = document.querySelector('.recipe--portrait .recipe-title');
+  var photo = document.querySelector('.recipe--portrait .recipe-photo');
   if (!title || !photo) return;
 
   var words = title.textContent.trim().split(' ');
