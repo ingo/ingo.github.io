@@ -1,11 +1,304 @@
-
+/* Site styles. Layout and typography derived from the Julia Lite theme
+   (Pixelgrade, GPL-2.0-or-later); WordPress/Jetpack code removed. */
+:root {
+  --f1: 21px;
+  --f2: 44px;
+  --f3: 32px;
+  --f4: 17.5px;
+  --f5: 24px;
+  --f6: 3;
+  --f7: 14px;
+  --f8: 18px;
+  --f9: 42px;
+  --f10: 7px;
+  --f11: 28px;
+  --f12: -42px;
+  --f13: 13px 19px 15px;
+  --f14: 17px;
+  --f15: 24.9998px;
+  --f16: 250px;
+  --f17: -7px;
+  --f18: 0;
+  --f19: 40px;
+  --f20: 0px;
+  --f21: 60px;
+  --f22: calc(-56px);
+  --f23: -42px;
+  --f24: 56px;
+  --f25: 42px;
+  --f26: 14px;
+  --f27: 56px;
+  --f28: 35px;
+  --f29: 72px;
+  --f30: 112px;
+  --f31: 100px;
+  --f32: 16px;
+  --f33: -56px;
+  --f34: 30px;
+  --f35: 170px;
+  --f36: 10px;
+  --f37: 112px;
+  --f38: 49px;
+  --f39: 15px;
+  --f40: 56px;
+  --f41: -56px;
+  --f42: 10px;
+  --f43: 60px;
+  --f44: 12px;
+  --f45: -112px;
+}
+@media only screen and (max-width: 1360px) {
+  :root {
+    --f1: 16.77903px;
+    --f2: 38.03536px;
+    --f3: 28.32998px;
+    --f4: 14.98954px;
+    --f5: 22.05072px;
+    --f6: 2.99747;
+    --f7: 12.89431px;
+    --f8: 16.88239px;
+    --f9: 32.70073px;
+    --f10: 6.92576px;
+    --f11: 22.17822px;
+    --f12: -32.70073px;
+    --f13: 12.16481px 15.64631px 13.5689px;
+    --f14: 15.98274px;
+    --f15: 19.87562px;
+    --f16: 153.84615px;
+    --f17: -6.92576px;
+    --f18: 0;
+    --f19: 31px;
+    --f20: 0;
+    --f21: 46px;
+    --f22: calc(-43px);
+    --f23: -33px;
+    --f24: 43px;
+    --f25: 33px;
+    --f26: 13.23724px;
+    --f27: 42.87081px;
+    --f28: 27.48466px;
+    --f29: 58.99441px;
+    --f30: 80.35874px;
+    --f31: 101.81818px;
+    --f32: 15.07475px;
+    --f33: -43px;
+    --f34: 24px;
+    --f35: 114.52632px;
+    --f36: 12.89431px;
+    --f37: 80px;
+    --f38: 37.82871px;
+    --f39: 14.15929px;
+    --f40: 42.87081px;
+    --f41: -42.87081px;
+    --f42: 10px;
+    --f43: 60px;
+    --f44: 11.37656px;
+    --f45: -80.35874px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  :root {
+    --f1: 13.97089px;
+    --f2: 33.49481px;
+    --f3: 25.41516px;
+    --f4: 13.109px;
+    --f5: 20.39429px;
+    --f6: 2.99495;
+    --f7: 11.95049px;
+    --f8: 15.89544px;
+    --f9: 26.77291px;
+    --f10: 6.85309px;
+    --f11: 18.36066px;
+    --f12: -26.77291px;
+    --f13: 11.43046px 13.29892px 12.3871px;
+    --f14: 15.08035px;
+    --f15: 16.49472px;
+    --f16: 111.11111px;
+    --f17: -6.85309px;
+    --f18: 0;
+    --f19: 26px;
+    --f20: 0;
+    --f21: 37px;
+    --f22: calc(-35px);
+    --f23: -27px;
+    --f24: 35px;
+    --f25: 27px;
+    --f26: 12.5533px;
+    --f27: 34.72868px;
+    --f28: 22.62626px;
+    --f29: 49.96845px;
+    --f30: 62.65734px;
+    --f31: 80px;
+    --f32: 14.25065px;
+    --f33: -35px;
+    --f34: 20px;
+    --f35: 86.34921px;
+    --f36: 11.95049px;
+    --f37: 63px;
+    --f38: 30.8055px;
+    --f39: 13.40782px;
+    --f40: 36.72868px;
+    --f41: -34.72868px;
+    --f42: 9px;
+    --f43: 60px;
+    --f44: 10.81471px;
+    --f45: -62.65734px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  :root {
+    --f1: 11.96794px;
+    --f2: 29.92272px;
+    --f3: 23.04419px;
+    --f4: 11.64771px;
+    --f5: 18.96933px;
+    --f6: 2.99243;
+    --f7: 11.13541px;
+    --f8: 15.01752px;
+    --f9: 22.66442px;
+    --f10: 6.78192px;
+    --f11: 15.66434px;
+    --f12: -22.66442px;
+    --f13: 10.77972px 11.56399px 11.39466px;
+    --f14: 14.27442px;
+    --f15: 14.09681px;
+    --f16: 86.95652px;
+    --f17: -6.78192px;
+    --f18: 0;
+    --f19: 22px;
+    --f20: 0;
+    --f21: 31px;
+    --f22: calc(-29px);
+    --f23: -23px;
+    --f24: 29px;
+    --f25: 23px;
+    --f26: 11.93657px;
+    --f27: 29.18567px;
+    --f28: 19.22747px;
+    --f29: 43.33789px;
+    --f30: 51.3467px;
+    --f31: 65.88235px;
+    --f32: 13.51199px;
+    --f33: -29px;
+    --f34: 17px;
+    --f35: 69.29936px;
+    --f36: 11.13541px;
+    --f37: 51px;
+    --f38: 25.98177px;
+    --f39: 12.7321px;
+    --f40: 36.18567px;
+    --f41: -29.18567px;
+    --f42: 9px;
+    --f43: 60px;
+    --f44: 10.30574px;
+    --f45: -51.3467px;
+  }
+}
+@media only screen and (max-width: 400px) {
+  :root {
+    --f1: 11.96794px;
+    --f2: 27.03911px;
+    --f3: 21.07784px;
+    --f4: 11.64771px;
+    --f5: 17.7305px;
+    --f6: 2.99243;
+    --f7: 11.13541px;
+    --f8: 14.2315px;
+    --f9: 22.66442px;
+    --f10: 6.78192px;
+    --f11: 15.66434px;
+    --f12: -22.66442px;
+    --f13: 10.77972px 11.56399px 11.39466px;
+    --f14: 13.55026px;
+    --f15: 14.09681px;
+    --f16: 71.42857px;
+    --f17: -6.78192px;
+    --f18: 0;
+    --f19: 22px;
+    --f20: 0;
+    --f21: 31px;
+    --f22: calc(-29px);
+    --f23: -23px;
+    --f24: 29px;
+    --f25: 23px;
+    --f26: 11.37759px;
+    --f27: 29.18567px;
+    --f28: 19.22747px;
+    --f29: 38.26087px;
+    --f30: 51.3467px;
+    --f31: 56px;
+    --f32: 12.84613px;
+    --f33: -29px;
+    --f34: 17px;
+    --f35: 69.29936px;
+    --f36: 11.13541px;
+    --f37: 51px;
+    --f38: 25.98177px;
+    --f39: 12.12121px;
+    --f40: 36.18567px;
+    --f41: -29.18567px;
+    --f42: 9px;
+    --f43: 60px;
+    --f44: 9.84252px;
+    --f45: -51.3467px;
+  }
+}
+@media only screen and (max-width: 320px) {
+  :root {
+    --f1: 10.46729px;
+    --f2: 27.03911px;
+    --f3: 21.07784px;
+    --f4: 10.47953px;
+    --f5: 17.7305px;
+    --f6: 2.98991;
+    --f7: 10.42442px;
+    --f8: 14.2315px;
+    --f9: 19.64912px;
+    --f10: 6.71221px;
+    --f11: 13.65854px;
+    --f12: -19.64912px;
+    --f13: 10.19908px 10.22949px 10.54945px;
+    --f14: 13.55026px;
+    --f15: 12.3076px;
+    --f16: 71.42857px;
+    --f17: -6.71221px;
+    --f18: 0;
+    --f19: 19px;
+    --f20: 0;
+    --f21: 27px;
+    --f22: calc(-25px);
+    --f23: -20px;
+    --f24: 25px;
+    --f25: 20px;
+    --f26: 11.37759px;
+    --f27: 25.16854px;
+    --f28: 16.71642px;
+    --f29: 38.26087px;
+    --f30: 43.49515px;
+    --f31: 56px;
+    --f32: 12.84613px;
+    --f33: -25px;
+    --f34: 15px;
+    --f35: 57.87234px;
+    --f36: 10.42442px;
+    --f37: 43px;
+    --f38: 22.46418px;
+    --f39: 12.12121px;
+    --f40: 36.16854px;
+    --f41: -25.16854px;
+    --f42: 9px;
+    --f43: 60px;
+    --f44: 9.84252px;
+    --f45: -43.49515px;
+  }
+}
 
 select {
   width: 100%;
   max-width: 100%;
-  padding: 13px 19px 15px;
+  padding: var(--f13);
   border: 1px solid rgba(0, 0, 0, 0.2);
-  font-size: 17px;
+  font-size: var(--f14);
   line-height: 1.5;
   font-weight: 400;
   color: #3B3B3B;
@@ -22,328 +315,63 @@ select {
   select[multiple] {
     background: none;
     padding-right: 13px; }
-/*!
-Theme Name: Julia Lite
-Theme URI: https://github.com/pixelgrade/julia-lite
-Author: Pixelgrade
-Author URI: https://pixelgrade.com
-Description: Julia Lite is a food blogging theme made for creators who want to showcase their recipes and culinary stories easily. With a strong focus on shaping a pleasant experience for your readers, this WordPress gem makes room for you to fulfill your passion in a smart and appealing way. It's time to embrace a more bold approach for your gourmet content in order to keep momentum with your audience.
-Version: 1.2.3
-Requires PHP: 5.4.0
-Tested up to: 5.7.0
-Requires at least: WordPress 4.9.9
-License: GNU General Public License v2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Text Domain: julia-lite
-Domain Path: /languages/
-Tags: blog, entertainment, translation-ready, theme-options, featured-images, custom-menu, custom-colors, two-columns, three-columns, four-columns, editor-style, full-width-template, sticky-post, threaded-comments, rtl-language-support, custom-logo
-
-Julia Lite WordPress Theme, Copyright (C) 2018-2019, Pixelgrade.
-Julia Lite is distributed under the terms of the GNU GPL v2 or later.
-
-This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
-This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
-You should have received a copy of the GNU General Public License along with this program; if not, write to the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
-https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html
-
-Julia Lite is based on Underscores http://underscores.me/, (C) 2012-2018 Automattic, Inc.
-Underscores is distributed under the terms of the GNU GPL v2 or later.
-
-Normalizing styles have been helped along thanks to the fine work of
-Nicolas Gallagher and Jonathan Neal http://necolas.github.com/normalize.css/
-*/
-/* stylelint-disable */
-/* stylelint-enable */
-/* Slider */
-
-
-/*! normalize.css v4.2.0 | MIT License | github.com/necolas/normalize.css */
-/**
- * 1. Change the default font family in all browsers (opinionated).
- * 2. Correct the line height in all browsers.
- * 3. Prevent adjustments of font size after orientation changes in IE and iOS.
- */
-/* Document
-   ========================================================================== */
 html {
   font-family: sans-serif;
-  /* 1 */
   line-height: 1.15;
-  /* 2 */
-  -ms-text-size-adjust: 100%;
-  /* 3 */
-  -webkit-text-size-adjust: 100%;
-  /* 3 */ }
-
-/* Sections
-   ========================================================================== */
-/**
- * Remove the margin in all browsers (opinionated).
- */
+  -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; }
-
-/**
- * Add the correct display in IE 9-.
- */
 article,
 aside,
 footer,
 header,
 nav {
   display: block; }
-
-/**
- * Correct the font size and margin on `h1` elements within `section` and
- * `article` contexts in Chrome, Firefox, and Safari.
- */
 h1 {
   font-size: 2em;
   margin: 0.67em 0; }
 
-/* Grouping content
-   ========================================================================== */
-/**
- * Add the correct display in IE 9-.
- * 1. Add the correct display in IE.
- */
-
 figure,
 main {
-  /* 1 */
   display: block; }
-
-/**
- * Add the correct margin in IE 8.
- */
 figure {
   margin: 1em 40px; }
-
-/**
- * 1. Add the correct box sizing in Firefox.
- * 2. Show the overflow in Edge and IE.
- */
-
-/**
- * 1. Correct the inheritance and scaling of font size in all browsers.
- * 2. Correct the odd `em` font sizing in all browsers.
- */
-
-/* Text-level semantics
-   ========================================================================== */
-/**
- * 1. Remove the gray background on active links in IE 10.
- * 2. Remove gaps in links underline in iOS 8+ and Safari 8+.
- */
 a {
   background-color: transparent;
-  /* 1 */
-  -webkit-text-decoration-skip: objects;
-  /* 2 */ }
-
-/**
- * Remove the outline on focused links when they are also active or hovered
- * in all browsers (opinionated).
- */
+  -webkit-text-decoration-skip: objects; }
 a:active,
 a:hover {
   outline-width: 0; }
-
-/**
- * 1. Remove the bottom border in Firefox 39-.
- * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
- */
-
-/**
- * Prevent the duplicate application of `bolder` by the next rule in Safari 6.
- */
 b,
 strong {
   font-weight: inherit; }
-
-/**
- * Add the correct font weight in Chrome, Edge, and Safari.
- */
 b,
 strong {
   font-weight: bolder; }
-
-/**
- * 1. Correct the inheritance and scaling of font size in all browsers.
- * 2. Correct the odd `em` font sizing in all browsers.
- */
-
-/**
- * Add the correct font style in Android 4.3-.
- */
-
-/**
- * Add the correct background and color in IE 9-.
- */
-
-/**
- * Add the correct font size in all browsers.
- */
-
-/**
- * Prevent `sub` and `sup` elements from affecting the line height in
- * all browsers.
- */
-
-/* Embedded content
-   ========================================================================== */
-/**
- * Add the correct display in IE 9-.
- */
-
-/**
- * Add the correct display in iOS 4-7.
- */
-
-/**
- * Remove the border on images inside links in IE 10-.
- */
 img {
   border-style: none; }
-
-/**
- * Hide the overflow in IE.
- */
-
-/* Forms
-   ========================================================================== */
-/**
- * 1. Change the font styles in all browsers (opinionated).
- * 2. Remove the margin in Firefox and Safari.
- */
 input,
 select {
   font-family: sans-serif;
-  /* 1 */
   font-size: 100%;
-  /* 1 */
   line-height: 1.15;
-  /* 1 */
-  margin: 0;
-  /* 2 */ }
-
-/**
- * Show the overflow in IE.
- * 1. Show the overflow in Edge.
- */
+  margin: 0; }
 input {
-  /* 1 */
   overflow: visible; }
-
-/**
- * Remove the inheritance of text transform in Edge, Firefox, and IE.
- * 1. Remove the inheritance of text transform in Firefox.
- */
 select {
-  /* 1 */
   text-transform: none; }
-
-/**
- * 1. Prevent a WebKit bug where (2) destroys native `audio` and `video`
- *    controls in Android 4.
- * 2. Correct the inability to style clickable types in iOS and Safari.
- */
-
-/**
- * Remove the inner border and padding in Firefox.
- */
-
-/**
- * Restore the focus styles unset by the previous rule.
- */
-
-/**
- * Change the border, margin, and padding in all browsers (opinionated).
- */
-
-/**
- * 1. Correct the text wrapping in Edge and IE.
- * 2. Correct the color inheritance from `fieldset` elements in IE.
- * 3. Remove the padding so developers are not caught out when they zero out
- *    `fieldset` elements in all browsers.
- */
-
-/**
- * 1. Add the correct display in IE 9-.
- * 2. Add the correct vertical alignment in Chrome, Firefox, and Opera.
- */
-
-/**
- * Remove the default vertical scrollbar in IE.
- */
-
-/**
- * 1. Add the correct box sizing in IE 10-.
- * 2. Remove the padding in IE 10-.
- */
 [type="checkbox"],
 [type="radio"] {
-  -webkit-box-sizing: border-box;
           box-sizing: border-box;
-  /* 1 */
-  padding: 0;
-  /* 2 */ }
-
-/**
- * Correct the cursor style of increment and decrement buttons in Chrome.
- */
+  padding: 0; }
 [type="number"]::-webkit-inner-spin-button,
 [type="number"]::-webkit-outer-spin-button {
   height: auto; }
-
-/**
- * 1. Correct the odd appearance in Chrome and Safari.
- * 2. Correct the outline style in Safari.
- */
-
-/**
- * Remove the inner padding and cancel buttons in Chrome and Safari on OS X.
- */
-
-/**
- * 1. Correct the inability to style clickable types in iOS and Safari.
- * 2. Change font properties to `inherit` in Safari.
- */
 ::-webkit-file-upload-button {
   -webkit-appearance: button;
-  /* 1 */
-  font: inherit;
-  /* 2 */ }
-
-/* Interactive
-   ========================================================================== */
-/*
- * Add the correct display in IE 9-.
- * 1. Add the correct display in Edge, IE, and Firefox.
- */
-
-/*
- * Add the correct display in all browsers.
- */
-
-/* Scripting
-   ========================================================================== */
-/**
- * Add the correct display in IE 9-.
- */
-
-/**
- * Add the correct display in IE.
- */
-
-/* Hidden
-   ========================================================================== */
-/**
- * Add the correct display in IE 10-.
- */
+  font: inherit; }
 
 *, *:before, *:after {
-  -webkit-box-sizing: border-box;
           box-sizing: border-box; }
 
 * {
@@ -373,13 +401,9 @@ img {
   height: auto; }
 
 .u-wrap-text {
-  /* These are technically the same, but use both */
   overflow-wrap: break-word;
   word-wrap: break-word;
-  /* This is the dangerous one in WebKit, as it breaks things wherever */
-  /* Instead use this non-standard one: */
-  word-break: break-word;
-  /* Adds a hyphen where the word breaks, if supported (No Blink) */ }
+  word-break: break-word; }
 
 .u-hidden {
   display: none; }
@@ -387,7 +411,6 @@ img {
 a {
   color: #383C50; }
   a img {
-    -webkit-transition: opacity 0.3s ease-out;
     transition: opacity 0.3s ease-out; }
   a:hover, a:active {
     color: #000; }
@@ -396,23 +419,7 @@ a {
 
 p:not(:last-child),
 ul:not(:last-child) {
-  margin-bottom: 21px; }
-  @media only screen and (max-width: 1360px) {
-    p:not(:last-child),
-    ul:not(:last-child) {
-      margin-bottom: 16.77903px; } }
-  @media only screen and (max-width: 1024px) {
-    p:not(:last-child),
-    ul:not(:last-child) {
-      margin-bottom: 13.97089px; } }
-  @media only screen and (max-width: 768px) {
-    p:not(:last-child),
-    ul:not(:last-child) {
-      margin-bottom: 11.96794px; } }
-  @media only screen and (max-width: 320px) {
-    p:not(:last-child),
-    ul:not(:last-child) {
-      margin-bottom: 10.46729px; } }
+  margin-bottom: var(--f1); }
 
 h1 {
   font-family: "Lora", serif;
@@ -420,140 +427,32 @@ h1 {
   line-height: 1.1;
   font-weight: 700;
   color: #000; }
-  @media only screen and (max-width: 1360px) {
-    h1 {
-      font-size: 38.03536px; } }
-  @media only screen and (max-width: 1024px) {
-    h1 {
-      font-size: 33.49481px; } }
-  @media only screen and (max-width: 768px) {
-    h1 {
-      font-size: 29.92272px; } }
-  @media only screen and (max-width: 400px) {
-    h1 {
-      font-size: 27.03911px; } }
   h1:not(:first-child) {
     margin-top: 21px; }
-    @media only screen and (max-width: 1360px) {
-      h1:not(:first-child) {
-        margin-top: 16.77903px; } }
-    @media only screen and (max-width: 1024px) {
-      h1:not(:first-child) {
-        margin-top: 13.97089px; } }
-    @media only screen and (max-width: 768px) {
-      h1:not(:first-child) {
-        margin-top: 11.96794px; } }
-    @media only screen and (max-width: 320px) {
-      h1:not(:first-child) {
-        margin-top: 10.46729px; } }
   h1:not(:last-child) {
     margin-bottom: 21px; }
-    @media only screen and (max-width: 1360px) {
-      h1:not(:last-child) {
-        margin-bottom: 16.77903px; } }
-    @media only screen and (max-width: 1024px) {
-      h1:not(:last-child) {
-        margin-bottom: 13.97089px; } }
-    @media only screen and (max-width: 768px) {
-      h1:not(:last-child) {
-        margin-bottom: 11.96794px; } }
-    @media only screen and (max-width: 320px) {
-      h1:not(:last-child) {
-        margin-bottom: 10.46729px; } }
 
 h2 {
   font-family: "Lora", serif;
-  font-size: 32px;
+  font-size: var(--f3);
   line-height: 1.3;
   font-weight: 700;
   color: #000; }
-  @media only screen and (max-width: 1360px) {
-    h2 {
-      font-size: 28.32998px; } }
-  @media only screen and (max-width: 1024px) {
-    h2 {
-      font-size: 25.41516px; } }
-  @media only screen and (max-width: 768px) {
-    h2 {
-      font-size: 23.04419px; } }
-  @media only screen and (max-width: 400px) {
-    h2 {
-      font-size: 21.07784px; } }
   h2:not(:first-child) {
-    margin-top: 21px; }
-    @media only screen and (max-width: 1360px) {
-      h2:not(:first-child) {
-        margin-top: 16.77903px; } }
-    @media only screen and (max-width: 1024px) {
-      h2:not(:first-child) {
-        margin-top: 13.97089px; } }
-    @media only screen and (max-width: 768px) {
-      h2:not(:first-child) {
-        margin-top: 11.96794px; } }
-    @media only screen and (max-width: 320px) {
-      h2:not(:first-child) {
-        margin-top: 10.46729px; } }
+    margin-top: var(--f1); }
   h2:not(:last-child) {
-    margin-bottom: 17.5px; }
-    @media only screen and (max-width: 1360px) {
-      h2:not(:last-child) {
-        margin-bottom: 14.98954px; } }
-    @media only screen and (max-width: 1024px) {
-      h2:not(:last-child) {
-        margin-bottom: 13.109px; } }
-    @media only screen and (max-width: 768px) {
-      h2:not(:last-child) {
-        margin-bottom: 11.64771px; } }
-    @media only screen and (max-width: 320px) {
-      h2:not(:last-child) {
-        margin-bottom: 10.47953px; } }
+    margin-bottom: var(--f4); }
 
 h3 {
   font-family: "Lora", serif;
-  font-size: 24px;
+  font-size: var(--f5);
   line-height: 1.3;
   font-weight: 700;
   color: #000; }
-  @media only screen and (max-width: 1360px) {
-    h3 {
-      font-size: 22.05072px; } }
-  @media only screen and (max-width: 1024px) {
-    h3 {
-      font-size: 20.39429px; } }
-  @media only screen and (max-width: 768px) {
-    h3 {
-      font-size: 18.96933px; } }
-  @media only screen and (max-width: 400px) {
-    h3 {
-      font-size: 17.7305px; } }
   h3:not(:first-child) {
-    margin-top: 3; }
-    @media only screen and (max-width: 1360px) {
-      h3:not(:first-child) {
-        margin-top: 2.99747; } }
-    @media only screen and (max-width: 1024px) {
-      h3:not(:first-child) {
-        margin-top: 2.99495; } }
-    @media only screen and (max-width: 768px) {
-      h3:not(:first-child) {
-        margin-top: 2.99243; } }
-    @media only screen and (max-width: 320px) {
-      h3:not(:first-child) {
-        margin-top: 2.98991; } }
+    margin-top: var(--f6); }
   h3:not(:last-child) {
-    margin-bottom: 14px; }
-    @media only screen and (max-width: 1360px) {
-      h3:not(:last-child) {
-        margin-bottom: 12.89431px; } }
-    @media only screen and (max-width: 1024px) {
-      h3:not(:last-child) {
-        margin-bottom: 11.95049px; } }
-    @media only screen and (max-width: 768px) {
-      h3:not(:last-child) {
-        margin-bottom: 11.13541px; } }
-    @media only screen and (max-width: 320px) {
-      h3:not(:last-child) {
-        margin-bottom: 10.42442px; } }
+    margin-bottom: var(--f7); }
 
 h4 {
   font-family: "PT Serif", serif;
@@ -561,111 +460,27 @@ h4 {
   line-height: 1.2;
   font-weight: 700;
   color: #000; }
-  @media only screen and (max-width: 1360px) {
-    h4 {
-      font-size: 16.88239px; } }
-  @media only screen and (max-width: 1024px) {
-    h4 {
-      font-size: 15.89544px; } }
-  @media only screen and (max-width: 768px) {
-    h4 {
-      font-size: 15.01752px; } }
-  @media only screen and (max-width: 400px) {
-    h4 {
-      font-size: 14.2315px; } }
   h4:not(:first-child) {
     margin-top: 42px; }
-    @media only screen and (max-width: 1360px) {
-      h4:not(:first-child) {
-        margin-top: 32.70073px; } }
-    @media only screen and (max-width: 1024px) {
-      h4:not(:first-child) {
-        margin-top: 26.77291px; } }
-    @media only screen and (max-width: 768px) {
-      h4:not(:first-child) {
-        margin-top: 22.66442px; } }
-    @media only screen and (max-width: 320px) {
-      h4:not(:first-child) {
-        margin-top: 19.64912px; } }
   h4:not(:last-child) {
     margin-bottom: 21px; }
-    @media only screen and (max-width: 1360px) {
-      h4:not(:last-child) {
-        margin-bottom: 16.77903px; } }
-    @media only screen and (max-width: 1024px) {
-      h4:not(:last-child) {
-        margin-bottom: 13.97089px; } }
-    @media only screen and (max-width: 768px) {
-      h4:not(:last-child) {
-        margin-bottom: 11.96794px; } }
-    @media only screen and (max-width: 320px) {
-      h4:not(:last-child) {
-        margin-bottom: 10.46729px; } }
 
 h2 + h3:not(:first-child), h3 + h4:not(:first-child) {
   margin-top: 0; }
 
 li ul, li ol {
-  margin-top: 7px; }
-  @media only screen and (max-width: 1360px) {
-    li ul, li ol {
-      margin-top: 6.92576px; } }
-  @media only screen and (max-width: 1024px) {
-    li ul, li ol {
-      margin-top: 6.85309px; } }
-  @media only screen and (max-width: 768px) {
-    li ul, li ol {
-      margin-top: 6.78192px; } }
-  @media only screen and (max-width: 320px) {
-    li ul, li ol {
-      margin-top: 6.71221px; } }
+  margin-top: var(--f10); }
 
 ul {
-  padding-left: 28px;
+  padding-left: var(--f11);
   list-style: disc; }
-  @media only screen and (max-width: 1360px) {
-    ul {
-      padding-left: 22.17822px; } }
-  @media only screen and (max-width: 1024px) {
-    ul {
-      padding-left: 18.36066px; } }
-  @media only screen and (max-width: 768px) {
-    ul {
-      padding-left: 15.66434px; } }
-  @media only screen and (max-width: 320px) {
-    ul {
-      padding-left: 13.65854px; } }
 
 ol {
-  padding-left: 28px;
+  padding-left: var(--f11);
   list-style: decimal; }
-  @media only screen and (max-width: 1360px) {
-    ol {
-      padding-left: 22.17822px; } }
-  @media only screen and (max-width: 1024px) {
-    ol {
-      padding-left: 18.36066px; } }
-  @media only screen and (max-width: 768px) {
-    ol {
-      padding-left: 15.66434px; } }
-  @media only screen and (max-width: 320px) {
-    ol {
-      padding-left: 13.65854px; } }
 
 li:not(:last-child) {
-  margin-bottom: 7px; }
-  @media only screen and (max-width: 1360px) {
-    li:not(:last-child) {
-      margin-bottom: 6.92576px; } }
-  @media only screen and (max-width: 1024px) {
-    li:not(:last-child) {
-      margin-bottom: 6.85309px; } }
-  @media only screen and (max-width: 768px) {
-    li:not(:last-child) {
-      margin-bottom: 6.78192px; } }
-  @media only screen and (max-width: 320px) {
-    li:not(:last-child) {
-      margin-bottom: 6.71221px; } }
+  margin-bottom: var(--f10); }
 
 b,
 strong {
@@ -679,71 +494,17 @@ figure {
   width: 100%; }
 
 .o-grid {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
   -webkit-box-orient: horizontal;
-  -webkit-box-direction: normal;
-      -ms-flex-flow: row wrap;
           flex-flow: row wrap;
-  -webkit-box-align: start;
-      -ms-flex-align: start;
           align-items: flex-start;
-  margin-top: -42px;
-  margin-left: -42px; }
+  margin-top: var(--f12);
+  margin-left: var(--f12); }
   .o-grid > * {
     border: 0 solid transparent; }
-  @media only screen and (max-width: 1360px) {
-    .o-grid {
-      margin-top: -32.70073px; } }
-  @media only screen and (max-width: 1024px) {
-    .o-grid {
-      margin-top: -26.77291px; } }
-  @media only screen and (max-width: 768px) {
-    .o-grid {
-      margin-top: -22.66442px; } }
-  @media only screen and (max-width: 320px) {
-    .o-grid {
-      margin-top: -19.64912px; } }
-  @media only screen and (max-width: 1360px) {
-    .o-grid {
-      margin-left: -32.70073px; } }
-  @media only screen and (max-width: 1024px) {
-    .o-grid {
-      margin-left: -26.77291px; } }
-  @media only screen and (max-width: 768px) {
-    .o-grid {
-      margin-left: -22.66442px; } }
-  @media only screen and (max-width: 320px) {
-    .o-grid {
-      margin-left: -19.64912px; } }
   .o-grid > * {
-    margin-top: 42px;
-    padding-left: 42px; }
-    @media only screen and (max-width: 1360px) {
-      .o-grid > * {
-        margin-top: 32.70073px; } }
-    @media only screen and (max-width: 1024px) {
-      .o-grid > * {
-        margin-top: 26.77291px; } }
-    @media only screen and (max-width: 768px) {
-      .o-grid > * {
-        margin-top: 22.66442px; } }
-    @media only screen and (max-width: 320px) {
-      .o-grid > * {
-        margin-top: 19.64912px; } }
-    @media only screen and (max-width: 1360px) {
-      .o-grid > * {
-        padding-left: 32.70073px; } }
-    @media only screen and (max-width: 1024px) {
-      .o-grid > * {
-        padding-left: 26.77291px; } }
-    @media only screen and (max-width: 768px) {
-      .o-grid > * {
-        padding-left: 22.66442px; } }
-    @media only screen and (max-width: 320px) {
-      .o-grid > * {
-        padding-left: 19.64912px; } }
+    margin-top: var(--f9);
+    padding-left: var(--f9); }
 
 @media only screen and (min-width: 42.5em) {
   .o-grid--3col-\@small > * {
@@ -760,41 +521,17 @@ figure {
 @media only screen and (min-width: 62.5em) {
   .o-layout {
     width: 100%;
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-pack: center;
-        -ms-flex-pack: center;
             justify-content: center;
-    -webkit-box-align: stretch;
-        -ms-flex-align: stretch;
             align-items: stretch;
-    -ms-flex-wrap: wrap;
         flex-wrap: wrap; }
   .o-layout__main {
     width: calc(100% - 300px - 4rem);
-    -webkit-box-flex: 1;
-        -ms-flex: 1 1 auto;
             flex: 1 1 auto; } }
 
 @media only screen and (min-width: 62.5em) {
   .o-layout--blog .o-layout__main {
     width: calc(100% - 300px - 4rem); } }
-
-/*------------------------------------*\
-    #BUTTONS
-\*------------------------------------*/
-/**
- * A simple button object.
- */
-/**
- * 1. Allow us to style box model properties.
- * 2. Line different sized buttons up a little nicer.
- * 3. Make buttons inherit font styles (often necessary when styling `input`s as
- *    buttons).
- * 4. Reset/normalize some styles.
- * 5. Force all button-styled elements to appear clickable.
- */
 
 ::-webkit-input-placeholder {
   color: #3B3B3B;
@@ -823,42 +560,17 @@ figure {
 input[type="text"], input[type="number"] {
   width: 100%;
   max-width: 100%;
-  padding: 13px 19px 15px;
+  padding: var(--f13);
   border: 1px solid rgba(0, 0, 0, 0.2);
-  font-size: 17px;
+  font-size: var(--f14);
   line-height: 1.5;
   font-weight: 400;
   color: #3B3B3B;
   border-radius: 0;
   font-family: inherit;
   -webkit-font-smoothing: initial; }
-  @media only screen and (max-width: 1360px) {
-    input[type="text"], input[type="number"] {
-      padding: 12.16481px 15.64631px 13.5689px; } }
-  @media only screen and (max-width: 1024px) {
-    input[type="text"], input[type="number"] {
-      padding: 11.43046px 13.29892px 12.3871px; } }
-  @media only screen and (max-width: 768px) {
-    input[type="text"], input[type="number"] {
-      padding: 10.77972px 11.56399px 11.39466px; } }
-  @media only screen and (max-width: 320px) {
-    input[type="text"], input[type="number"] {
-      padding: 10.19908px 10.22949px 10.54945px; } }
-  @media only screen and (max-width: 1360px) {
-    input[type="text"], input[type="number"] {
-      font-size: 15.98274px; } }
-  @media only screen and (max-width: 1024px) {
-    input[type="text"], input[type="number"] {
-      font-size: 15.08035px; } }
-  @media only screen and (max-width: 768px) {
-    input[type="text"], input[type="number"] {
-      font-size: 14.27442px; } }
-  @media only screen and (max-width: 400px) {
-    input[type="text"], input[type="number"] {
-      font-size: 13.55026px; } }
   input[type="text"]:focus, input[type="text"]:active, input[type="number"]:focus, input[type="number"]:active {
     outline: 0;
-    -webkit-box-shadow: none;
             box-shadow: none;
     border-color: rgba(0, 0, 0, 0.3); }
 
@@ -895,33 +607,8 @@ input[type="radio"] {
 input[disabled] {
   background: #EBEBEB;
   border-color: #EBEBEB; }
-  @media only screen and (max-width: 1360px) {
-    select {
-      padding: 12.16481px 15.64631px 13.5689px; } }
-  @media only screen and (max-width: 1024px) {
-    select {
-      padding: 11.43046px 13.29892px 12.3871px; } }
-  @media only screen and (max-width: 768px) {
-    select {
-      padding: 10.77972px 11.56399px 11.39466px; } }
-  @media only screen and (max-width: 320px) {
-    select {
-      padding: 10.19908px 10.22949px 10.54945px; } }
-  @media only screen and (max-width: 1360px) {
-    select {
-      font-size: 15.98274px; } }
-  @media only screen and (max-width: 1024px) {
-    select {
-      font-size: 15.08035px; } }
-  @media only screen and (max-width: 768px) {
-    select {
-      font-size: 14.27442px; } }
-  @media only screen and (max-width: 400px) {
-    select {
-      font-size: 13.55026px; } }
   select:focus, select:active {
     outline: 0;
-    -webkit-box-shadow: none;
             box-shadow: none;
     border-color: rgba(0, 0, 0, 0.3); }
 
@@ -937,7 +624,6 @@ input[disabled] {
   .c-gallery > * {
     pointer-events: auto; }
 
-
 .c-gallery--cropped .c-card__frame img {
   position: absolute;
   top: 50%;
@@ -948,7 +634,6 @@ input[disabled] {
   height: auto;
   max-width: none;
   max-height: none;
-  -webkit-transform: translate(-50%, -50%);
           transform: translate(-50%, -50%); }
   @supports ((-o-object-fit: cover) or (object-fit: cover)) {
     .c-gallery--cropped .c-card__frame img {
@@ -956,20 +641,14 @@ input[disabled] {
       left: 0;
       width: 100%;
       height: 100%;
-      -o-object-fit: cover;
          object-fit: cover;
-      -webkit-transform: none;
               transform: none; } }
 
 [class*="c-gallery--title"][class*="-left"] .c-card__content {
-  -webkit-box-align: start;
-      -ms-flex-align: start;
           align-items: flex-start;
   text-align: left; }
 
 [class*="c-gallery--title"][class*="-left"] .c-meta {
-  -webkit-box-pack: start;
-      -ms-flex-pack: start;
           justify-content: flex-start; }
 
 @media not screen and (min-width: 42.5em) {
@@ -977,92 +656,41 @@ input[disabled] {
     width: 100%; } }
 
 .c-card {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
   -webkit-box-orient: vertical;
-  -webkit-box-direction: normal;
-      -ms-flex-direction: column;
           flex-direction: column; }
 
 .c-card__frame {
   position: relative;
   overflow: hidden;
-  -webkit-transition: all 0.2s ease;
   transition: all 0.2s ease;
-  -webkit-transition-property: opacity;
   transition-property: opacity; }
   .c-card__frame img {
     display: block; }
 
 .c-card__content {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
   -webkit-box-orient: vertical;
-  -webkit-box-direction: normal;
-      -ms-flex-direction: column;
           flex-direction: column; }
   .c-card__aside + .c-card__content {
-    margin-top: 24.9998px; }
-    @media only screen and (max-width: 1360px) {
-      .c-card__aside + .c-card__content {
-        margin-top: 19.87562px; } }
-    @media only screen and (max-width: 1024px) {
-      .c-card__aside + .c-card__content {
-        margin-top: 16.49472px; } }
-    @media only screen and (max-width: 768px) {
-      .c-card__aside + .c-card__content {
-        margin-top: 14.09681px; } }
-    @media only screen and (max-width: 320px) {
-      .c-card__aside + .c-card__content {
-        margin-top: 12.3076px; } }
+    margin-top: var(--f15); }
   .c-card__content > :not(:last-child) {
-    margin-bottom: 21px; }
-    @media only screen and (max-width: 1360px) {
-      .c-card__content > :not(:last-child) {
-        margin-bottom: 16.77903px; } }
-    @media only screen and (max-width: 1024px) {
-      .c-card__content > :not(:last-child) {
-        margin-bottom: 13.97089px; } }
-    @media only screen and (max-width: 768px) {
-      .c-card__content > :not(:last-child) {
-        margin-bottom: 11.96794px; } }
-    @media only screen and (max-width: 320px) {
-      .c-card__content > :not(:last-child) {
-        margin-bottom: 10.46729px; } }
+    margin-bottom: var(--f1); }
 
 .c-card__letter {
   position: absolute;
   top: 50%;
   left: 50%;
   display: block;
-  font-size: 250px;
+  font-size: var(--f16);
   line-height: 1.735;
   font-weight: 300;
   text-transform: uppercase;
   text-align: center;
   color: #000;
-  -webkit-transform: translateY(-50%) translateY(10px) translateX(-50%);
           transform: translateY(-50%) translateY(10px) translateX(-50%);
-  -webkit-transition: opacity .5s ease, -webkit-transform .5s ease;
-  transition: opacity .5s ease, -webkit-transform .5s ease;
-  transition: opacity .5s ease, transform .5s ease;
   transition: opacity .5s ease, transform .5s ease, -webkit-transform .5s ease; }
-  @media only screen and (max-width: 1360px) {
-    .c-card__letter {
-      font-size: 153.84615px; } }
-  @media only screen and (max-width: 1024px) {
-    .c-card__letter {
-      font-size: 111.11111px; } }
-  @media only screen and (max-width: 768px) {
-    .c-card__letter {
-      font-size: 86.95652px; } }
-  @media only screen and (max-width: 400px) {
-    .c-card__letter {
-      font-size: 71.42857px; } }
   .c-card:hover .c-card__letter {
-    -webkit-transform: translateY(-50%) translateX(-50%);
             transform: translateY(-50%) translateX(-50%); }
 
 .has-post-thumbnail > .c-card .c-card__letter {
@@ -1100,21 +728,9 @@ input[disabled] {
   height: 20px;
   position: absolute;
   top: 0;
-  right: 28px;
+  right: var(--f11);
   z-index: 1;
   background: currentColor; }
-  @media only screen and (max-width: 1360px) {
-    .c-card__badge {
-      right: 22.17822px; } }
-  @media only screen and (max-width: 1024px) {
-    .c-card__badge {
-      right: 18.36066px; } }
-  @media only screen and (max-width: 768px) {
-    .c-card__badge {
-      right: 15.66434px; } }
-  @media only screen and (max-width: 320px) {
-    .c-card__badge {
-      right: 13.65854px; } }
   .c-card__badge:before, .c-card__badge:after {
     content: "";
     position: absolute;
@@ -1134,71 +750,16 @@ input[disabled] {
     border-right: none; }
 
 .c-meta {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -ms-flex-wrap: wrap;
       flex-wrap: wrap;
-  -webkit-box-align: baseline;
-      -ms-flex-align: baseline;
           align-items: baseline;
-  -webkit-box-pack: inherit;
-      -ms-flex-pack: inherit;
           justify-content: inherit; }
   .c-meta, .c-meta ul {
-    margin-top: -7px;
-    margin-left: -7px; }
-    @media only screen and (max-width: 1360px) {
-      .c-meta, .c-meta ul {
-        margin-top: -6.92576px; } }
-    @media only screen and (max-width: 1024px) {
-      .c-meta, .c-meta ul {
-        margin-top: -6.85309px; } }
-    @media only screen and (max-width: 768px) {
-      .c-meta, .c-meta ul {
-        margin-top: -6.78192px; } }
-    @media only screen and (max-width: 320px) {
-      .c-meta, .c-meta ul {
-        margin-top: -6.71221px; } }
-    @media only screen and (max-width: 1360px) {
-      .c-meta, .c-meta ul {
-        margin-left: -6.92576px; } }
-    @media only screen and (max-width: 1024px) {
-      .c-meta, .c-meta ul {
-        margin-left: -6.85309px; } }
-    @media only screen and (max-width: 768px) {
-      .c-meta, .c-meta ul {
-        margin-left: -6.78192px; } }
-    @media only screen and (max-width: 320px) {
-      .c-meta, .c-meta ul {
-        margin-left: -6.71221px; } }
+    margin-top: var(--f17);
+    margin-left: var(--f17); }
     .c-meta > *, .c-meta ul > * {
-      padding-top: 7px;
-      padding-left: 7px; }
-      @media only screen and (max-width: 1360px) {
-        .c-meta > *, .c-meta ul > * {
-          padding-top: 6.92576px; } }
-      @media only screen and (max-width: 1024px) {
-        .c-meta > *, .c-meta ul > * {
-          padding-top: 6.85309px; } }
-      @media only screen and (max-width: 768px) {
-        .c-meta > *, .c-meta ul > * {
-          padding-top: 6.78192px; } }
-      @media only screen and (max-width: 320px) {
-        .c-meta > *, .c-meta ul > * {
-          padding-top: 6.71221px; } }
-      @media only screen and (max-width: 1360px) {
-        .c-meta > *, .c-meta ul > * {
-          padding-left: 6.92576px; } }
-      @media only screen and (max-width: 1024px) {
-        .c-meta > *, .c-meta ul > * {
-          padding-left: 6.85309px; } }
-      @media only screen and (max-width: 768px) {
-        .c-meta > *, .c-meta ul > * {
-          padding-left: 6.78192px; } }
-      @media only screen and (max-width: 320px) {
-        .c-meta > *, .c-meta ul > * {
-          padding-left: 6.71221px; } }
+      padding-top: var(--f10);
+      padding-left: var(--f10); }
   .c-meta ul {
     padding-left: 0;
     list-style: none; }
@@ -1214,12 +775,9 @@ input[disabled] {
   content: "";
   display: table;
   clear: both; }
-
-/* Text meant only for screen readers. */
 .screen-reader-text {
   border: 0;
   clip: rect(1px, 1px, 1px, 1px);
-  -webkit-clip-path: inset(50%);
           clip-path: inset(50%);
   height: 1px;
   margin: -1px;
@@ -1227,15 +785,12 @@ input[disabled] {
   padding: 0;
   position: absolute !important;
   width: 1px;
-  word-wrap: normal !important;
-  /* Many screen reader and browser combinations announce broken words as they would appear visually. */ }
+  word-wrap: normal !important; }
   .screen-reader-text:focus {
     background-color: #FFFFFF;
     border-radius: 3px;
-    -webkit-box-shadow: 0 0 2px 2px rgba(0, 0, 0, 0.6);
             box-shadow: 0 0 2px 2px rgba(0, 0, 0, 0.6);
     clip: auto !important;
-    -webkit-clip-path: none;
             clip-path: none;
     color: #000000;
     display: block;
@@ -1247,78 +802,29 @@ input[disabled] {
     text-decoration: none;
     top: 5px;
     width: auto;
-    z-index: 100000;
-    /* Above WP toolbar. */ }
+    z-index: 100000; }
 
 .slick-next[class] {
   padding-right: 55px;
-  padding-right: 0;
+  padding-right: var(--f18);
   right: 0; }
-  @media only screen and (max-width: 1360px) {
-    .slick-next[class] {
-      padding-right: 42.15569px; } }
-  @media only screen and (max-width: 1024px) {
-    .slick-next[class] {
-      padding-right: 34.17476px; } }
-  @media only screen and (max-width: 768px) {
-    .slick-next[class] {
-      padding-right: 28.73469px; } }
-  @media only screen and (max-width: 320px) {
-    .slick-next[class] {
-      padding-right: 24.78873px; } }
   .slick-next[class]:before {
     right: 5px; }
   .slick-next[class]:after {
     right: 0;
     border-left: 5px solid currentColor; }
-  @media only screen and (max-width: 1360px) {
-    .slick-next[class] {
-      padding-right: 0; } }
-  @media only screen and (max-width: 1024px) {
-    .slick-next[class] {
-      padding-right: 0; } }
-  @media only screen and (max-width: 768px) {
-    .slick-next[class] {
-      padding-right: 0; } }
-  @media only screen and (max-width: 320px) {
-    .slick-next[class] {
-      padding-right: 0; } }
   .featured-posts-slideshow[class] .slick-next[class] {
     right: 25px; }
 
 .slick-prev[class] {
   padding-left: 55px;
-  padding-left: 0;
+  padding-left: var(--f18);
   right: 45px; }
-  @media only screen and (max-width: 1360px) {
-    .slick-prev[class] {
-      padding-left: 42.15569px; } }
-  @media only screen and (max-width: 1024px) {
-    .slick-prev[class] {
-      padding-left: 34.17476px; } }
-  @media only screen and (max-width: 768px) {
-    .slick-prev[class] {
-      padding-left: 28.73469px; } }
-  @media only screen and (max-width: 320px) {
-    .slick-prev[class] {
-      padding-left: 24.78873px; } }
   .slick-prev[class]:before {
     left: 5px; }
   .slick-prev[class]:after {
     left: 0;
     border-right: 5px solid currentColor; }
-  @media only screen and (max-width: 1360px) {
-    .slick-prev[class] {
-      padding-left: 0; } }
-  @media only screen and (max-width: 1024px) {
-    .slick-prev[class] {
-      padding-left: 0; } }
-  @media only screen and (max-width: 768px) {
-    .slick-prev[class] {
-      padding-left: 0; } }
-  @media only screen and (max-width: 320px) {
-    .slick-prev[class] {
-      padding-left: 0; } }
   .featured-posts-slideshow[class] .slick-prev[class] {
     left: 25px; }
 
@@ -1327,37 +833,22 @@ input[disabled] {
   padding-left: 2px;
   padding-right: 2px;
   border-bottom: 0;
-  -webkit-box-shadow: #F7F6F5 0 1.5em inset;
           box-shadow: #F7F6F5 0 1.5em inset;
   background-color: #E7F2F8;
-  -webkit-transition: all 0.15s ease-out;
   transition: all 0.15s ease-out;
-  -webkit-transition-property: color, opacity, -webkit-box-shadow;
-  transition-property: color, opacity, -webkit-box-shadow;
-  transition-property: box-shadow, color, opacity;
   transition-property: box-shadow, color, opacity, -webkit-box-shadow;
   text-decoration: none; }
   .entry-content a:not([class]):hover {
-    -webkit-box-shadow: #F7F6F5 0 0 inset;
             box-shadow: #F7F6F5 0 0 inset;
     text-decoration: none; }
   .u-underlined-links .entry-content a:not([class]) {
     text-decoration: none;
     border-bottom: 0.07em solid; }
 
-/**
- * Style Author Box displayed below post
- */
-
 .entry-header .cats {
   position: relative;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -ms-flex-wrap: wrap;
       flex-wrap: wrap;
-  -webkit-box-align: baseline;
-      -ms-flex-align: baseline;
           align-items: baseline; }
 
 .u-container-width {
@@ -1366,60 +857,12 @@ input[disabled] {
 .u-container-sides-spacing {
   padding-left: 70px;
   padding-right: 70px; }
-  @media only screen and (max-width: 1360px) {
-    .u-container-sides-spacing {
-      padding-left: 52.70588px; } }
-  @media only screen and (max-width: 1024px) {
-    .u-container-sides-spacing {
-      padding-left: 42.26415px; } }
-  @media only screen and (max-width: 768px) {
-    .u-container-sides-spacing {
-      padding-left: 35.27559px; } }
-  @media only screen and (max-width: 320px) {
-    .u-container-sides-spacing {
-      padding-left: 30.27027px; } }
-  @media only screen and (max-width: 1360px) {
-    .u-container-sides-spacing {
-      padding-right: 52.70588px; } }
-  @media only screen and (max-width: 1024px) {
-    .u-container-sides-spacing {
-      padding-right: 42.26415px; } }
-  @media only screen and (max-width: 768px) {
-    .u-container-sides-spacing {
-      padding-right: 35.27559px; } }
-  @media only screen and (max-width: 320px) {
-    .u-container-sides-spacing {
-      padding-right: 30.27027px; } }
 
 .u-content-top-spacing {
   padding-top: 0; }
-  @media only screen and (max-width: 1360px) {
-    .u-content-top-spacing {
-      padding-top: 0; } }
-  @media only screen and (max-width: 1024px) {
-    .u-content-top-spacing {
-      padding-top: 0; } }
-  @media only screen and (max-width: 768px) {
-    .u-content-top-spacing {
-      padding-top: 0; } }
-  @media only screen and (max-width: 320px) {
-    .u-content-top-spacing {
-      padding-top: 0; } }
 
 .u-content-bottom-spacing {
   padding-bottom: 0; }
-  @media only screen and (max-width: 1360px) {
-    .u-content-bottom-spacing {
-      padding-bottom: 0; } }
-  @media only screen and (max-width: 1024px) {
-    .u-content-bottom-spacing {
-      padding-bottom: 0; } }
-  @media only screen and (max-width: 768px) {
-    .u-content-bottom-spacing {
-      padding-bottom: 0; } }
-  @media only screen and (max-width: 320px) {
-    .u-content-bottom-spacing {
-      padding-bottom: 0; } }
 
 .u-content-background {
   background-color: #F7F6F5; }
@@ -1443,205 +886,49 @@ html {
 
 body {
   font-family: "PT Serif", serif;
-  font-size: 17px;
+  font-size: var(--f14);
   line-height: 1.6;
   color: #383C50; }
-  @media only screen and (max-width: 1360px) {
-    body {
-      font-size: 15.98274px; } }
-  @media only screen and (max-width: 1024px) {
-    body {
-      font-size: 15.08035px; } }
-  @media only screen and (max-width: 768px) {
-    body {
-      font-size: 14.27442px; } }
-  @media only screen and (max-width: 400px) {
-    body {
-      font-size: 13.55026px; } }
 
 h1 {
   font-family: "Lora", serif;
-  font-size: 44px;
+  font-size: var(--f2);
   line-height: 1.1;
   font-weight: 700; }
-  @media only screen and (max-width: 1360px) {
-    h1 {
-      font-size: 38.03536px; } }
-  @media only screen and (max-width: 1024px) {
-    h1 {
-      font-size: 33.49481px; } }
-  @media only screen and (max-width: 768px) {
-    h1 {
-      font-size: 29.92272px; } }
-  @media only screen and (max-width: 400px) {
-    h1 {
-      font-size: 27.03911px; } }
   h1:not(:first-child) {
-    margin-top: 21px; }
-    @media only screen and (max-width: 1360px) {
-      h1:not(:first-child) {
-        margin-top: 16.77903px; } }
-    @media only screen and (max-width: 1024px) {
-      h1:not(:first-child) {
-        margin-top: 13.97089px; } }
-    @media only screen and (max-width: 768px) {
-      h1:not(:first-child) {
-        margin-top: 11.96794px; } }
-    @media only screen and (max-width: 320px) {
-      h1:not(:first-child) {
-        margin-top: 10.46729px; } }
+    margin-top: var(--f1); }
   h1:not(:last-child) {
-    margin-bottom: 21px; }
-    @media only screen and (max-width: 1360px) {
-      h1:not(:last-child) {
-        margin-bottom: 16.77903px; } }
-    @media only screen and (max-width: 1024px) {
-      h1:not(:last-child) {
-        margin-bottom: 13.97089px; } }
-    @media only screen and (max-width: 768px) {
-      h1:not(:last-child) {
-        margin-bottom: 11.96794px; } }
-    @media only screen and (max-width: 320px) {
-      h1:not(:last-child) {
-        margin-bottom: 10.46729px; } }
+    margin-bottom: var(--f1); }
 
 .h2, h2 {
   font-family: "Lora", serif;
-  font-size: 32px;
+  font-size: var(--f3);
   line-height: 1.3;
   font-weight: 700; }
-  @media only screen and (max-width: 1360px) {
-    .h2, h2 {
-      font-size: 28.32998px; } }
-  @media only screen and (max-width: 1024px) {
-    .h2, h2 {
-      font-size: 25.41516px; } }
-  @media only screen and (max-width: 768px) {
-    .h2, h2 {
-      font-size: 23.04419px; } }
-  @media only screen and (max-width: 400px) {
-    .h2, h2 {
-      font-size: 21.07784px; } }
   .h2:not(:first-child), h2:not(:first-child) {
-    margin-top: 21px; }
-    @media only screen and (max-width: 1360px) {
-      .h2:not(:first-child), h2:not(:first-child) {
-        margin-top: 16.77903px; } }
-    @media only screen and (max-width: 1024px) {
-      .h2:not(:first-child), h2:not(:first-child) {
-        margin-top: 13.97089px; } }
-    @media only screen and (max-width: 768px) {
-      .h2:not(:first-child), h2:not(:first-child) {
-        margin-top: 11.96794px; } }
-    @media only screen and (max-width: 320px) {
-      .h2:not(:first-child), h2:not(:first-child) {
-        margin-top: 10.46729px; } }
+    margin-top: var(--f1); }
   .h2:not(:last-child), h2:not(:last-child) {
-    margin-bottom: 17.5px; }
-    @media only screen and (max-width: 1360px) {
-      .h2:not(:last-child), h2:not(:last-child) {
-        margin-bottom: 14.98954px; } }
-    @media only screen and (max-width: 1024px) {
-      .h2:not(:last-child), h2:not(:last-child) {
-        margin-bottom: 13.109px; } }
-    @media only screen and (max-width: 768px) {
-      .h2:not(:last-child), h2:not(:last-child) {
-        margin-bottom: 11.64771px; } }
-    @media only screen and (max-width: 320px) {
-      .h2:not(:last-child), h2:not(:last-child) {
-        margin-bottom: 10.47953px; } }
+    margin-bottom: var(--f4); }
 
 .h3, h3 {
   font-family: "Lora", serif;
-  font-size: 24px;
+  font-size: var(--f5);
   line-height: 1.3;
   font-weight: 700; }
-  @media only screen and (max-width: 1360px) {
-    .h3, h3 {
-      font-size: 22.05072px; } }
-  @media only screen and (max-width: 1024px) {
-    .h3, h3 {
-      font-size: 20.39429px; } }
-  @media only screen and (max-width: 768px) {
-    .h3, h3 {
-      font-size: 18.96933px; } }
-  @media only screen and (max-width: 400px) {
-    .h3, h3 {
-      font-size: 17.7305px; } }
   .h3:not(:first-child), h3:not(:first-child) {
-    margin-top: 3; }
-    @media only screen and (max-width: 1360px) {
-      .h3:not(:first-child), h3:not(:first-child) {
-        margin-top: 2.99747; } }
-    @media only screen and (max-width: 1024px) {
-      .h3:not(:first-child), h3:not(:first-child) {
-        margin-top: 2.99495; } }
-    @media only screen and (max-width: 768px) {
-      .h3:not(:first-child), h3:not(:first-child) {
-        margin-top: 2.99243; } }
-    @media only screen and (max-width: 320px) {
-      .h3:not(:first-child), h3:not(:first-child) {
-        margin-top: 2.98991; } }
+    margin-top: var(--f6); }
   .h3:not(:last-child), h3:not(:last-child) {
-    margin-bottom: 14px; }
-    @media only screen and (max-width: 1360px) {
-      .h3:not(:last-child), h3:not(:last-child) {
-        margin-bottom: 12.89431px; } }
-    @media only screen and (max-width: 1024px) {
-      .h3:not(:last-child), h3:not(:last-child) {
-        margin-bottom: 11.95049px; } }
-    @media only screen and (max-width: 768px) {
-      .h3:not(:last-child), h3:not(:last-child) {
-        margin-bottom: 11.13541px; } }
-    @media only screen and (max-width: 320px) {
-      .h3:not(:last-child), h3:not(:last-child) {
-        margin-bottom: 10.42442px; } }
+    margin-bottom: var(--f7); }
 
 h4 {
   font-family: "PT Serif", serif;
-  font-size: 18px;
+  font-size: var(--f8);
   line-height: 1.2;
   font-weight: 700; }
-  @media only screen and (max-width: 1360px) {
-    h4 {
-      font-size: 16.88239px; } }
-  @media only screen and (max-width: 1024px) {
-    h4 {
-      font-size: 15.89544px; } }
-  @media only screen and (max-width: 768px) {
-    h4 {
-      font-size: 15.01752px; } }
-  @media only screen and (max-width: 400px) {
-    h4 {
-      font-size: 14.2315px; } }
   h4:not(:first-child) {
-    margin-top: 42px; }
-    @media only screen and (max-width: 1360px) {
-      h4:not(:first-child) {
-        margin-top: 32.70073px; } }
-    @media only screen and (max-width: 1024px) {
-      h4:not(:first-child) {
-        margin-top: 26.77291px; } }
-    @media only screen and (max-width: 768px) {
-      h4:not(:first-child) {
-        margin-top: 22.66442px; } }
-    @media only screen and (max-width: 320px) {
-      h4:not(:first-child) {
-        margin-top: 19.64912px; } }
+    margin-top: var(--f9); }
   h4:not(:last-child) {
-    margin-bottom: 21px; }
-    @media only screen and (max-width: 1360px) {
-      h4:not(:last-child) {
-        margin-bottom: 16.77903px; } }
-    @media only screen and (max-width: 1024px) {
-      h4:not(:last-child) {
-        margin-bottom: 13.97089px; } }
-    @media only screen and (max-width: 768px) {
-      h4:not(:last-child) {
-        margin-bottom: 11.96794px; } }
-    @media only screen and (max-width: 320px) {
-      h4:not(:last-child) {
-        margin-bottom: 10.46729px; } }
+    margin-bottom: var(--f1); }
 
 .u-blog-grid-width {
   max-width: 1300px; }
@@ -1649,146 +936,38 @@ h4 {
 .u-blog-sides-spacing {
   padding-left: 70px;
   padding-right: 70px; }
-  @media only screen and (max-width: 1360px) {
-    .u-blog-sides-spacing {
-      padding-left: 52.70588px; } }
-  @media only screen and (max-width: 1024px) {
-    .u-blog-sides-spacing {
-      padding-left: 42.26415px; } }
-  @media only screen and (max-width: 768px) {
-    .u-blog-sides-spacing {
-      padding-left: 35.27559px; } }
-  @media only screen and (max-width: 320px) {
-    .u-blog-sides-spacing {
-      padding-left: 30.27027px; } }
-  @media only screen and (max-width: 1360px) {
-    .u-blog-sides-spacing {
-      padding-right: 52.70588px; } }
-  @media only screen and (max-width: 1024px) {
-    .u-blog-sides-spacing {
-      padding-right: 42.26415px; } }
-  @media only screen and (max-width: 768px) {
-    .u-blog-sides-spacing {
-      padding-right: 35.27559px; } }
-  @media only screen and (max-width: 320px) {
-    .u-blog-sides-spacing {
-      padding-right: 30.27027px; } }
 
 .c-gallery--blog {
   margin-top: -150px;
   margin-left: -40px; }
-  @media only screen and (max-width: 1360px) {
-    .c-gallery--blog {
-      margin-top: -103.22581px; } }
-  @media only screen and (max-width: 1024px) {
-    .c-gallery--blog {
-      margin-top: -78.68852px; } }
-  @media only screen and (max-width: 768px) {
-    .c-gallery--blog {
-      margin-top: -63.57616px; } }
-  @media only screen and (max-width: 320px) {
-    .c-gallery--blog {
-      margin-top: -53.33333px; } }
-  @media only screen and (max-width: 1360px) {
-    .c-gallery--blog {
-      margin-left: -31.21951px; } }
-  @media only screen and (max-width: 1024px) {
-    .c-gallery--blog {
-      margin-left: -25.6px; } }
-  @media only screen and (max-width: 768px) {
-    .c-gallery--blog {
-      margin-left: -21.69492px; } }
-  @media only screen and (max-width: 320px) {
-    .c-gallery--blog {
-      margin-left: -18.82353px; } }
   .c-gallery--blog > * {
     margin-top: 150px;
     padding-left: 40px; }
-    @media only screen and (max-width: 1360px) {
-      .c-gallery--blog > * {
-        margin-top: 103.22581px; } }
-    @media only screen and (max-width: 1024px) {
-      .c-gallery--blog > * {
-        margin-top: 78.68852px; } }
-    @media only screen and (max-width: 768px) {
-      .c-gallery--blog > * {
-        margin-top: 63.57616px; } }
-    @media only screen and (max-width: 320px) {
-      .c-gallery--blog > * {
-        margin-top: 53.33333px; } }
-    @media only screen and (max-width: 1360px) {
-      .c-gallery--blog > * {
-        padding-left: 31.21951px; } }
-    @media only screen and (max-width: 1024px) {
-      .c-gallery--blog > * {
-        padding-left: 25.6px; } }
-    @media only screen and (max-width: 768px) {
-      .c-gallery--blog > * {
-        padding-left: 21.69492px; } }
-    @media only screen and (max-width: 320px) {
-      .c-gallery--blog > * {
-        padding-left: 18.82353px; } }
 
 .c-card__title {
   color: #000;
   font-family: "Lora", serif;
-  font-size: 24px;
+  font-size: var(--f5);
   line-height: 1.25;
   font-weight: 700; }
-  @media only screen and (max-width: 1360px) {
-    .c-card__title {
-      font-size: 22.05072px; } }
-  @media only screen and (max-width: 1024px) {
-    .c-card__title {
-      font-size: 20.39429px; } }
-  @media only screen and (max-width: 768px) {
-    .c-card__title {
-      font-size: 18.96933px; } }
-  @media only screen and (max-width: 400px) {
-    .c-card__title {
-      font-size: 17.7305px; } }
 
 .c-meta__primary {
   color: #3B3B3B;
   font-family: "Montserrat", sans-serif;
-  font-size: 14px;
+  font-size: var(--f26);
   line-height: 1.1;
   font-weight: normal;
   letter-spacing: 0.07em;
   text-transform: uppercase; }
-  @media only screen and (max-width: 1360px) {
-    .c-meta__primary {
-      font-size: 13.23724px; } }
-  @media only screen and (max-width: 1024px) {
-    .c-meta__primary {
-      font-size: 12.5533px; } }
-  @media only screen and (max-width: 768px) {
-    .c-meta__primary {
-      font-size: 11.93657px; } }
-  @media only screen and (max-width: 400px) {
-    .c-meta__primary {
-      font-size: 11.37759px; } }
 
 .c-meta__secondary {
   color: #828282;
   font-family: "Montserrat", sans-serif;
-  font-size: 14px;
+  font-size: var(--f26);
   line-height: 1.1;
   font-weight: normal;
   letter-spacing: 0.07em;
   text-transform: uppercase; }
-  @media only screen and (max-width: 1360px) {
-    .c-meta__secondary {
-      font-size: 13.23724px; } }
-  @media only screen and (max-width: 1024px) {
-    .c-meta__secondary {
-      font-size: 12.5533px; } }
-  @media only screen and (max-width: 768px) {
-    .c-meta__secondary {
-      font-size: 11.93657px; } }
-  @media only screen and (max-width: 400px) {
-    .c-meta__secondary {
-      font-size: 11.37759px; } }
 
 .c-meta__separator {
   color: #828282; }
@@ -1808,10 +987,6 @@ h4 {
   background: #000000;
   color: #FFFFFF; }
 
-/**
- * Style Author Box displayed below post
- */
-
 .c-card__meta[class][class] a {
   text-decoration: none;
   background: none;
@@ -1829,20 +1004,12 @@ h4 {
   display: block; }
 
 .c-meta__separator {
-  -webkit-box-flex: 1;
-      -ms-flex: 1 1 14px;
           flex: 1 1 14px;
   width: 14px;
   max-width: 56px;
-  -ms-flex-item-align: stretch;
       align-self: stretch;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
           align-items: center;
-  -webkit-box-sizing: content-box;
           box-sizing: content-box; }
   .c-meta__separator:after {
     content: "";
@@ -1887,106 +1054,22 @@ h4 {
   word-break: break-word; }
 
 .single .entry-footer {
-  margin-top: 56px;
-  margin-bottom: 56px; }
-  @media only screen and (max-width: 1360px) {
-    .single .entry-footer {
-      margin-top: 42.87081px; } }
-  @media only screen and (max-width: 1024px) {
-    .single .entry-footer {
-      margin-top: 34.72868px; } }
-  @media only screen and (max-width: 768px) {
-    .single .entry-footer {
-      margin-top: 29.18567px; } }
-  @media only screen and (max-width: 320px) {
-    .single .entry-footer {
-      margin-top: 25.16854px; } }
-  @media only screen and (max-width: 1360px) {
-    .single .entry-footer {
-      margin-bottom: 42.87081px; } }
-  @media only screen and (max-width: 1024px) {
-    .single .entry-footer {
-      margin-bottom: 34.72868px; } }
-  @media only screen and (max-width: 768px) {
-    .single .entry-footer {
-      margin-bottom: 29.18567px; } }
-  @media only screen and (max-width: 320px) {
-    .single .entry-footer {
-      margin-bottom: 25.16854px; } }
+  margin-top: var(--f27);
+  margin-bottom: var(--f27); }
 
 .single .entry-header {
-  padding-top: 35px;
-  padding-bottom: 42px; }
-  @media only screen and (max-width: 1360px) {
-    .single .entry-header {
-      padding-top: 27.48466px; } }
-  @media only screen and (max-width: 1024px) {
-    .single .entry-header {
-      padding-top: 22.62626px; } }
-  @media only screen and (max-width: 768px) {
-    .single .entry-header {
-      padding-top: 19.22747px; } }
-  @media only screen and (max-width: 320px) {
-    .single .entry-header {
-      padding-top: 16.71642px; } }
-  @media only screen and (max-width: 1360px) {
-    .single .entry-header {
-      padding-bottom: 32.70073px; } }
-  @media only screen and (max-width: 1024px) {
-    .single .entry-header {
-      padding-bottom: 26.77291px; } }
-  @media only screen and (max-width: 768px) {
-    .single .entry-header {
-      padding-bottom: 22.66442px; } }
-  @media only screen and (max-width: 320px) {
-    .single .entry-header {
-      padding-bottom: 19.64912px; } }
+  padding-top: var(--f28);
+  padding-bottom: var(--f9); }
 
 .single .entry-title {
   font-family: "Lora", serif;
-  font-size: 72px;
+  font-size: var(--f29);
   line-height: 1.2;
   font-weight: 700; }
-  @media only screen and (max-width: 1360px) {
-    .single .entry-title {
-      font-size: 58.99441px; } }
-  @media only screen and (max-width: 1024px) {
-    .single .entry-title {
-      font-size: 49.96845px; } }
-  @media only screen and (max-width: 768px) {
-    .single .entry-title {
-      font-size: 43.33789px; } }
-  @media only screen and (max-width: 400px) {
-    .single .entry-title {
-      font-size: 38.26087px; } }
   .single .entry-title:not(:first-child) {
-    margin-top: 14px; }
-    @media only screen and (max-width: 1360px) {
-      .single .entry-title:not(:first-child) {
-        margin-top: 12.89431px; } }
-    @media only screen and (max-width: 1024px) {
-      .single .entry-title:not(:first-child) {
-        margin-top: 11.95049px; } }
-    @media only screen and (max-width: 768px) {
-      .single .entry-title:not(:first-child) {
-        margin-top: 11.13541px; } }
-    @media only screen and (max-width: 320px) {
-      .single .entry-title:not(:first-child) {
-        margin-top: 10.42442px; } }
+    margin-top: var(--f7); }
   .single .entry-title:not(:last-child) {
-    margin-bottom: 14px; }
-    @media only screen and (max-width: 1360px) {
-      .single .entry-title:not(:last-child) {
-        margin-bottom: 12.89431px; } }
-    @media only screen and (max-width: 1024px) {
-      .single .entry-title:not(:last-child) {
-        margin-bottom: 11.95049px; } }
-    @media only screen and (max-width: 768px) {
-      .single .entry-title:not(:last-child) {
-        margin-bottom: 11.13541px; } }
-    @media only screen and (max-width: 320px) {
-      .single .entry-title:not(:last-child) {
-        margin-bottom: 10.42442px; } }
+    margin-bottom: var(--f7); }
 
 .single .entry-header,
 .page .entry-header {
@@ -1998,23 +1081,7 @@ h4 {
     content: "";
     position: absolute;
     top: 100%;
-    padding-top: 112px; }
-    @media only screen and (max-width: 1360px) {
-      .single .entry-header:after,
-      .page .entry-header:after {
-        padding-top: 80.35874px; } }
-    @media only screen and (max-width: 1024px) {
-      .single .entry-header:after,
-      .page .entry-header:after {
-        padding-top: 62.65734px; } }
-    @media only screen and (max-width: 768px) {
-      .single .entry-header:after,
-      .page .entry-header:after {
-        padding-top: 51.3467px; } }
-    @media only screen and (max-width: 320px) {
-      .single .entry-header:after,
-      .page .entry-header:after {
-        padding-top: 43.49515px; } }
+    padding-top: var(--f30); }
 
 .page .o-layout__main .entry-header {
   padding-top: 0; }
@@ -2024,28 +1091,12 @@ h4 {
   margin-bottom: 0;
   padding-top: 0;
   padding-bottom: 0;
-  /* These are technically the same, but use both */
   overflow-wrap: break-word;
   word-wrap: break-word;
-  /* This is the dangerous one in WebKit, as it breaks things wherever */
-  /* Instead use this non-standard one: */
-  word-break: break-word;
-  /* Adds a hyphen where the word breaks, if supported (No Blink) */ }
+  word-break: break-word; }
 
 .single .entry-thumbnail {
-  padding-bottom: 56px; }
-  @media only screen and (max-width: 1360px) {
-    .single .entry-thumbnail {
-      padding-bottom: 42.87081px; } }
-  @media only screen and (max-width: 1024px) {
-    .single .entry-thumbnail {
-      padding-bottom: 34.72868px; } }
-  @media only screen and (max-width: 768px) {
-    .single .entry-thumbnail {
-      padding-bottom: 29.18567px; } }
-  @media only screen and (max-width: 320px) {
-    .single .entry-thumbnail {
-      padding-bottom: 25.16854px; } }
+  padding-bottom: var(--f27); }
   .single .entry-thumbnail img {
     display: block;
     width: 100%; }
@@ -2082,19 +1133,7 @@ h4 {
   position: relative; }
 
 .c-page .entry-header {
-  margin-bottom: 28px; }
-  @media only screen and (max-width: 1360px) {
-    .c-page .entry-header {
-      margin-bottom: 22.17822px; } }
-  @media only screen and (max-width: 1024px) {
-    .c-page .entry-header {
-      margin-bottom: 18.36066px; } }
-  @media only screen and (max-width: 768px) {
-    .c-page .entry-header {
-      margin-bottom: 15.66434px; } }
-  @media only screen and (max-width: 320px) {
-    .c-page .entry-header {
-      margin-bottom: 13.65854px; } }
+  margin-bottom: var(--f11); }
 
 .c-burger {
   position: relative;
@@ -2117,30 +1156,20 @@ h4 {
   left: 0; }
 
 .c-burger__slice--top {
-  -webkit-transform: translateY(-0.34211em);
           transform: translateY(-0.34211em); }
 
 .c-burger__slice--bottom {
-  -webkit-transform: translateY(0.34211em);
           transform: translateY(0.34211em); }
-
-/*
-Provides a simple transition where the slice in the middle fades out
-and the top and bottom ones rotate to form an X
- */
 .c-burger--fade .c-burger__slice {
-  -webkit-transition: all 0.4s ease-in-out;
   transition: all 0.4s ease-in-out; }
 
 .c-navbar__checkbox:checked ~ * .c-burger--fade .c-burger__slice--top {
-  -webkit-transform: rotate(45deg);
           transform: rotate(45deg); }
 
 .c-navbar__checkbox:checked ~ * .c-burger--fade .c-burger__slice--middle {
   opacity: 0; }
 
 .c-navbar__checkbox:checked ~ * .c-burger--fade .c-burger__slice--bottom {
-  -webkit-transform: rotate(-45deg);
           transform: rotate(-45deg); }
 
 @media only screen and (min-width: 42.5em) {
@@ -2148,26 +1177,15 @@ and the top and bottom ones rotate to form an X
     font-size: 24px; } }
 
 .c-branding {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
           justify-content: center;
-  -ms-flex-wrap: wrap;
       flex-wrap: wrap;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
           align-items: center; }
   .c-branding > [rel="home"] {
-    -webkit-box-flex: 0;
-        -ms-flex: 0 0 100%;
             flex: 0 0 100%; }
   @media not screen and (min-width: 62.5em) {
     .c-branding {
       -webkit-box-orient: vertical;
-      -webkit-box-direction: normal;
-          -ms-flex-direction: column;
               flex-direction: column; } }
   .c-branding a,
   .c-branding img {
@@ -2177,9 +1195,6 @@ and the top and bottom ones rotate to form an X
     height: auto;
     margin-left: auto;
     margin-right: auto;
-    -webkit-transition: opacity 0.15s ease-out, -webkit-filter 0.3s ease-in-out;
-    transition: opacity 0.15s ease-out, -webkit-filter 0.3s ease-in-out;
-    transition: filter 0.3s ease-in-out, opacity 0.15s ease-out;
     transition: filter 0.3s ease-in-out, opacity 0.15s ease-out, -webkit-filter 0.3s ease-in-out; }
 
 .c-navbar__zone--middle .c-branding {
@@ -2198,9 +1213,7 @@ and the top and bottom ones rotate to form an X
 
 .c-logo__default {
   will-change: opacity;
-  -webkit-transition: all 0.2s ease;
   transition: all 0.2s ease;
-  -webkit-transition-property: opacity;
   transition-property: opacity; }
 
 @media not screen and (min-width: 62.5em) {
@@ -2227,12 +1240,8 @@ and the top and bottom ones rotate to form an X
     position: absolute;
     top: 0;
     left: -100%;
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
     -webkit-box-orient: vertical;
-    -webkit-box-direction: normal;
-        -ms-flex-direction: column;
             flex-direction: column;
     width: 75vw;
     height: 100vh !important;
@@ -2240,7 +1249,6 @@ and the top and bottom ones rotate to form an X
     overflow-y: auto;
     background: #FBFBFB;
     border: 0 solid transparent;
-    -webkit-transition: all 0.3s ease-in-out;
     transition: all 0.3s ease-in-out;
     -webkit-overflow-scrolling: touch; }
     .c-navbar__checkbox:checked ~ .c-navbar__content {
@@ -2253,38 +1261,21 @@ and the top and bottom ones rotate to form an X
     top: 0;
     left: 0;
     z-index: 1;
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-align: center;
-        -ms-flex-align: center;
             align-items: center;
     cursor: pointer; }
     .c-navbar__label > * {
-      -ms-flex-negative: 0;
           flex-shrink: 0; }
   .c-navbar__label {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-align: center;
-        -ms-flex-align: center;
             align-items: center;
-    -webkit-box-pack: center;
-        -ms-flex-pack: center;
             justify-content: center;
     height: 100%; } }
 
 @media only screen and (min-width: 62.5em) {
   .c-navbar, .c-navbar__content {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-pack: center;
-        -ms-flex-pack: center;
             justify-content: center;
-    -webkit-box-align: center;
-        -ms-flex-align: center;
             align-items: center; }
   .u-header-height {
     height: 53px; }
@@ -2295,22 +1286,12 @@ and the top and bottom ones rotate to form an X
   .c-navbar__content {
     width: 100%; }
   .c-navbar__zone {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-pack: justify;
-        -ms-flex-pack: justify;
             justify-content: space-between;
-    -webkit-box-align: center;
-        -ms-flex-align: center;
             align-items: center; }
     .c-navbar__zone:first-child:not(:last-child), .c-navbar__zone:last-child:not(:first-child) {
-      -webkit-box-flex: 1;
-          -ms-flex: 1 1 0px;
               flex: 1 1 0; }
   .c-navbar__zone--push-right {
-    -webkit-box-pack: end;
-        -ms-flex-pack: end;
             justify-content: flex-end;
     text-align: right; }
   .c-navbar__checkbox,
@@ -2343,7 +1324,6 @@ and the top and bottom ones rotate to form an X
       width: 100%;
       margin: 0; } }
 
-
 .custom-logo-link img {
   max-height: 140px; }
 
@@ -2353,75 +1333,25 @@ and the top and bottom ones rotate to form an X
   line-height: 1;
   font-weight: 700;
   text-transform: none; }
-  @media only screen and (max-width: 1360px) {
-    .site-title {
-      font-size: 101.81818px; } }
-  @media only screen and (max-width: 1024px) {
-    .site-title {
-      font-size: 80px; } }
-  @media only screen and (max-width: 768px) {
-    .site-title {
-      font-size: 65.88235px; } }
-  @media only screen and (max-width: 400px) {
-    .site-title {
-      font-size: 56px; } }
 
 .u-header-background {
   background-color: #E7F2F8; }
 
 .c-navbar {
   font-family: "Montserrat", sans-serif;
-  font-size: 16px;
+  font-size: var(--f32);
   line-height: 1;
   font-weight: normal;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  -webkit-transition: all 0.2s ease;
   transition: all 0.2s ease;
-  -webkit-transition-property: color;
   transition-property: color; }
-  @media only screen and (max-width: 1360px) {
-    .c-navbar {
-      font-size: 15.07475px; } }
-  @media only screen and (max-width: 1024px) {
-    .c-navbar {
-      font-size: 14.25065px; } }
-  @media only screen and (max-width: 768px) {
-    .c-navbar {
-      font-size: 13.51199px; } }
-  @media only screen and (max-width: 400px) {
-    .c-navbar {
-      font-size: 12.84613px; } }
 
 .c-navbar ul {
   margin-left: -56px; }
-  @media only screen and (max-width: 1360px) {
-    .c-navbar ul {
-      margin-left: -42.87081px; } }
-  @media only screen and (max-width: 1024px) {
-    .c-navbar ul {
-      margin-left: -34.72868px; } }
-  @media only screen and (max-width: 768px) {
-    .c-navbar ul {
-      margin-left: -29.18567px; } }
-  @media only screen and (max-width: 320px) {
-    .c-navbar ul {
-      margin-left: -25.16854px; } }
 
 .c-navbar li {
   margin-left: 56px; }
-  @media only screen and (max-width: 1360px) {
-    .c-navbar li {
-      margin-left: 42.87081px; } }
-  @media only screen and (max-width: 1024px) {
-    .c-navbar li {
-      margin-left: 34.72868px; } }
-  @media only screen and (max-width: 768px) {
-    .c-navbar li {
-      margin-left: 29.18567px; } }
-  @media only screen and (max-width: 320px) {
-    .c-navbar li {
-      margin-left: 25.16854px; } }
 
 .c-navbar a, .c-navbar a:hover, .c-navbar a:active {
   color: inherit; }
@@ -2437,30 +1367,6 @@ and the top and bottom ones rotate to form an X
 .u-header-sides-spacing {
   padding-left: 30px;
   padding-right: 30px; }
-  @media only screen and (max-width: 1360px) {
-    .u-header-sides-spacing {
-      padding-left: 23.7037px; } }
-  @media only screen and (max-width: 1024px) {
-    .u-header-sides-spacing {
-      padding-left: 19.59184px; } }
-  @media only screen and (max-width: 768px) {
-    .u-header-sides-spacing {
-      padding-left: 16.69565px; } }
-  @media only screen and (max-width: 320px) {
-    .u-header-sides-spacing {
-      padding-left: 14.54545px; } }
-  @media only screen and (max-width: 1360px) {
-    .u-header-sides-spacing {
-      padding-right: 23.7037px; } }
-  @media only screen and (max-width: 1024px) {
-    .u-header-sides-spacing {
-      padding-right: 19.59184px; } }
-  @media only screen and (max-width: 768px) {
-    .u-header-sides-spacing {
-      padding-right: 16.69565px; } }
-  @media only screen and (max-width: 320px) {
-    .u-header-sides-spacing {
-      padding-right: 14.54545px; } }
 
 .u-site-header-full-width .site-header .u-container-width {
   max-width: none; }
@@ -2480,34 +1386,15 @@ and the top and bottom ones rotate to form an X
     display: block;
     margin-bottom: 0;
     background-color: inherit;
-    -webkit-transition: -webkit-transform 0.3s ease-out;
-    transition: -webkit-transform 0.3s ease-out;
-    transition: transform 0.3s ease-out;
     transition: transform 0.3s ease-out, -webkit-transform 0.3s ease-out;
-    -webkit-transform-origin: 50% 0;
             transform-origin: 50% 0;
-    -webkit-transform: scale(1, 0);
             transform: scale(1, 0);
-    height: 170px; }
-    @media only screen and (max-width: 1360px) {
-      .site-header:after {
-        height: 114.52632px; } }
-    @media only screen and (max-width: 1024px) {
-      .site-header:after {
-        height: 86.34921px; } }
-    @media only screen and (max-width: 768px) {
-      .site-header:after {
-        height: 69.29936px; } }
-    @media only screen and (max-width: 320px) {
-      .site-header:after {
-        height: 57.87234px; } }
+    height: var(--f35); }
 
 .site-header a {
-  -webkit-transition: color 0.2s ease-out;
   transition: color 0.2s ease-out; }
 
 .has-extended-header-background .site-header:after {
-  -webkit-transform: scale(1, 1);
           transform: scale(1, 1); }
 
 a[rel='home'] {
@@ -2515,101 +1402,39 @@ a[rel='home'] {
 
 .c-navbar__content[class] {
   -webkit-box-orient: vertical;
-  -webkit-box-direction: normal;
-      -ms-flex-flow: column wrap;
           flex-flow: column wrap;
   padding-left: 0;
   padding-right: 0; }
 
 .c-navbar__zone {
   width: 100%;
-  -ms-flex-preferred-size: 100%;
       flex-basis: 100%;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
           justify-content: center;
   text-align: center; }
 
 .c-navbar__zone--left {
-  margin-top: 14px;
-  margin-bottom: 21px;
+  margin-top: var(--f7);
+  margin-bottom: var(--f1);
   min-height: 52px;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
           justify-content: space-between;
-  -ms-flex-wrap: nowrap;
       flex-wrap: nowrap; }
-  @media only screen and (max-width: 1360px) {
-    .c-navbar__zone--left {
-      margin-top: 12.89431px; } }
-  @media only screen and (max-width: 1024px) {
-    .c-navbar__zone--left {
-      margin-top: 11.95049px; } }
-  @media only screen and (max-width: 768px) {
-    .c-navbar__zone--left {
-      margin-top: 11.13541px; } }
-  @media only screen and (max-width: 320px) {
-    .c-navbar__zone--left {
-      margin-top: 10.42442px; } }
-  @media only screen and (max-width: 1360px) {
-    .c-navbar__zone--left {
-      margin-bottom: 16.77903px; } }
-  @media only screen and (max-width: 1024px) {
-    .c-navbar__zone--left {
-      margin-bottom: 13.97089px; } }
-  @media only screen and (max-width: 768px) {
-    .c-navbar__zone--left {
-      margin-bottom: 11.96794px; } }
-  @media only screen and (max-width: 320px) {
-    .c-navbar__zone--left {
-      margin-bottom: 10.46729px; } }
   @media not screen and (min-width: 62.5em) {
     .c-navbar__zone--left {
-      -webkit-box-ordinal-group: 4;
-          -ms-flex-order: 3;
               order: 3;
       padding-bottom: 2em; } }
 
 .c-navbar__zone--middle {
-  margin-top: 35px;
-  margin-bottom: 42px; }
-  @media only screen and (max-width: 1360px) {
-    .c-navbar__zone--middle {
-      margin-top: 27.48466px; } }
-  @media only screen and (max-width: 1024px) {
-    .c-navbar__zone--middle {
-      margin-top: 22.62626px; } }
-  @media only screen and (max-width: 768px) {
-    .c-navbar__zone--middle {
-      margin-top: 19.22747px; } }
-  @media only screen and (max-width: 320px) {
-    .c-navbar__zone--middle {
-      margin-top: 16.71642px; } }
-  @media only screen and (max-width: 1360px) {
-    .c-navbar__zone--middle {
-      margin-bottom: 32.70073px; } }
-  @media only screen and (max-width: 1024px) {
-    .c-navbar__zone--middle {
-      margin-bottom: 26.77291px; } }
-  @media only screen and (max-width: 768px) {
-    .c-navbar__zone--middle {
-      margin-bottom: 22.66442px; } }
-  @media only screen and (max-width: 320px) {
-    .c-navbar__zone--middle {
-      margin-bottom: 19.64912px; } }
+  margin-top: var(--f28);
+  margin-bottom: var(--f9); }
 
 .c-navbar__zone--right {
   position: relative;
   z-index: 7000; }
   @media not screen and (min-width: 62.5em) {
     .c-navbar__zone--right {
-      -webkit-box-ordinal-group: 2;
-          -ms-flex-order: 1;
               order: 1; } }
   @media only screen and (min-width: 62.5em) {
     .c-navbar__zone--right[class].c-navbar__zone--right {
-      -webkit-box-flex: initial;
-          -ms-flex: initial;
               flex: initial; } }
 
 @media not screen and (min-width: 62.5em) {
@@ -2619,15 +1444,10 @@ a[rel='home'] {
     z-index: 9100;
     width: 300px;
     -webkit-box-orient: vertical;
-    -webkit-box-direction: reverse;
-        -ms-flex-flow: column-reverse nowrap;
             flex-flow: column-reverse nowrap;
-    -webkit-box-pack: justify;
-        -ms-flex-pack: justify;
             justify-content: space-between;
     padding-top: 80px;
     background-color: #F7F6F5;
-    -webkit-transition: left 0.3s ease-in-out;
     transition: left 0.3s ease-in-out; }
     .c-navbar__content .c-navbar__zone--middle {
       display: none; } }
@@ -2644,13 +1464,11 @@ a[rel='home'] {
     background-color: #383C50;
     opacity: 0;
     pointer-events: none;
-    -webkit-transition: opacity 0.3s ease-in-out;
     transition: opacity 0.3s ease-in-out; }
     .nav--is-open .c-navbar:after {
       opacity: .3;
       pointer-events: auto; }
   .c-navbar__zone {
-    -ms-flex-preferred-size: initial;
         flex-basis: initial; }
   .c-navbar__label {
     position: absolute;
@@ -2668,13 +1486,12 @@ a[rel='home'] {
     letter-spacing: 0.1em;
     text-transform: uppercase;
     opacity: 1;
-    -webkit-transition: opacity 0.3s ease-in-out;
     transition: opacity 0.3s ease-in-out; }
     .nav--is-open .c-navbar__label-text {
       opacity: 0; } }
 
 .site-title {
-  font-size: 100px; }
+  font-size: var(--f31); }
   @media only screen and (min-width: 42.5em) {
     .site-title {
       font-size: 140px; } }
@@ -2689,7 +1506,7 @@ a[rel='home'] {
   margin-top: 14px;
   padding: 0 10px;
   border-radius: 10px;
-  font-size: 14px;
+  font-size: var(--f26);
   line-height: 1;
   font-family: "Montserrat", sans-serif;
   font-weight: normal;
@@ -2697,41 +1514,13 @@ a[rel='home'] {
   text-transform: uppercase;
   background: #E7F2F8;
   mix-blend-mode: difference; }
-  @media only screen and (max-width: 1360px) {
-    .site-description {
-      margin-top: 12.89431px; } }
-  @media only screen and (max-width: 1024px) {
-    .site-description {
-      margin-top: 11.95049px; } }
-  @media only screen and (max-width: 768px) {
-    .site-description {
-      margin-top: 11.13541px; } }
-  @media only screen and (max-width: 320px) {
-    .site-description {
-      margin-top: 10.42442px; } }
-  @media only screen and (max-width: 1360px) {
-    .site-description {
-      font-size: 13.23724px; } }
-  @media only screen and (max-width: 1024px) {
-    .site-description {
-      font-size: 12.5533px; } }
-  @media only screen and (max-width: 768px) {
-    .site-description {
-      font-size: 11.93657px; } }
-  @media only screen and (max-width: 400px) {
-    .site-description {
-      font-size: 11.37759px; } }
   @media not screen and (min-width: 62.5em) {
     .site-description {
       display: none; } }
 
 @media not screen and (min-width: 62.5em) {
   .c-navbar {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-pack: justify;
-        -ms-flex-pack: justify;
             justify-content: space-between; } }
 
 @media only screen and (min-width: 62.5em) {
@@ -2763,57 +1552,23 @@ a[rel='home'] {
     margin-bottom: 0; }
   .c-navbar .menu.menu--primary > li,
   .c-navbar .menu.menu--primary > li > a {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-pack: center;
-        -ms-flex-pack: center;
             justify-content: center;
-    -webkit-box-align: stretch;
-        -ms-flex-align: stretch;
             align-items: stretch; }
     @media not screen and (min-width: 62.5em) {
       .c-navbar .menu.menu--primary > li,
       .c-navbar .menu.menu--primary > li > a {
-        -webkit-box-pack: start;
-            -ms-flex-pack: start;
                 justify-content: flex-start; }
         .c-navbar .menu.menu--primary > li.menu-item-has-children,
         .c-navbar .menu.menu--primary > li > a.menu-item-has-children {
           display: block; } }
   .c-navbar .menu.menu--primary > li > a {
-    -webkit-box-align: center;
-        -ms-flex-align: center;
             align-items: center; }
   .c-navbar .menu .sub-menu {
-    padding-top: 7px;
-    padding-bottom: 7px;
+    padding-top: var(--f10);
+    padding-bottom: var(--f10);
     margin-left: 0;
     padding-left: 0; }
-    @media only screen and (max-width: 1360px) {
-      .c-navbar .menu .sub-menu {
-        padding-top: 6.92576px; } }
-    @media only screen and (max-width: 1024px) {
-      .c-navbar .menu .sub-menu {
-        padding-top: 6.85309px; } }
-    @media only screen and (max-width: 768px) {
-      .c-navbar .menu .sub-menu {
-        padding-top: 6.78192px; } }
-    @media only screen and (max-width: 320px) {
-      .c-navbar .menu .sub-menu {
-        padding-top: 6.71221px; } }
-    @media only screen and (max-width: 1360px) {
-      .c-navbar .menu .sub-menu {
-        padding-bottom: 6.92576px; } }
-    @media only screen and (max-width: 1024px) {
-      .c-navbar .menu .sub-menu {
-        padding-bottom: 6.85309px; } }
-    @media only screen and (max-width: 768px) {
-      .c-navbar .menu .sub-menu {
-        padding-bottom: 6.78192px; } }
-    @media only screen and (max-width: 320px) {
-      .c-navbar .menu .sub-menu {
-        padding-bottom: 6.71221px; } }
 
 .c-navbar__content {
   padding-left: 0;
@@ -2826,16 +1581,9 @@ a[rel='home'] {
     padding-left: 0; } }
 
 .menu--primary {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
           justify-content: center;
-  -webkit-box-align: stretch;
-      -ms-flex-align: stretch;
           align-items: stretch;
-  -ms-flex-line-pack: center;
       align-content: center; }
   .menu--primary li[class*='children'] {
     position: static; }
@@ -2864,16 +1612,10 @@ a[rel='home'] {
         width: 100%;
         height: 4px;
         background-color: currentColor;
-        -webkit-transform-origin: 0 0;
                 transform-origin: 0 0;
-        -webkit-transform: scale(1, 0);
                 transform: scale(1, 0);
-        -webkit-transition: -webkit-transform 0.3s cubic-bezier(0.18, 0.61, 0.43, 0.99);
-        transition: -webkit-transform 0.3s cubic-bezier(0.18, 0.61, 0.43, 0.99);
-        transition: transform 0.3s cubic-bezier(0.18, 0.61, 0.43, 0.99);
         transition: transform 0.3s cubic-bezier(0.18, 0.61, 0.43, 0.99), -webkit-transform 0.3s cubic-bezier(0.18, 0.61, 0.43, 0.99); }
     .menu--primary > li:hover > a:before {
-      -webkit-transform: scale(1, 1);
               transform: scale(1, 1); }
     .menu--primary .sub-menu {
       top: 100%;
@@ -2891,19 +1633,13 @@ a[rel='home'] {
         width: 100%;
         height: 100%;
         background-color: #171717;
-        -webkit-transition: -webkit-transform 0.3s cubic-bezier(0.18, 0.61, 0.43, 0.99);
-        transition: -webkit-transform 0.3s cubic-bezier(0.18, 0.61, 0.43, 0.99);
-        transition: transform 0.3s cubic-bezier(0.18, 0.61, 0.43, 0.99);
         transition: transform 0.3s cubic-bezier(0.18, 0.61, 0.43, 0.99), -webkit-transform 0.3s cubic-bezier(0.18, 0.61, 0.43, 0.99);
-        -webkit-transform-origin: 0 0;
                 transform-origin: 0 0;
-        -webkit-transform: scale(1, 0);
                 transform: scale(1, 0);
         pointer-events: none; }
       .menu--primary .sub-menu.sub-menu li {
         width: auto;
         opacity: 0;
-        -webkit-transition: opacity 0.3s cubic-bezier(0.18, 0.61, 0.43, 0.99);
         transition: opacity 0.3s cubic-bezier(0.18, 0.61, 0.43, 0.99); } }
   @media only screen and (min-width: 62.5em) and (min-width: 62.5em) {
     .menu--primary .sub-menu.sub-menu li a {
@@ -2914,7 +1650,6 @@ a[rel='home'] {
         padding-top: 16px;
         padding-bottom: 16px;
         color: inherit;
-        -webkit-transition: opacity 0.3s ease-in;
         transition: opacity 0.3s ease-in; } }
     @media only screen and (min-width: 62.5em) and (max-width: 1360px) {
       .menu--primary .sub-menu a {
@@ -2964,7 +1699,6 @@ a[rel='home'] {
       position: absolute;
       left: 100%;
       top: 50%;
-      -webkit-transform: translateY(-0.6em);
               transform: translateY(-0.6em);
       margin-left: 10px;
       background-color: transparent;
@@ -2992,19 +1726,13 @@ a[rel='home'] {
       font-size: 24px;
       line-height: 24px; }
   .c-navbar--dropdown {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-align: center;
-        -ms-flex-align: center;
             align-items: center; }
     .c-navbar--dropdown .menu-main-menu-container[class] {
       border-width: 0; }
   .c-navbar__checkbox {
     display: none; }
   .c-navbar__label {
-    -webkit-box-flex: 1;
-        -ms-flex: 1;
             flex: 1;
     max-width: 28px;
     min-height: 30px;
@@ -3034,185 +1762,50 @@ a[rel='home'] {
 
 .u-footer-top-spacing {
   padding-top: 112px; }
-  @media only screen and (max-width: 1360px) {
-    .u-footer-top-spacing {
-      padding-top: 80.35874px; } }
-  @media only screen and (max-width: 1024px) {
-    .u-footer-top-spacing {
-      padding-top: 62.65734px; } }
-  @media only screen and (max-width: 768px) {
-    .u-footer-top-spacing {
-      padding-top: 51.3467px; } }
-  @media only screen and (max-width: 320px) {
-    .u-footer-top-spacing {
-      padding-top: 43.49515px; } }
 
 .u-footer-bottom-spacing {
   padding-bottom: 112px; }
-  @media only screen and (max-width: 1360px) {
-    .u-footer-bottom-spacing {
-      padding-bottom: 80.35874px; } }
-  @media only screen and (max-width: 1024px) {
-    .u-footer-bottom-spacing {
-      padding-bottom: 62.65734px; } }
-  @media only screen and (max-width: 768px) {
-    .u-footer-bottom-spacing {
-      padding-bottom: 51.3467px; } }
-  @media only screen and (max-width: 320px) {
-    .u-footer-bottom-spacing {
-      padding-bottom: 43.49515px; } }
 
 .u-footer-background {
   background-color: #FFF; }
-
-/* Jetpack Recipe */
 div.jetpack-recipe {
   position: relative;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -ms-flex-wrap: wrap;
       flex-wrap: wrap;
   max-width: none !important;
-  margin-bottom: 49px;
-  margin-top: 35px;
+  margin-bottom: var(--f38);
+  margin-top: var(--f28);
   margin-right: 0;
   margin-left: 0;
   border: 0;
   padding: 0;
   clear: left; }
-  @media only screen and (max-width: 1360px) {
-    div.jetpack-recipe {
-      margin-bottom: 37.82871px; } }
-  @media only screen and (max-width: 1024px) {
-    div.jetpack-recipe {
-      margin-bottom: 30.8055px; } }
-  @media only screen and (max-width: 768px) {
-    div.jetpack-recipe {
-      margin-bottom: 25.98177px; } }
-  @media only screen and (max-width: 320px) {
-    div.jetpack-recipe {
-      margin-bottom: 22.46418px; } }
-  @media only screen and (max-width: 1360px) {
-    div.jetpack-recipe {
-      margin-top: 27.48466px; } }
-  @media only screen and (max-width: 1024px) {
-    div.jetpack-recipe {
-      margin-top: 22.62626px; } }
-  @media only screen and (max-width: 768px) {
-    div.jetpack-recipe {
-      margin-top: 19.22747px; } }
-  @media only screen and (max-width: 320px) {
-    div.jetpack-recipe {
-      margin-top: 16.71642px; } }
   div.jetpack-recipe .jetpack-recipe-title,
   div.jetpack-recipe .jetpack-recipe-ingredients-title,
   div.jetpack-recipe .jetpack-recipe-directions-title {
     font-family: "Lora", serif;
-    font-size: 24px;
+    font-size: var(--f5);
     line-height: 1.3;
     font-weight: 700;
     color: inherit; }
-    @media only screen and (max-width: 1360px) {
-      div.jetpack-recipe .jetpack-recipe-title,
-      div.jetpack-recipe .jetpack-recipe-ingredients-title,
-      div.jetpack-recipe .jetpack-recipe-directions-title {
-        font-size: 22.05072px; } }
-    @media only screen and (max-width: 1024px) {
-      div.jetpack-recipe .jetpack-recipe-title,
-      div.jetpack-recipe .jetpack-recipe-ingredients-title,
-      div.jetpack-recipe .jetpack-recipe-directions-title {
-        font-size: 20.39429px; } }
-    @media only screen and (max-width: 768px) {
-      div.jetpack-recipe .jetpack-recipe-title,
-      div.jetpack-recipe .jetpack-recipe-ingredients-title,
-      div.jetpack-recipe .jetpack-recipe-directions-title {
-        font-size: 18.96933px; } }
-    @media only screen and (max-width: 400px) {
-      div.jetpack-recipe .jetpack-recipe-title,
-      div.jetpack-recipe .jetpack-recipe-ingredients-title,
-      div.jetpack-recipe .jetpack-recipe-directions-title {
-        font-size: 17.7305px; } }
     div.jetpack-recipe .jetpack-recipe-title:not(:last-child),
     div.jetpack-recipe .jetpack-recipe-ingredients-title:not(:last-child),
     div.jetpack-recipe .jetpack-recipe-directions-title:not(:last-child) {
-      margin-bottom: 14px; }
-      @media only screen and (max-width: 1360px) {
-        div.jetpack-recipe .jetpack-recipe-title:not(:last-child),
-        div.jetpack-recipe .jetpack-recipe-ingredients-title:not(:last-child),
-        div.jetpack-recipe .jetpack-recipe-directions-title:not(:last-child) {
-          margin-bottom: 12.89431px; } }
-      @media only screen and (max-width: 1024px) {
-        div.jetpack-recipe .jetpack-recipe-title:not(:last-child),
-        div.jetpack-recipe .jetpack-recipe-ingredients-title:not(:last-child),
-        div.jetpack-recipe .jetpack-recipe-directions-title:not(:last-child) {
-          margin-bottom: 11.95049px; } }
-      @media only screen and (max-width: 768px) {
-        div.jetpack-recipe .jetpack-recipe-title:not(:last-child),
-        div.jetpack-recipe .jetpack-recipe-ingredients-title:not(:last-child),
-        div.jetpack-recipe .jetpack-recipe-directions-title:not(:last-child) {
-          margin-bottom: 11.13541px; } }
-      @media only screen and (max-width: 320px) {
-        div.jetpack-recipe .jetpack-recipe-title:not(:last-child),
-        div.jetpack-recipe .jetpack-recipe-ingredients-title:not(:last-child),
-        div.jetpack-recipe .jetpack-recipe-directions-title:not(:last-child) {
-          margin-bottom: 10.42442px; } }
+      margin-bottom: var(--f7); }
   div.jetpack-recipe .jetpack-recipe-title.jetpack-recipe-title {
-    margin-bottom: 42px;
-    -webkit-box-ordinal-group: 2;
-        -ms-flex-order: 1;
+    margin-bottom: var(--f9);
             order: 1;
     width: 100%;
     border-bottom: 2px solid currentColor;
     padding-top: 0;
-    padding-bottom: 35px; }
-    @media only screen and (max-width: 1360px) {
-      div.jetpack-recipe .jetpack-recipe-title.jetpack-recipe-title {
-        margin-bottom: 32.70073px; } }
-    @media only screen and (max-width: 1024px) {
-      div.jetpack-recipe .jetpack-recipe-title.jetpack-recipe-title {
-        margin-bottom: 26.77291px; } }
-    @media only screen and (max-width: 768px) {
-      div.jetpack-recipe .jetpack-recipe-title.jetpack-recipe-title {
-        margin-bottom: 22.66442px; } }
-    @media only screen and (max-width: 320px) {
-      div.jetpack-recipe .jetpack-recipe-title.jetpack-recipe-title {
-        margin-bottom: 19.64912px; } }
-    @media only screen and (max-width: 1360px) {
-      div.jetpack-recipe .jetpack-recipe-title.jetpack-recipe-title {
-        padding-bottom: 27.48466px; } }
-    @media only screen and (max-width: 1024px) {
-      div.jetpack-recipe .jetpack-recipe-title.jetpack-recipe-title {
-        padding-bottom: 22.62626px; } }
-    @media only screen and (max-width: 768px) {
-      div.jetpack-recipe .jetpack-recipe-title.jetpack-recipe-title {
-        padding-bottom: 19.22747px; } }
-    @media only screen and (max-width: 320px) {
-      div.jetpack-recipe .jetpack-recipe-title.jetpack-recipe-title {
-        padding-bottom: 16.71642px; } }
+    padding-bottom: var(--f28); }
   div.jetpack-recipe .jetpack-recipe-meta {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-ordinal-group: 4;
-        -ms-flex-order: 3;
             order: 3;
-    margin-bottom: 35px;
+    margin-bottom: var(--f28);
     padding-bottom: 0;
     width: 100%;
     position: relative; }
-    @media only screen and (max-width: 1360px) {
-      div.jetpack-recipe .jetpack-recipe-meta {
-        margin-bottom: 27.48466px; } }
-    @media only screen and (max-width: 1024px) {
-      div.jetpack-recipe .jetpack-recipe-meta {
-        margin-bottom: 22.62626px; } }
-    @media only screen and (max-width: 768px) {
-      div.jetpack-recipe .jetpack-recipe-meta {
-        margin-bottom: 19.22747px; } }
-    @media only screen and (max-width: 320px) {
-      div.jetpack-recipe .jetpack-recipe-meta {
-        margin-bottom: 16.71642px; } }
     div.jetpack-recipe .jetpack-recipe-meta:after {
       content: "";
       position: absolute;
@@ -3226,92 +1819,30 @@ div.jetpack-recipe {
       border-left: 0;
       opacity: 0.15; }
     div.jetpack-recipe .jetpack-recipe-meta > li {
-      padding-top: 14px;
-      padding-bottom: 14px;
-      font-size: 18px;
+      padding-top: var(--f7);
+      padding-bottom: var(--f7);
+      font-size: var(--f8);
       padding-right: 0;
       margin-bottom: 0;
-      -webkit-box-flex: 1;
-          -ms-flex-positive: 1;
               flex-grow: 1;
       text-align: center;
       text-transform: capitalize;
       font-style: italic;
       position: relative; }
-      @media only screen and (max-width: 1360px) {
-        div.jetpack-recipe .jetpack-recipe-meta > li {
-          padding-top: 12.89431px; } }
-      @media only screen and (max-width: 1024px) {
-        div.jetpack-recipe .jetpack-recipe-meta > li {
-          padding-top: 11.95049px; } }
-      @media only screen and (max-width: 768px) {
-        div.jetpack-recipe .jetpack-recipe-meta > li {
-          padding-top: 11.13541px; } }
-      @media only screen and (max-width: 320px) {
-        div.jetpack-recipe .jetpack-recipe-meta > li {
-          padding-top: 10.42442px; } }
-      @media only screen and (max-width: 1360px) {
-        div.jetpack-recipe .jetpack-recipe-meta > li {
-          padding-bottom: 12.89431px; } }
-      @media only screen and (max-width: 1024px) {
-        div.jetpack-recipe .jetpack-recipe-meta > li {
-          padding-bottom: 11.95049px; } }
-      @media only screen and (max-width: 768px) {
-        div.jetpack-recipe .jetpack-recipe-meta > li {
-          padding-bottom: 11.13541px; } }
-      @media only screen and (max-width: 320px) {
-        div.jetpack-recipe .jetpack-recipe-meta > li {
-          padding-bottom: 10.42442px; } }
-      @media only screen and (max-width: 1360px) {
-        div.jetpack-recipe .jetpack-recipe-meta > li {
-          font-size: 16.88239px; } }
-      @media only screen and (max-width: 1024px) {
-        div.jetpack-recipe .jetpack-recipe-meta > li {
-          font-size: 15.89544px; } }
-      @media only screen and (max-width: 768px) {
-        div.jetpack-recipe .jetpack-recipe-meta > li {
-          font-size: 15.01752px; } }
-      @media only screen and (max-width: 400px) {
-        div.jetpack-recipe .jetpack-recipe-meta > li {
-          font-size: 14.2315px; } }
       div.jetpack-recipe .jetpack-recipe-meta > li:first-child {
         border-left: 0; }
       div.jetpack-recipe .jetpack-recipe-meta > li strong {
         display: inline;
         margin-right: 8px;
         font-family: "Montserrat", sans-serif;
-        font-size: 14px;
+        font-size: var(--f26);
         line-height: 1.2;
         font-weight: 700;
         letter-spacing: 0.1em;
         text-transform: uppercase;
         font-style: normal; }
-        @media only screen and (max-width: 1360px) {
-          div.jetpack-recipe .jetpack-recipe-meta > li strong {
-            font-size: 13.23724px; } }
-        @media only screen and (max-width: 1024px) {
-          div.jetpack-recipe .jetpack-recipe-meta > li strong {
-            font-size: 12.5533px; } }
-        @media only screen and (max-width: 768px) {
-          div.jetpack-recipe .jetpack-recipe-meta > li strong {
-            font-size: 11.93657px; } }
-        @media only screen and (max-width: 400px) {
-          div.jetpack-recipe .jetpack-recipe-meta > li strong {
-            font-size: 11.37759px; } }
         div.jetpack-recipe .jetpack-recipe-meta > li strong:not(:last-child) {
-          margin-bottom: 14px; }
-          @media only screen and (max-width: 1360px) {
-            div.jetpack-recipe .jetpack-recipe-meta > li strong:not(:last-child) {
-              margin-bottom: 12.89431px; } }
-          @media only screen and (max-width: 1024px) {
-            div.jetpack-recipe .jetpack-recipe-meta > li strong:not(:last-child) {
-              margin-bottom: 11.95049px; } }
-          @media only screen and (max-width: 768px) {
-            div.jetpack-recipe .jetpack-recipe-meta > li strong:not(:last-child) {
-              margin-bottom: 11.13541px; } }
-          @media only screen and (max-width: 320px) {
-            div.jetpack-recipe .jetpack-recipe-meta > li strong:not(:last-child) {
-              margin-bottom: 10.42442px; } }
+          margin-bottom: var(--f7); }
       div.jetpack-recipe .jetpack-recipe-meta > li.jetpack-recipe-print {
         display: none; }
       div.jetpack-recipe .jetpack-recipe-meta > li:after {
@@ -3325,63 +1856,18 @@ div.jetpack-recipe {
         border-left: 1px solid currentColor;
         opacity: 0.15; }
   div.jetpack-recipe .jetpack-recipe-content {
-    -webkit-box-ordinal-group: 5;
-        -ms-flex-order: 4;
             order: 4;
     width: 100%;
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -ms-flex-wrap: wrap;
         flex-wrap: wrap; }
     div.jetpack-recipe .jetpack-recipe-content p {
       width: 100%; }
   div.jetpack-recipe .jetpack-recipe-ingredients {
-    padding-bottom: 112px;
-    padding-right: 56px;
-    font-size: 15px;
-    -webkit-box-flex: 1;
-        -ms-flex: 1 1 33%;
+    padding-bottom: var(--f30);
+    padding-right: var(--f27);
+    font-size: var(--f39);
             flex: 1 1 33%;
-    -webkit-box-ordinal-group: 2;
-        -ms-flex-order: 1;
             order: 1; }
-    @media only screen and (max-width: 1360px) {
-      div.jetpack-recipe .jetpack-recipe-ingredients {
-        padding-bottom: 80.35874px; } }
-    @media only screen and (max-width: 1024px) {
-      div.jetpack-recipe .jetpack-recipe-ingredients {
-        padding-bottom: 62.65734px; } }
-    @media only screen and (max-width: 768px) {
-      div.jetpack-recipe .jetpack-recipe-ingredients {
-        padding-bottom: 51.3467px; } }
-    @media only screen and (max-width: 320px) {
-      div.jetpack-recipe .jetpack-recipe-ingredients {
-        padding-bottom: 43.49515px; } }
-    @media only screen and (max-width: 1360px) {
-      div.jetpack-recipe .jetpack-recipe-ingredients {
-        padding-right: 42.87081px; } }
-    @media only screen and (max-width: 1024px) {
-      div.jetpack-recipe .jetpack-recipe-ingredients {
-        padding-right: 34.72868px; } }
-    @media only screen and (max-width: 768px) {
-      div.jetpack-recipe .jetpack-recipe-ingredients {
-        padding-right: 29.18567px; } }
-    @media only screen and (max-width: 320px) {
-      div.jetpack-recipe .jetpack-recipe-ingredients {
-        padding-right: 25.16854px; } }
-    @media only screen and (max-width: 1360px) {
-      div.jetpack-recipe .jetpack-recipe-ingredients {
-        font-size: 14.15929px; } }
-    @media only screen and (max-width: 1024px) {
-      div.jetpack-recipe .jetpack-recipe-ingredients {
-        font-size: 13.40782px; } }
-    @media only screen and (max-width: 768px) {
-      div.jetpack-recipe .jetpack-recipe-ingredients {
-        font-size: 12.7321px; } }
-    @media only screen and (max-width: 400px) {
-      div.jetpack-recipe .jetpack-recipe-ingredients {
-        font-size: 12.12121px; } }
     .is-IE div.jetpack-recipe .jetpack-recipe-ingredients {
       max-width: 33%; }
     div.jetpack-recipe .jetpack-recipe-ingredients ul {
@@ -3392,11 +1878,7 @@ div.jetpack-recipe {
     div.jetpack-recipe .jetpack-recipe-ingredients h3 {
       font-size: 1.2em; }
   div.jetpack-recipe div.jetpack-recipe-directions {
-    -webkit-box-flex: 1;
-        -ms-flex: 1 1 67%;
             flex: 1 1 67%;
-    -webkit-box-ordinal-group: 3;
-        -ms-flex-order: 2;
             order: 2; }
     div.jetpack-recipe div.jetpack-recipe-directions ul {
       margin: 0;
@@ -3405,34 +1887,10 @@ div.jetpack-recipe {
       list-style-type: none; }
       div.jetpack-recipe div.jetpack-recipe-directions ul li {
         position: relative;
-        padding-left: 56px;
-        padding-bottom: 14px;
+        padding-left: var(--f40);
+        padding-bottom: var(--f7);
         list-style-type: none;
         line-height: 1.5; }
-        @media only screen and (max-width: 1360px) {
-          div.jetpack-recipe div.jetpack-recipe-directions ul li {
-            padding-left: 42.87081px; } }
-        @media only screen and (max-width: 1024px) {
-          div.jetpack-recipe div.jetpack-recipe-directions ul li {
-            padding-left: 36.72868px; } }
-        @media only screen and (max-width: 768px) {
-          div.jetpack-recipe div.jetpack-recipe-directions ul li {
-            padding-left: 36.18567px; } }
-        @media only screen and (max-width: 320px) {
-          div.jetpack-recipe div.jetpack-recipe-directions ul li {
-            padding-left: 36.16854px; } }
-        @media only screen and (max-width: 1360px) {
-          div.jetpack-recipe div.jetpack-recipe-directions ul li {
-            padding-bottom: 12.89431px; } }
-        @media only screen and (max-width: 1024px) {
-          div.jetpack-recipe div.jetpack-recipe-directions ul li {
-            padding-bottom: 11.95049px; } }
-        @media only screen and (max-width: 768px) {
-          div.jetpack-recipe div.jetpack-recipe-directions ul li {
-            padding-bottom: 11.13541px; } }
-        @media only screen and (max-width: 320px) {
-          div.jetpack-recipe div.jetpack-recipe-directions ul li {
-            padding-bottom: 10.42442px; } }
         div.jetpack-recipe div.jetpack-recipe-directions ul li:before, div.jetpack-recipe div.jetpack-recipe-directions ul li:after {
           position: absolute;
           left: 0;
@@ -3453,61 +1911,27 @@ div.jetpack-recipe {
         div.jetpack-recipe div.jetpack-recipe-directions ul li:last-child {
           padding-bottom: 0; }
   div.jetpack-recipe .jetpack-recipe-print[class] {
-    font-size: 16px;
-    -webkit-box-flex: 0;
-        -ms-flex: 0 0 100%;
+    font-size: var(--f32);
             flex: 0 0 100%;
-    -webkit-box-ordinal-group: 4;
-        -ms-flex-order: 3;
             order: 3; }
-    @media only screen and (max-width: 1360px) {
-      div.jetpack-recipe .jetpack-recipe-print[class] {
-        font-size: 15.07475px; } }
-    @media only screen and (max-width: 1024px) {
-      div.jetpack-recipe .jetpack-recipe-print[class] {
-        font-size: 14.25065px; } }
-    @media only screen and (max-width: 768px) {
-      div.jetpack-recipe .jetpack-recipe-print[class] {
-        font-size: 13.51199px; } }
-    @media only screen and (max-width: 400px) {
-      div.jetpack-recipe .jetpack-recipe-print[class] {
-        font-size: 12.84613px; } }
     div.jetpack-recipe .jetpack-recipe-print[class] a {
       display: inline-block;
-      /* [1] */
       vertical-align: middle;
-      /* [2] */
       text-align: center;
-      /* [4] */
       cursor: pointer;
-      /* [5] */
       padding: 1.1em 1.75em;
       border: 0 solid #222222;
       margin: 0;
       font-family: "Lora", serif;
-      font-size: 16px;
+      font-size: var(--f32);
       color: #FFF;
       background-color: #222;
-      -webkit-transition: all 0.2s cubic-bezier(0, 0, 0.58, 1);
       transition: all 0.2s cubic-bezier(0, 0, 0.58, 1);
       position: relative;
       padding-right: 6.5em;
       text-align: left;
       margin-bottom: 0;
-      -webkit-box-shadow: none;
               box-shadow: none; }
-      @media only screen and (max-width: 1360px) {
-        div.jetpack-recipe .jetpack-recipe-print[class] a {
-          font-size: 15.07475px; } }
-      @media only screen and (max-width: 1024px) {
-        div.jetpack-recipe .jetpack-recipe-print[class] a {
-          font-size: 14.25065px; } }
-      @media only screen and (max-width: 768px) {
-        div.jetpack-recipe .jetpack-recipe-print[class] a {
-          font-size: 13.51199px; } }
-      @media only screen and (max-width: 400px) {
-        div.jetpack-recipe .jetpack-recipe-print[class] a {
-          font-size: 12.84613px; } }
       .u-underlined-links div.jetpack-recipe .jetpack-recipe-print[class] a {
         text-decoration: none; }
       div.jetpack-recipe .jetpack-recipe-print[class] a:before, div.jetpack-recipe .jetpack-recipe-print[class] a:after {
@@ -3517,35 +1941,18 @@ div.jetpack-recipe {
         z-index: 100;
         color: inherit;
         margin-top: -1px;
-        -webkit-transition: all 0.2s cubic-bezier(0, 0, 0.58, 1);
         transition: all 0.2s cubic-bezier(0, 0, 0.58, 1);
-        -webkit-transition-property: -webkit-transform;
-        transition-property: -webkit-transform;
-        transition-property: transform;
         transition-property: transform, -webkit-transform; }
       div.jetpack-recipe .jetpack-recipe-print[class] a:before {
-        width: 35px;
+        width: var(--f28);
         height: 1px;
         background-color: currentColor; }
-        @media only screen and (max-width: 1360px) {
-          div.jetpack-recipe .jetpack-recipe-print[class] a:before {
-            width: 27.48466px; } }
-        @media only screen and (max-width: 1024px) {
-          div.jetpack-recipe .jetpack-recipe-print[class] a:before {
-            width: 22.62626px; } }
-        @media only screen and (max-width: 768px) {
-          div.jetpack-recipe .jetpack-recipe-print[class] a:before {
-            width: 19.22747px; } }
-        @media only screen and (max-width: 320px) {
-          div.jetpack-recipe .jetpack-recipe-print[class] a:before {
-            width: 16.71642px; } }
       div.jetpack-recipe .jetpack-recipe-print[class] a:after {
         display: block;
         width: 0;
         height: 0;
         border-top: 5px solid transparent;
         border-bottom: 5px solid transparent;
-        -webkit-transform: translate(0, calc(0.5px - 50%));
                 transform: translate(0, calc(0.5px - 50%)); }
       div.jetpack-recipe .jetpack-recipe-print[class] a:before {
         right: 2.33333em; }
@@ -3553,10 +1960,8 @@ div.jetpack-recipe {
         right: calc(7em/3 - 5px);
         border-left: 5px solid currentColor; }
       div.jetpack-recipe .jetpack-recipe-print[class] a:hover:before {
-        -webkit-transform: translate3d(5px, 0, 0);
                 transform: translate3d(5px, 0, 0); }
       div.jetpack-recipe .jetpack-recipe-print[class] a:hover:after {
-        -webkit-transform: translate3d(5px, calc(0.5px - 50%), 0);
                 transform: translate3d(5px, calc(0.5px - 50%), 0); }
     @media print {
       div.jetpack-recipe .jetpack-recipe-print[class] {
@@ -3564,53 +1969,13 @@ div.jetpack-recipe {
   div.jetpack-recipe .jetpack-has-ingredients.jetpack-recipe-print {
     position: relative;
     top: -5px;
-    margin-top: -56px; }
-    @media only screen and (max-width: 1360px) {
-      div.jetpack-recipe .jetpack-has-ingredients.jetpack-recipe-print {
-        margin-top: -42.87081px; } }
-    @media only screen and (max-width: 1024px) {
-      div.jetpack-recipe .jetpack-has-ingredients.jetpack-recipe-print {
-        margin-top: -34.72868px; } }
-    @media only screen and (max-width: 768px) {
-      div.jetpack-recipe .jetpack-has-ingredients.jetpack-recipe-print {
-        margin-top: -29.18567px; } }
-    @media only screen and (max-width: 320px) {
-      div.jetpack-recipe .jetpack-has-ingredients.jetpack-recipe-print {
-        margin-top: -25.16854px; } }
+    margin-top: var(--f41); }
   div.jetpack-recipe .jetpack-recipe-notes {
-    margin-top: 35px;
-    padding-top: 35px;
-    -webkit-box-ordinal-group: 5;
-        -ms-flex-order: 4;
+    margin-top: var(--f28);
+    padding-top: var(--f28);
             order: 4;
-    -webkit-box-flex: 0;
-        -ms-flex: 0 0 100%;
             flex: 0 0 100%;
     border-top: 2px solid currentColor; }
-    @media only screen and (max-width: 1360px) {
-      div.jetpack-recipe .jetpack-recipe-notes {
-        margin-top: 27.48466px; } }
-    @media only screen and (max-width: 1024px) {
-      div.jetpack-recipe .jetpack-recipe-notes {
-        margin-top: 22.62626px; } }
-    @media only screen and (max-width: 768px) {
-      div.jetpack-recipe .jetpack-recipe-notes {
-        margin-top: 19.22747px; } }
-    @media only screen and (max-width: 320px) {
-      div.jetpack-recipe .jetpack-recipe-notes {
-        margin-top: 16.71642px; } }
-    @media only screen and (max-width: 1360px) {
-      div.jetpack-recipe .jetpack-recipe-notes {
-        padding-top: 27.48466px; } }
-    @media only screen and (max-width: 1024px) {
-      div.jetpack-recipe .jetpack-recipe-notes {
-        padding-top: 22.62626px; } }
-    @media only screen and (max-width: 768px) {
-      div.jetpack-recipe .jetpack-recipe-notes {
-        padding-top: 19.22747px; } }
-    @media only screen and (max-width: 320px) {
-      div.jetpack-recipe .jetpack-recipe-notes {
-        padding-top: 16.71642px; } }
   @media not screen and (min-width: 62.5em) {
     div.jetpack-recipe .jetpack-recipe-ingredients {
       margin-bottom: 30px;
@@ -3630,7 +1995,6 @@ div.jetpack-recipe {
 @media screen and (min-width: 1000px) and (max-width: 1124px) {
   div.jetpack-recipe .jetpack-recipe-ingredients,
   div.jetpack-recipe .jetpack-recipe-directions {
-    -ms-flex-preferred-size: 100%;
         flex-basis: 100%;
     padding-bottom: 40px; }
   div.jetpack-recipe .jetpack-recipe-ingredients {
@@ -3641,9 +2005,7 @@ div.jetpack-recipe {
 @media not screen and (min-width: 42.5em) {
   div.jetpack-recipe .jetpack-recipe-ingredients,
   div.jetpack-recipe .jetpack-recipe-directions {
-    -ms-flex-preferred-size: 100%;
         flex-basis: 100%; } }
-
 
 .custom-logo-link img {
   max-height: 145px; }
@@ -3655,80 +2017,16 @@ div.jetpack-recipe {
   padding-top: 53px; }
 
 .c-navbar ul {
-  margin-left: -56px; }
-
-@media only screen and (max-width: 1360px) {
-  .c-navbar ul {
-    margin-left: -43px; } }
-
-@media only screen and (max-width: 1024px) {
-  .c-navbar ul {
-    margin-left: -35px; } }
-
-@media only screen and (max-width: 768px) {
-  .c-navbar ul {
-    margin-left: -29px; } }
-
-@media only screen and (max-width: 320px) {
-  .c-navbar ul {
-    margin-left: -25px; } }
+  margin-left: var(--f33); }
 
 .c-navbar li {
-  margin-left: 56px; }
-
-@media only screen and (max-width: 1360px) {
-  .c-navbar li {
-    margin-left: 43px; } }
-
-@media only screen and (max-width: 1024px) {
-  .c-navbar li {
-    margin-left: 35px; } }
-
-@media only screen and (max-width: 768px) {
-  .c-navbar li {
-    margin-left: 29px; } }
-
-@media only screen and (max-width: 320px) {
-  .c-navbar li {
-    margin-left: 25px; } }
+  margin-left: var(--f24); }
 
 .u-header-sides-spacing {
-  padding-left: 30px; }
-
-@media only screen and (max-width: 1360px) {
-  .u-header-sides-spacing {
-    padding-left: 24px; } }
-
-@media only screen and (max-width: 1024px) {
-  .u-header-sides-spacing {
-    padding-left: 20px; } }
-
-@media only screen and (max-width: 768px) {
-  .u-header-sides-spacing {
-    padding-left: 17px; } }
-
-@media only screen and (max-width: 320px) {
-  .u-header-sides-spacing {
-    padding-left: 15px; } }
+  padding-left: var(--f34); }
 
 .u-header-sides-spacing {
-  padding-right: 30px; }
-
-@media only screen and (max-width: 1360px) {
-  .u-header-sides-spacing {
-    padding-right: 24px; } }
-
-@media only screen and (max-width: 1024px) {
-  .u-header-sides-spacing {
-    padding-right: 20px; } }
-
-@media only screen and (max-width: 768px) {
-  .u-header-sides-spacing {
-    padding-right: 17px; } }
-
-@media only screen and (max-width: 320px) {
-  .u-header-sides-spacing {
-    padding-right: 15px; } }
+  padding-right: var(--f34); }
 
 .c-navbar,
 .c-navbar li {
@@ -3757,48 +2055,16 @@ article:not(.has-post-thumbnail) > .c-card .c-card__thumbnail-background {
   max-width: 1300px; }
 
 .u-container-sides-spacing {
-  padding-left: 40px; }
-
-@media only screen and (max-width: 1360px) {
-  .u-container-sides-spacing {
-    padding-left: 31px; } }
-
-@media only screen and (max-width: 1024px) {
-  .u-container-sides-spacing {
-    padding-left: 26px; } }
-
-@media only screen and (max-width: 768px) {
-  .u-container-sides-spacing {
-    padding-left: 22px; } }
-
-@media only screen and (max-width: 320px) {
-  .u-container-sides-spacing {
-    padding-left: 19px; } }
+  padding-left: var(--f19); }
 
 .u-container-sides-spacing {
-  padding-right: 40px; }
-
-@media only screen and (max-width: 1360px) {
-  .u-container-sides-spacing {
-    padding-right: 31px; } }
-
-@media only screen and (max-width: 1024px) {
-  .u-container-sides-spacing {
-    padding-right: 26px; } }
-
-@media only screen and (max-width: 768px) {
-  .u-container-sides-spacing {
-    padding-right: 22px; } }
-
-@media only screen and (max-width: 320px) {
-  .u-container-sides-spacing {
-    padding-right: 19px; } }
+  padding-right: var(--f19); }
 
 .u-content-top-spacing {
-  padding-top: 0px; }
+  padding-top: var(--f20); }
 
 .u-content-bottom-spacing {
-  padding-bottom: 0px; }
+  padding-bottom: var(--f20); }
 
 .u-content-width > :not([class*="align"]):not([class*="gallery"]):not(blockquote) {
   max-width: 720px; }
@@ -3807,42 +2073,10 @@ article:not(.has-post-thumbnail) > .c-card .c-card__thumbnail-background {
   max-width: 1188px; }
 
 .u-border-width {
-  border-width: 10px; }
-
-@media only screen and (max-width: 1360px) {
-  .u-border-width {
-    border-width: 10px; } }
-
-@media only screen and (max-width: 1024px) {
-  .u-border-width {
-    border-width: 9px; } }
-
-@media only screen and (max-width: 768px) {
-  .u-border-width {
-    border-width: 9px; } }
-
-@media only screen and (max-width: 320px) {
-  .u-border-width {
-    border-width: 9px; } }
+  border-width: var(--f42); }
 
 .c-navbar__content {
-  padding-left: 10px; }
-
-@media only screen and (max-width: 1360px) {
-  .c-navbar__content {
-    padding-left: 10px; } }
-
-@media only screen and (max-width: 1024px) {
-  .c-navbar__content {
-    padding-left: 9px; } }
-
-@media only screen and (max-width: 768px) {
-  .c-navbar__content {
-    padding-left: 9px; } }
-
-@media only screen and (max-width: 320px) {
-  .c-navbar__content {
-    padding-left: 9px; } }
+  padding-left: var(--f42); }
 
 .site {
   border-color: #F7F6F5; }
@@ -3878,12 +2112,10 @@ h4 {
  .header-meta {
   color: #383c50; }
 
-
 .u-content-background,
 input,
 input[type="checkbox"] {
   background-color: #F7F6F5; }
-
 
 div.jetpack-recipe div.jetpack-recipe-directions ul li:after, .menu--primary .sub-menu.sub-menu li a {
   color: #F7F6F5; }
@@ -3895,50 +2127,16 @@ div.jetpack-recipe div.jetpack-recipe-directions ul li:after, .menu--primary .su
   color: #F7F6F5; }
 
 .entry-content a:not([class]) {
-  -webkit-box-shadow: #F7F6F5 0 1.5em inset;
           box-shadow: #F7F6F5 0 1.5em inset; }
 
 .entry-content a:not([class]):hover {
-  -webkit-box-shadow: #F7F6F5 0 0 inset;
           box-shadow: #F7F6F5 0 0 inset; }
 
 .u-footer-top-spacing {
-  padding-top: 112px; }
-
-@media only screen and (max-width: 1360px) {
-  .u-footer-top-spacing {
-    padding-top: 80px; } }
-
-@media only screen and (max-width: 1024px) {
-  .u-footer-top-spacing {
-    padding-top: 63px; } }
-
-@media only screen and (max-width: 768px) {
-  .u-footer-top-spacing {
-    padding-top: 51px; } }
-
-@media only screen and (max-width: 320px) {
-  .u-footer-top-spacing {
-    padding-top: 43px; } }
+  padding-top: var(--f37); }
 
 .u-footer-bottom-spacing {
-  padding-bottom: 112px; }
-
-@media only screen and (max-width: 1360px) {
-  .u-footer-bottom-spacing {
-    padding-bottom: 80px; } }
-
-@media only screen and (max-width: 1024px) {
-  .u-footer-bottom-spacing {
-    padding-bottom: 63px; } }
-
-@media only screen and (max-width: 768px) {
-  .u-footer-bottom-spacing {
-    padding-bottom: 51px; } }
-
-@media only screen and (max-width: 320px) {
-  .u-footer-bottom-spacing {
-    padding-bottom: 43px; } }
+  padding-bottom: var(--f37); }
 
 .c-footer {
   color: #383c50; }
@@ -3953,105 +2151,25 @@ div.jetpack-recipe .jetpack-recipe-print[class] a, .entry-header .cats a, .entry
   max-width: 1300px; }
 
 .u-blog-sides-spacing {
-  padding-left: 60px; }
-
-@media only screen and (max-width: 1360px) {
-  .u-blog-sides-spacing {
-    padding-left: 46px; } }
-
-@media only screen and (max-width: 1024px) {
-  .u-blog-sides-spacing {
-    padding-left: 37px; } }
-
-@media only screen and (max-width: 768px) {
-  .u-blog-sides-spacing {
-    padding-left: 31px; } }
-
-@media only screen and (max-width: 320px) {
-  .u-blog-sides-spacing {
-    padding-left: 27px; } }
+  padding-left: var(--f21); }
 
 .u-blog-sides-spacing {
-  padding-right: 60px; }
-
-@media only screen and (max-width: 1360px) {
-  .u-blog-sides-spacing {
-    padding-right: 46px; } }
-
-@media only screen and (max-width: 1024px) {
-  .u-blog-sides-spacing {
-    padding-right: 37px; } }
-
-@media only screen and (max-width: 768px) {
-  .u-blog-sides-spacing {
-    padding-right: 31px; } }
-
-@media only screen and (max-width: 320px) {
-  .u-blog-sides-spacing {
-    padding-right: 27px; } }
+  padding-right: var(--f21); }
 
 .c-card__frame {
   padding-top: 133%; }
 
 .c-gallery--blog {
-  margin-top: calc(-56px); }
+  margin-top: var(--f22); }
 
 .c-gallery--blog > * {
-  margin-top: 56px; }
-
-@media only screen and (max-width: 1360px) {
-  .c-gallery--blog {
-    margin-top: calc(-43px); }
-  .c-gallery--blog > * {
-    margin-top: 43px; } }
-
-@media only screen and (max-width: 1024px) {
-  .c-gallery--blog {
-    margin-top: calc(-35px); }
-  .c-gallery--blog > * {
-    margin-top: 35px; } }
-
-@media only screen and (max-width: 768px) {
-  .c-gallery--blog {
-    margin-top: calc(-29px); }
-  .c-gallery--blog > * {
-    margin-top: 29px; } }
-
-@media only screen and (max-width: 320px) {
-  .c-gallery--blog {
-    margin-top: calc(-25px); }
-  .c-gallery--blog > * {
-    margin-top: 25px; } }
+  margin-top: var(--f24); }
 
 .c-gallery--blog {
-  margin-left: -42px; }
+  margin-left: var(--f23); }
 
 .c-gallery--blog > * {
-  padding-left: 42px; }
-
-@media only screen and (max-width: 1360px) {
-  .c-gallery--blog {
-    margin-left: -33px; }
-  .c-gallery--blog > * {
-    padding-left: 33px; } }
-
-@media only screen and (max-width: 1024px) {
-  .c-gallery--blog {
-    margin-left: -27px; }
-  .c-gallery--blog > * {
-    padding-left: 27px; } }
-
-@media only screen and (max-width: 768px) {
-  .c-gallery--blog {
-    margin-left: -23px; }
-  .c-gallery--blog > * {
-    padding-left: 23px; } }
-
-@media only screen and (max-width: 320px) {
-  .c-gallery--blog {
-    margin-left: -20px; }
-  .c-gallery--blog > * {
-    padding-left: 20px; } }
+  padding-left: var(--f25); }
 
 .c-card__title {
   color: #383c50; }
@@ -4071,85 +2189,26 @@ div.jetpack-recipe .jetpack-recipe-print[class] a, .entry-header .cats a, .entry
 .c-card:hover .c-card__frame {
   opacity: 1; }
 
-/* ==========================================================================
-   #FRONTEND + EDITOR STYLES VARS
-   ========================================================================== */
-/* ==========================================================================
-#THE GRID
-========================================================================== */
-/**
- * Grid Row
- */
-
-/**
- * Grid Columns
- */
-
-/**
- * Grid Columns / Row Items
- */
-
-/* Row Spacing Variants.
-   ========================================================================== */
-
-/* Rows/Columns Style Variants.
-   ========================================================================== */
-
-/* Gridable UI Adjustments
-   ========================================================================== */
-/* @todo
-// Remove if necessary - only used for debugging
-   ========================================================================== */
-
 .cats {
-  margin-top: 14px; }
-  @media only screen and (max-width: 1360px) {
-    .cats {
-      margin-top: 12.89431px; } }
-  @media only screen and (max-width: 1024px) {
-    .cats {
-      margin-top: 11.95049px; } }
-  @media only screen and (max-width: 768px) {
-    .cats {
-      margin-top: 11.13541px; } }
-  @media only screen and (max-width: 320px) {
-    .cats {
-      margin-top: 10.42442px; } }
+  margin-top: var(--f7); }
 
 .entry-title:last-child {
   padding-bottom: 0; }
 
  .entry-header .cats a {
   display: inline-block;
-  /* [1] */
   vertical-align: middle;
-  /* [2] */
   text-align: center;
-  /* [4] */
   cursor: pointer;
-  /* [5] */
   padding: 1.1em 1.75em;
   border: 0 solid #222222;
   margin: 0;
   font-family: "Lora", serif;
-  font-size: 16px;
+  font-size: var(--f32);
   color: #FFF;
   background-color: #222;
-  -webkit-transition: all 0.2s cubic-bezier(0, 0, 0.58, 1);
   transition: all 0.2s cubic-bezier(0, 0, 0.58, 1);
   padding: 1em 1.5em 0.9em 1.6em; }
-  @media only screen and (max-width: 1360px) {
-     .entry-header .cats a {
-      font-size: 15.07475px; } }
-  @media only screen and (max-width: 1024px) {
-     .entry-header .cats a {
-      font-size: 14.25065px; } }
-  @media only screen and (max-width: 768px) {
-     .entry-header .cats a {
-      font-size: 13.51199px; } }
-  @media only screen and (max-width: 400px) {
-     .entry-header .cats a {
-      font-size: 12.84613px; } }
    .u-underlined-links .entry-header .cats a {
     text-decoration: none; }
 
@@ -4165,8 +2224,7 @@ div.jetpack-recipe .jetpack-recipe-print[class] a, .entry-header .cats a, .entry
   overflow: hidden;
   clip: rect(0 0 0 0);
   border: 0;
-  word-wrap: normal !important;
-  /* many screen reader and browser combinations announce broken words as they would appear visually */ }
+  word-wrap: normal !important; }
 
 .site-main {
   overflow: hidden; }
@@ -4201,34 +2259,10 @@ body.nav--is-open {
   content: none; }
 
 .o-layout__main:not(.widget-area) {
-  padding-top: 60px; }
-  @media only screen and (max-width: 1360px) {
-    .o-layout__main:not(.widget-area) {
-      padding-top: 60px; } }
-  @media only screen and (max-width: 1024px) {
-    .o-layout__main:not(.widget-area) {
-      padding-top: 60px; } }
-  @media only screen and (max-width: 768px) {
-    .o-layout__main:not(.widget-area) {
-      padding-top: 60px; } }
-  @media only screen and (max-width: 320px) {
-    .o-layout__main:not(.widget-area) {
-      padding-top: 60px; } }
+  padding-top: var(--f43); }
 
 .single-post.entry-image--landscape .o-layout--blog > .o-layout__main {
   padding-top: 0; }
-
-/*
-.widget_categories_image_grid img,
-.c-card__frame img,
-.entry-thumbnail img {
-  -webkit-transition: opacity .15s ease-out;
-  transition: opacity .15s ease-out; }
-  .widget_categories_image_grid img:not(.is-loaded),
-  .c-card__frame img:not(.is-loaded),
-  .entry-thumbnail img:not(.is-loaded) {
-    opacity: 0; }
-*/
 
 @media only screen {
   html:not(.is-loaded) {
@@ -4256,25 +2290,8 @@ body.nav--is-open {
   display: inline-block;
   margin: 0 10px; }
 
-
 .entry-footer {
-  font-size: 16px; }
-  @media only screen and (max-width: 1360px) {
-    
-    .entry-footer {
-      font-size: 15.07475px; } }
-  @media only screen and (max-width: 1024px) {
-    
-    .entry-footer {
-      font-size: 14.25065px; } }
-  @media only screen and (max-width: 768px) {
-    
-    .entry-footer {
-      font-size: 13.51199px; } }
-  @media only screen and (max-width: 400px) {
-    
-    .entry-footer {
-      font-size: 12.84613px; } }
+  font-size: var(--f32); }
 
 body {
   position: relative; }
@@ -4309,40 +2326,18 @@ body {
   content: none; }
 
 .entry-image--portrait .entry-content {
-  padding-top: 28px; }
-  @media only screen and (max-width: 1360px) {
-    .entry-image--portrait .entry-content {
-      padding-top: 22.17822px; } }
-  @media only screen and (max-width: 1024px) {
-    .entry-image--portrait .entry-content {
-      padding-top: 18.36066px; } }
-  @media only screen and (max-width: 768px) {
-    .entry-image--portrait .entry-content {
-      padding-top: 15.66434px; } }
-  @media only screen and (max-width: 320px) {
-    .entry-image--portrait .entry-content {
-      padding-top: 13.65854px; } }
+  padding-top: var(--f11); }
 
 @media not screen and (min-width: 62.5em) {
   .single .site-main > .u-container-sides-spacing > .o-wrapper {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
     -webkit-box-orient: vertical;
-    -webkit-box-direction: normal;
-        -ms-flex-direction: column;
             flex-direction: column; }
     .single .site-main > .u-container-sides-spacing > .o-wrapper > .entry-thumbnail {
-      -webkit-box-ordinal-group: 1;
-          -ms-flex-order: 0;
               order: 0; }
     .single .site-main > .u-container-sides-spacing > .o-wrapper > .single-main {
-      -webkit-box-ordinal-group: 2;
-          -ms-flex-order: 1;
               order: 1; }
     .single .site-main > .u-container-sides-spacing > .o-wrapper > * {
-      -webkit-box-ordinal-group: 3;
-          -ms-flex-order: 2;
               order: 2; } }
 
 .c-logo a:hover img {
@@ -4353,48 +2348,28 @@ body {
     background-color: inherit; } }
 
 .site-description {
-  margin-top: 10px; }
+  margin-top: var(--f36); }
 
 .header-meta a {
   color: inherit;
   text-decoration: none; }
 
 .header-meta .byline a {
-  -webkit-transition: all 0.2s ease;
   transition: all 0.2s ease; }
 
 .header-meta .byline a:hover {
   opacity: 0.6; }
 
-/* stylelint-disable */
-
 .entry-header .cats a {
-  /* stylelint-disable */
-  /* stylelint-enable */
   padding: 0.75em 1.25em; }
 
 .header-meta {
   font-family: "Montserrat", sans-serif;
-  font-size: 12px;
+  font-size: var(--f44);
   line-height: 1.25;
   font-weight: 600;
   letter-spacing: 0.083em;
   text-transform: uppercase; }
-  @media only screen and (max-width: 1360px) {
-    .header-meta {
-      font-size: 11.37656px; } }
-  @media only screen and (max-width: 1024px) {
-    .header-meta {
-      font-size: 10.81471px; } }
-  @media only screen and (max-width: 768px) {
-    .header-meta {
-      font-size: 10.30574px; } }
-  @media only screen and (max-width: 400px) {
-    .header-meta {
-      font-size: 9.84252px; } }
-  .header-meta .byline .by {
-    /* display: none; */
-  }
 
 @media not screen and (min-width: 62.5em) {
   .site-content {
@@ -4406,49 +2381,13 @@ body {
     max-width: calc(720px + 300px + 12rem); } }
 
 .entry-image--portrait .entry-thumbnail {
-  margin-top: -112px;
-  padding-left: 56px;
-  padding-bottom: 56px;
+  margin-top: var(--f45);
+  padding-left: var(--f27);
+  padding-bottom: var(--f27);
   position: relative;
   z-index: 10;
   float: right;
   max-width: calc(300px + 18rem); }
-  @media only screen and (max-width: 1360px) {
-    .entry-image--portrait .entry-thumbnail {
-      margin-top: -80.35874px; } }
-  @media only screen and (max-width: 1024px) {
-    .entry-image--portrait .entry-thumbnail {
-      margin-top: -62.65734px; } }
-  @media only screen and (max-width: 768px) {
-    .entry-image--portrait .entry-thumbnail {
-      margin-top: -51.3467px; } }
-  @media only screen and (max-width: 320px) {
-    .entry-image--portrait .entry-thumbnail {
-      margin-top: -43.49515px; } }
-  @media only screen and (max-width: 1360px) {
-    .entry-image--portrait .entry-thumbnail {
-      padding-left: 42.87081px; } }
-  @media only screen and (max-width: 1024px) {
-    .entry-image--portrait .entry-thumbnail {
-      padding-left: 34.72868px; } }
-  @media only screen and (max-width: 768px) {
-    .entry-image--portrait .entry-thumbnail {
-      padding-left: 29.18567px; } }
-  @media only screen and (max-width: 320px) {
-    .entry-image--portrait .entry-thumbnail {
-      padding-left: 25.16854px; } }
-  @media only screen and (max-width: 1360px) {
-    .entry-image--portrait .entry-thumbnail {
-      padding-bottom: 42.87081px; } }
-  @media only screen and (max-width: 1024px) {
-    .entry-image--portrait .entry-thumbnail {
-      padding-bottom: 34.72868px; } }
-  @media only screen and (max-width: 768px) {
-    .entry-image--portrait .entry-thumbnail {
-      padding-bottom: 29.18567px; } }
-  @media only screen and (max-width: 320px) {
-    .entry-image--portrait .entry-thumbnail {
-      padding-bottom: 25.16854px; } }
   @media not screen and (min-width: 62.5em) {
     .entry-image--portrait .entry-thumbnail {
       margin-top: 14px;
@@ -4461,23 +2400,11 @@ body {
   display: block; }
   .entry-header .cats[class][class] a {
     font-family: "Montserrat", sans-serif;
-    font-size: 12px;
+    font-size: var(--f44);
     line-height: 1.25;
     font-weight: 600;
     letter-spacing: 0.083em;
     text-transform: uppercase; }
-    @media only screen and (max-width: 1360px) {
-      .entry-header .cats[class][class] a {
-        font-size: 11.37656px; } }
-    @media only screen and (max-width: 1024px) {
-      .entry-header .cats[class][class] a {
-        font-size: 10.81471px; } }
-    @media only screen and (max-width: 768px) {
-      .entry-header .cats[class][class] a {
-        font-size: 10.30574px; } }
-    @media only screen and (max-width: 400px) {
-      .entry-header .cats[class][class] a {
-        font-size: 9.84252px; } }
 
 input[type=number],
 input[type=text] {
@@ -4495,282 +2422,6 @@ input[type=text] {
 
 :-moz-placeholder {
   color: inherit; }
-
-/*!
-Theme Name: Julia Lite
-Theme URI: https://github.com/pixelgrade/julia-lite
-Author: Pixelgrade
-Author URI: https://pixelgrade.com
-Description: Julia Lite is a food blogging theme made for creators who want to showcase their recipes and culinary stories easily. With a strong focus on shaping a pleasant experience for your readers, this WordPress gem makes room for you to fulfill your passion in a smart and appealing way. It's time to embrace a more bold approach for your gourmet content in order to keep momentum with your audience.
-Version: 1.2.3
-Requires PHP: 5.4.0
-Tested up to: 5.7.0
-Requires at least: WordPress 4.9.9
-License: GNU General Public License v2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Text Domain: julia-lite
-Domain Path: /languages/
-Tags: blog, entertainment, translation-ready, theme-options, featured-images, custom-menu, custom-colors, two-columns, three-columns, four-columns, editor-style, full-width-template, sticky-post, threaded-comments, rtl-language-support, custom-logo
-
-Julia Lite WordPress Theme, Copyright (C) 2018-2019, Pixelgrade.
-Julia Lite is distributed under the terms of the GNU GPL v2 or later.
-
-This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
-This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
-You should have received a copy of the GNU General Public License along with this program; if not, write to the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
-https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html
-
-Julia Lite is based on Underscores http://underscores.me/, (C) 2012-2018 Automattic, Inc.
-Underscores is distributed under the terms of the GNU GPL v2 or later.
-
-Normalizing styles have been helped along thanks to the fine work of
-Nicolas Gallagher and Jonathan Neal http://necolas.github.com/normalize.css/
-*/
-/* stylelint-disable */
-/* stylelint-enable */
-/* Slider */
-
-
-/*! normalize.css v4.2.0 | MIT License | github.com/necolas/normalize.css */
-/**
- * 1. Change the default font family in all browsers (opinionated).
- * 2. Correct the line height in all browsers.
- * 3. Prevent adjustments of font size after orientation changes in IE and iOS.
- */
-/* Document
-   ========================================================================== */
-
-/* Sections
-   ========================================================================== */
-/**
- * Remove the margin in all browsers (opinionated).
- */
-
-/**
- * Add the correct display in IE 9-.
- */
-
-/**
- * Correct the font size and margin on `h1` elements within `section` and
- * `article` contexts in Chrome, Firefox, and Safari.
- */
-
-/* Grouping content
-   ========================================================================== */
-/**
- * Add the correct display in IE 9-.
- * 1. Add the correct display in IE.
- */
-
-/**
- * Add the correct margin in IE 8.
- */
-
-/**
- * 1. Add the correct box sizing in Firefox.
- * 2. Show the overflow in Edge and IE.
- */
-
-/**
- * 1. Correct the inheritance and scaling of font size in all browsers.
- * 2. Correct the odd `em` font sizing in all browsers.
- */
-
-/* Text-level semantics
-   ========================================================================== */
-/**
- * 1. Remove the gray background on active links in IE 10.
- * 2. Remove gaps in links underline in iOS 8+ and Safari 8+.
- */
-
-/**
- * Remove the outline on focused links when they are also active or hovered
- * in all browsers (opinionated).
- */
-
-/**
- * 1. Remove the bottom border in Firefox 39-.
- * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
- */
-
-/**
- * Prevent the duplicate application of `bolder` by the next rule in Safari 6.
- */
-
-/**
- * Add the correct font weight in Chrome, Edge, and Safari.
- */
-
-/**
- * 1. Correct the inheritance and scaling of font size in all browsers.
- * 2. Correct the odd `em` font sizing in all browsers.
- */
-
-/**
- * Add the correct font style in Android 4.3-.
- */
-
-/**
- * Add the correct background and color in IE 9-.
- */
-
-/**
- * Add the correct font size in all browsers.
- */
-
-/**
- * Prevent `sub` and `sup` elements from affecting the line height in
- * all browsers.
- */
-
-/* Embedded content
-   ========================================================================== */
-/**
- * Add the correct display in IE 9-.
- */
-
-/**
- * Add the correct display in iOS 4-7.
- */
-
-/**
- * Remove the border on images inside links in IE 10-.
- */
-
-/**
- * Hide the overflow in IE.
- */
-
-/* Forms
-   ========================================================================== */
-/**
- * 1. Change the font styles in all browsers (opinionated).
- * 2. Remove the margin in Firefox and Safari.
- */
-
-/**
- * Show the overflow in IE.
- * 1. Show the overflow in Edge.
- */
-
-/**
- * Remove the inheritance of text transform in Edge, Firefox, and IE.
- * 1. Remove the inheritance of text transform in Firefox.
- */
-
-/**
- * 1. Prevent a WebKit bug where (2) destroys native `audio` and `video`
- *    controls in Android 4.
- * 2. Correct the inability to style clickable types in iOS and Safari.
- */
-
-/**
- * Remove the inner border and padding in Firefox.
- */
-
-/**
- * Restore the focus styles unset by the previous rule.
- */
-
-/**
- * Change the border, margin, and padding in all browsers (opinionated).
- */
-
-/**
- * 1. Correct the text wrapping in Edge and IE.
- * 2. Correct the color inheritance from `fieldset` elements in IE.
- * 3. Remove the padding so developers are not caught out when they zero out
- *    `fieldset` elements in all browsers.
- */
-
-/**
- * 1. Add the correct display in IE 9-.
- * 2. Add the correct vertical alignment in Chrome, Firefox, and Opera.
- */
-
-/**
- * Remove the default vertical scrollbar in IE.
- */
-
-/**
- * 1. Add the correct box sizing in IE 10-.
- * 2. Remove the padding in IE 10-.
- */
-
-/**
- * Correct the cursor style of increment and decrement buttons in Chrome.
- */
-
-/**
- * 1. Correct the odd appearance in Chrome and Safari.
- * 2. Correct the outline style in Safari.
- */
-
-/**
- * Remove the inner padding and cancel buttons in Chrome and Safari on OS X.
- */
-
-/**
- * 1. Correct the inability to style clickable types in iOS and Safari.
- * 2. Change font properties to `inherit` in Safari.
- */
-
-/* Interactive
-   ========================================================================== */
-/*
- * Add the correct display in IE 9-.
- * 1. Add the correct display in Edge, IE, and Firefox.
- */
-
-/*
- * Add the correct display in all browsers.
- */
-
-/* Scripting
-   ========================================================================== */
-/**
- * Add the correct display in IE 9-.
- */
-
-/**
- * Add the correct display in IE.
- */
-
-/* Hidden
-   ========================================================================== */
-/**
- * Add the correct display in IE 10-.
- */
-
-/*------------------------------------*\
-    #BUTTONS
-\*------------------------------------*/
-/**
- * A simple button object.
- */
-/**
- * 1. Allow us to style box model properties.
- * 2. Line different sized buttons up a little nicer.
- * 3. Make buttons inherit font styles (often necessary when styling `input`s as
- *    buttons).
- * 4. Reset/normalize some styles.
- * 5. Force all button-styled elements to appear clickable.
- */
-
-/* Text meant only for screen readers. */
-
-/**
- * Style Author Box displayed below post
- */
-
-/**
- * Style Author Box displayed below post
- */
-
-/*
-Provides a simple transition where the slice in the middle fades out
-and the top and bottom ones rotate to form an X
- */
 
 .c-navbar__zone--right .c-branding {
   text-align: right; }
@@ -4802,7 +2453,6 @@ and the top and bottom ones rotate to form an X
       margin: 0; }
   .c-navbar--dropdown .sub-menu [class*="has-children"] > a:after,
   .c-navbar--dropdown .children [class*="has_children"] > a:after {
-    -webkit-transform: rotate(-90deg);
             transform: rotate(-90deg); }
   .c-navbar--dropdown .sub-menu .sub-menu,
   .c-navbar--dropdown .children .children {
@@ -4813,14 +2463,11 @@ and the top and bottom ones rotate to form an X
     .is-IE .c-navbar__content[class] {
       display: block; } }
   .c-navbar__zone--left > * {
-    -webkit-box-flex: 1;
-        -ms-flex: 1 1 auto;
             flex: 1 1 auto; }
   .site-header-sticky--show {
     opacity: 1;
     pointer-events: auto; }
   .site-header-sticky--show.reading-bar--hide .menu--primary {
-    -webkit-transform: none;
             transform: none;
     pointer-events: auto; }
 
@@ -4852,7 +2499,6 @@ and the top and bottom ones rotate to form an X
 @media only screen and (min-width: 62.5em) {
   .c-navbar__zone .menu:not(.menu--primary) a,
   .c-navbar__zone .menu:not(.menu--primary) button {
-    -webkit-transition: all 0.2s ease;
     transition: all 0.2s ease;
     opacity: 1; }
     .c-navbar__zone .menu:not(.menu--primary) a:hover,
@@ -4868,14 +2514,8 @@ and the top and bottom ones rotate to form an X
     .c-branding .custom-logo-link + a {
       margin-top: 0; }
   .site-header-mobile {
-    -webkit-box-flex: 1;
-        -ms-flex: 1;
             flex: 1;
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-pack: center;
-        -ms-flex-pack: center;
             justify-content: center;
     padding-top: 0;
     padding-bottom: 0;
@@ -4884,59 +2524,10 @@ and the top and bottom ones rotate to form an X
 .has-border:not(.u-static-header) .c-navbar {
   margin-top: 0; }
 
-/* Jetpack Recipe */
-
-/* ==========================================================================
-   #FRONTEND + EDITOR STYLES VARS
-   ========================================================================== */
-/* ==========================================================================
-#THE GRID
-========================================================================== */
-/**
- * Grid Row
- */
-
-/**
- * Grid Columns
- */
-
-/**
- * Grid Columns / Row Items
- */
-
-/* Row Spacing Variants.
-   ========================================================================== */
-
-/* Rows/Columns Style Variants.
-   ========================================================================== */
-
-/* Gridable UI Adjustments
-   ========================================================================== */
-/* @todo
-// Remove if necessary - only used for debugging
-   ========================================================================== */
-
-/*
-.widget_categories_image_grid img,
-.c-card__frame img,
-.entry-thumbnail img {
-  -webkit-transition: opacity .15s ease-out;
-  transition: opacity .15s ease-out; }
-  .widget_categories_image_grid img:not(.is-loaded),
-  .c-card__frame img:not(.is-loaded),
-  .entry-thumbnail img:not(.is-loaded) {
-    opacity: 0; }
-*/
-
-/* stylelint-disable */
-
 .jetpack-recipe{border:1px solid #f2f2f2;border-radius:1px;clear:both;margin:1.5em 1%;padding:1% 2%}.jetpack-recipe-title{border-bottom:1px solid #ccc;margin:.25em 0;padding:.25em 0}.jetpack-recipe .jetpack-recipe-meta{display:block;font-size:.9em;list-style-type:none;margin-left:0;margin-right:0;overflow:hidden;padding:0;width:100%}.jetpack-recipe .jetpack-recipe-meta li{float:left;list-style-type:none;margin:0;padding:0 5% 0 0}.jetpack-recipe-meta li.jetpack-recipe-print{float:right;padding-right:0;text-align:right}.jetpack-recipe-notes{font-style:italic}
 @media only screen and (max-width: 1024px) {
     .search {
       opacity: 50; } }
-.search {
-
-}
 .search input {
     border: 0;
     width: 100%;
@@ -4946,8 +2537,8 @@ and the top and bottom ones rotate to form an X
     background-color: #DDDDDD;
     color: inherit;
     border-radius: 0.2em;
-    border: 0.2em solid var(--search-bar);  /* same color as background, different on focus */
-    -webkit-appearance: none;  /* hide inset shadow on ios */
+    border: 0.2em solid var(--search-bar);
+    -webkit-appearance: none;
 }
 .search input:focus {
     border-color: var(--search-bar-outline);
@@ -5061,14 +2652,10 @@ and the top and bottom ones rotate to form an X
   border-radius: 3px;
   font: inherit;
 }
-/* Let number inputs fill their grid cell so the right edge lines up with
-   the sliders in adjacent rows. */
 .brine-widget__row > .brine-widget__num {
   width: 100%;
   min-width: 0;
 }
-/* If the third grid cell is empty (e.g. the thickness row), the number
-   input should still stop where the sliders do — span only column 2. */
 .brine-widget__row > .brine-widget__num:last-child {
   grid-column: 2 / 3;
 }
@@ -5080,10 +2667,8 @@ and the top and bottom ones rotate to form an X
   border-radius: 3px;
   background: #fff;
   font: inherit;
-  /* Restore the native dropdown caret that some global resets strip out. */
   appearance: auto;
   -webkit-appearance: menulist;
-  -moz-appearance: menulist;
 }
 .brine-widget__readout {
   font-family: -apple-system, system-ui, sans-serif;
@@ -5152,7 +2737,6 @@ and the top and bottom ones rotate to form an X
       pointer-events: auto; } }
   @media only screen and (min-width: 62.5em) {
       .menu--primary li.hover > .sub-menu:after {
-        -webkit-transform: scale(1, 1);
                 transform: scale(1, 1); } }
   @media only screen and (min-width: 62.5em) {
       .menu--primary li.hover > .sub-menu > li {
@@ -5166,9 +2750,7 @@ and the top and bottom ones rotate to form an X
       .hover > .sub-menu.sub-menu[class] {
         padding-left: 28px; } }
 
-
 .menu--primary .sub-menu.sub-menu li.hover > a {
   color: #F7F6F5; }
-/* Card hover letter: sized to the card (10/17 of its width) */
 .c-card__frame { container-type: inline-size; }
 .c-card__frame .c-card__letter { font-size: calc(100cqw * 10 / 17); }
