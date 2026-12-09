@@ -71,19 +71,21 @@
                             $if(landscape)$
                             <div class="layout">
                                 <div class="layout__main">
-
-                                    $if(image_validated_webp)$
-                                    <div class="recipe-photo">
-                                        <div>
-                                            <picture width="1024" height="683" alt="" decoding="async" loading="lazy">
-                                                <source srcset="$it.image_validated_webp$" type="image/webp">
-                                                <source srcset="$it.image_validated$" type="image/jpeg"> 
-                                                <img width="1024" height="683" src="$image_validated$"
-                                                alt="" decoding="async">
-                                            </picture>
-                                        </div>
-                                    </div>
-                                    $endif$
+                            $endif$
+                            $if(image_validated_webp)$
+                            <div class="recipe-photo">
+                                <div>
+                                    <picture width="$if(landscape)$1024$else$683$endif$" height="$if(landscape)$683$else$1024$endif$" alt="" decoding="async" loading="lazy">
+                                        <source srcset="$it.image_validated_webp$" type="image/webp">
+                                        <source srcset="$it.image_validated$" type="image/jpeg">
+                                        <img width="$if(landscape)$1024$else$683$endif$" height="$if(landscape)$683$else$1024$endif$" src="$image_validated$" alt="" decoding="async">
+                                    </picture>
+                                </div>
+                            </div>
+                            $endif$
+                            $if(landscape)$$else$
+                            <div class="recipe-main clearfix">
+                            $endif$
                                     <div class="recipe-body prose">
                                         <p>
                                             $if(description)$
@@ -138,7 +140,7 @@
                                                 $endif$
 
                                                 <div class="recipe-card__ingredients">
-                                                    <h3 class="recipe-card__heading">Ingredients</h3>
+                                                    <h$if(landscape)$3$else$4$endif$ class="recipe-card__heading">Ingredients</h$if(landscape)$3$else$4$endif$>
                                                     $if(ingredients)$
                                                     $for(ingredients)$
                                                     $if(it.title)$
@@ -217,170 +219,11 @@
                                             </div>
                                         </div>
                                     </div>
-                                    <!-- .entry-content -->
-
-                                    <footer class="recipe-footer prose">
-
-                                    </footer>
-                                    <!-- .entry-footer -->
+                            <footer class="recipe-footer prose"></footer>
+                            $if(landscape)$
                                 </div>
                             </div>
                             $else$
-                            $if(image_validated_webp)$
-                            <div class="recipe-photo">
-                                <div>
-                                    <picture width="683" height="1024" alt="" decoding="async" loading="lazy">
-                                        <source srcset="$it.image_validated_webp$" type="image/webp">
-                                        <source srcset="$it.image_validated$" type="image/jpeg"> 
-                                        <img width="683" height="1024" src="$image_validated$"
-                                        alt="" decoding="async">
-                                    </picture>
-                                </div>
-                            </div>
-                            $endif$
-                            <div class="recipe-main clearfix">
-
-                                <div class="recipe-body prose">
-
-                                    <p>
-                                        $if(description)$
-                                        $description$
-                                        $endif$
-                                    </p>
-
-                                    <div class="recipe-card" itemscope
-                                        itemtype="https://schema.org/Recipe">
-                                        <h3 class="recipe-card__title" itemprop="name">$title$</h3>
-                                        <ul class="recipe-card__meta">
-                                            <li
-                                            itemprop="recipeYield" style="padding: 10px 10px;">
-                                            <strong>Servings: </strong>$size$
-                                            </li>
-                                            <li style="padding: 10px 10px;">
-                                                <time itemprop="totalTime"><strong style="margin-bottom:0px">Time:</strong>
-                                                    <span>$time$</span></time>
-                                            </li>
-                                        </ul>
-                                        <div class="recipe-card__content">
-                                            $if(future-category)$
-                                            <div style="background: #FDFDCC;padding:10px 15px;width:100%;text-align:center">
-                                                These recipes have not been tested yet, but look promising.
-                                            </div>
-                                            $endif$
-                                            <p>
-                                                $if(backstory)$
-                                                $backstory$
-                                                $endif$
-                                            </p>
-
-                                            <p></p>
-                                            $if(brine)$
-                                            <div class="brine-comparison">
-                                                $if(brine.note)$
-                                                <p class="brine-comparison__note">$brine.note$</p>
-                                                $endif$
-                                                $if(brine.concentrationLabel)$
-                                                <div data-brine-concentration
-                                                     data-label="$brine.concentrationLabel$"
-                                                     data-default-water="$brine.concentrationWater$"
-                                                     data-default-water-unit="$brine.concentrationWaterUnit$"
-                                                     data-default-salt="$brine.concentrationSalt$"
-                                                     data-default-sugar="$brine.concentrationSugar$"
-                                                     data-default-hours="$brine.concentrationHours$"
-                                                     data-thickness="$brine.concentrationThickness$"></div>
-                                                $else$
-                                                <div data-brine-widget data-category="$brine.category$" data-cut="$brine.cut$" data-mode="$brine.mode$" data-default-weight="$brine.defaultWeight$" data-default-weight-unit="$brine.defaultWeightUnit$" data-salt-type="$brine.saltType$"></div>
-                                                $endif$
-                                            </div>
-                                            $endif$
-
-                                            <div class="recipe-card__ingredients">
-                                                <h4 class="recipe-card__heading">Ingredients</h4>
-                                                $if(ingredients)$
-                                                $for(ingredients)$
-                                                $if(it.title)$
-                                                <b class="sub-title">$it.title$</b>
-                                                $endif$
-                                                $if(it.list)$
-                                                <ul>
-                                                    $for(it.list)$
-                                                    <li>$it$</li>
-                                                    $endfor$
-                                                </ul>
-                                                <br/>
-                                                $endif$
-                                                $endfor$
-                                                $endif$
-                                                <p></p>
-                                            </div>
-
-
-
-                                            <p></p>
-                                            <div class="recipe-card__directions">
-                                                <h3 class="recipe-card__heading">Directions</h3>
-                                                $if(directions)$
-                                                $for(directions)$
-                                                $if(it.title)$
-                                                <h4>$it.title$</h4>
-                                                $endif$
-                                                $if(it.list)$
-                                                <ul>
-                                                    $for(it.list)$
-                                                    <li>$it$</li>
-                                                    $endfor$
-                                                </ul>
-                                                <br/>
-                                                $endif$
-                                                $endfor$
-                                                $endif$
-                                                <p></p>
-                                                <ul class="recipe-card__meta">
-                                                    <li class="recipe-card__print"><a href="#" onclick="window.print();return false">Print</a></li>
-                                                </ul>                                                
-                                            </div>
-
-                                            $if(notes)$
-                                            <div class="recipe-card__notes">
-                                                $for(notes)$
-                                                $if(it.title)$
-                                                <h3>$it.title$</h3>
-                                                $endif$
-                                                $if(it.list)$
-                                                <ul>
-                                                    $for(it.list)$
-                                                    <li>$it$</li>
-                                                    $endfor$
-                                                </ul>
-                                                $endif$
-                                                $endfor$
-
-                                                $if(nutrition)$
-                                                <p class="nutrition">
-                                                    <img src="assets/tabler-icons/tabler-icon-clipboard-list.svg">
-                                                    ${for(nutrition)}
-                                                    $if(it.list)$
-                                                    $for(it.list)$
-                                                    $it$·${ sep }
-                                                    $endfor$
-                                                    </ul>
-                                                    $endif$
-                                                    ${endfor}
-                                                </p>
-                                                $endif$
-                                            </div>
-                                            $endif$                                            
-                                            <p></p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- .entry-content -->
-
-                                <footer class="recipe-footer prose">
-
-                                </footer>
-                                <!-- .entry-footer -->
-
                             </div>
                             $endif$
                         </div>
