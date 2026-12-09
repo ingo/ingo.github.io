@@ -5,11 +5,6 @@
     ${head.partial.html()}
     <script src="assets/title-wrap.js" defer></script>
     <title>$title$$if(index_title)$ - $index_title$$endif$</title>
-    <style type="text/css">
-        .sub-title {
-            margin-bottom:20px !important; 
-        }     
-    </style>
 </head>
 
 <body
@@ -98,17 +93,17 @@
                                             <h3 class="recipe-card__title" itemprop="name">$title$</h3>
                                             <ul class="recipe-card__meta">
                                                 <li
-                                                    itemprop="recipeYield" style="padding: 10px 10px;">
+                                                    itemprop="recipeYield">
                                                     <strong>Servings: </strong>$size$
                                                 </li>
-                                                <li style="padding: 10px 10px;">
-                                                    <time itemprop="totalTime"><strong style="margin-bottom:0px">Time:</strong>
+                                                <li>
+                                                    <time itemprop="totalTime"><strong>Time:</strong>
                                                         <span>$time$</span></time>
                                                 </li>
                                             </ul>
                                             <div class="recipe-card__content">
                                                 $if(future-category)$
-                                                <div style="background: #FDFDCC;padding:10px 15px;width:100%;text-align:center">
+                                                <div class="recipe-card__notice">
                                                     These recipes have not been tested yet, but look promising.
                                                 </div>
                                                 $endif$

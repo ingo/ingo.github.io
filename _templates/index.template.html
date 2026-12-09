@@ -21,7 +21,7 @@
                                 <div class="layout__main">
                                     ${for(categories)}
                                     ${if(it.featured_recipes)}
-                                    <h2 class="h2" style="margin-top: 2rem; margin-bottom: 1rem;">Featured Recipes</h2>
+                                    <h2 class="h2 section-title">Featured Recipes</h2>
                                     <div id="featured-posts-container"
                                         class="cards grid grid-3-lg grid-3-md grid-3-sm">
                                             ${for(it.featured_recipes)}
@@ -31,7 +31,7 @@
                                     ${endif}
                                     ${if(it.recipes)}
                                     ${if(it.featured_recipes)}
-                                    <h3 class="h2" style="margin-top: 3rem; margin-bottom: 1rem;">Latest Updates <a href="index_all.html" style="text-decoration:none;text-decoration:none;font-family:PT Serif;font-weight:normal;font-size:60%;"><i>see all...</i></a></h2>
+                                    <h3 class="h2 section-title section-title--spaced">Latest Updates <a class="section-link" href="index_all.html"><i>see all...</i></a></h3>
                                     ${endif}
                                     <div id="posts-container"
                                         class="cards grid grid-3-lg grid-3-md grid-3-sm">
