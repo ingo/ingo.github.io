@@ -13,10 +13,12 @@ Explore the world of pizza toppings with these classic and unique options. Wheth
 ### Ingredients
 
 Classic:
+
 * Tomato sauce
 * `1 ball` Fresh mozzarella (drained)
 
 Pork BBQ:
+
 * Grilled pork
 * TJ Korean BBQ sauce
 * Cheddar cheese
@@ -25,6 +27,7 @@ Pork BBQ:
 * Fresh cilantro
 
 Garlic Cream Sauce:
+
 * Garlic cream sauce
 * Ricotta cheese
 * Green onions

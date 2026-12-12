@@ -1,6 +1,6 @@
 ---
 author: Carol Field
-category: Entrees
+category: Breads
 description: Traditional Italian bread made the authentic way with a biga, or starter.
 image: ciabatta.jpg
 original_title: Ciabatta

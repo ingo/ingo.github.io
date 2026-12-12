@@ -26,6 +26,7 @@ Pork ribs are rubbed with a blend of herbs and spices then smoked over indirect 
 * `1 1/2 teaspoons` ground cumin
 
 For the mop sauce (optional):
+
 * `2 cups` cider vinegar
 * `1/2 cups` yellow (ballpark) mustard
 * `2 teaspoons` salt

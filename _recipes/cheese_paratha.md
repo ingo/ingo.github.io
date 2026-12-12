@@ -11,7 +11,7 @@ nutrition:
 - 21 g carbohydrates
 - 6 g protein
 original_title: Cheese Paratha
-size: 4-6 servings
+size: 5 servings
 source: https://www.vegrecipesofindia.com/cheese-paratha/
 spicy: "\u2713"
 time: 40 minutes
@@ -28,6 +28,7 @@ You’ll need a rolling pin and a hot tava, skillet or griddle.
 * `1 cup` whole wheat flour
 * `¼ tsp` salt
 * `1 tsp` oil or ghee
+* Water, as needed for the dough
 * `½ cup` tightly packed grated cheese – cheddar, mozzarella or processed cheese (for the stuffing)
 * `¼ cup` finely chopped onions (for the stuffing)
 * `1 or 2` green chilies – finely chopped (for the stuffing)

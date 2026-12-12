@@ -3,9 +3,9 @@ author: The Fresh Loaf
 category: Breads
 description: A fluffy and wonderful 100% sourdough bread with no commercial yeast.
 image: sourdough_potato_bread.jpg
-size: 2 loaves
+size: 2 loaves (serves 8)
 source: http://www.grouprecipes.com/52698/my-sourdough-potato-bread.html
-time: 45 minutes
+time: 45 minutes, plus several hours of rising (overnight sponge)
 title: Sourdough Potato Bread
 ---
 

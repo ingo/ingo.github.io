@@ -18,6 +18,7 @@ This recipe for Dwaeji Galbi, or Korean-style pork ribs, is a favorite for BBQ g
 ### Ingredients
 
 Sweet and Savory Marinade:
+
 * `1/2 cup` soy sauce
 * `2/3 cup` water
 * `1/4 cup` rice wine (or mirin)
@@ -31,6 +32,7 @@ Sweet and Savory Marinade:
 * `1/2 tsp` black pepper
 
 Spicy Marinade:
+
 * `2/3 cup` Korean red/hot pepper paste (gochujang – adjust to your taste)
 * `1/4 cup` soy sauce
 * `1/4 cup` rice wine (or mirin)

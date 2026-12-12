@@ -19,6 +19,7 @@ Pollo a la Brasa is a popular dish in Peru, so much so that there's a designated
 * `1` whole broiler/fryer chicken (2-3 pounds), or bone-in/skin-on chicken pieces of your choice
 
 For the marinade:
+
 * `2 tbsp` soy sauce
 * Juice of `2` limes
 * `5` cloves garlic

@@ -17,6 +17,7 @@ This delightful German Apple Pancake recipe comes from Carolyn, a passionate pan
 ### Ingredients
 
 For the batter:
+
 * `1/2 cup` unbleached all-purpose flour
 * `1 tbsp` sugar
 * `1/2 tsp` table salt
@@ -25,6 +26,7 @@ For the batter:
 * `1 tsp` vanilla extract
 
 For the Apple filling:
+
 * `1 1/4 lbs` Granny Smith or Braeburn apples (3-4 large apples), peeled, quartered, cored, and cut into 1/2-inch thick slices
 * `1/4 cup` packed light or dark brown sugar
 * `1/4 tsp` ground cinnamon

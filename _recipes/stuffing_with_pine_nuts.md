@@ -22,8 +22,8 @@ Originally from James Beard, with modifications by Ingo. Yes, it uses a lot of b
 * `1/2 cup` pine nuts
 * `6 to 8 cups` fresh bread crumbs (see note)
 * `1 tbsp` minced fresh sage (very important)
-* `salt`
-* `pepper`
+* `salt`, to taste
+* `pepper`, to taste
 * `1/2 cup` minced scallions
 * `1/2 cup` minced fresh flat-leaf parsley
 
@@ -32,7 +32,7 @@ Originally from James Beard, with modifications by Ingo. Yes, it uses a lot of b
 1. Melt butter over medium heat in a large, deep skillet. Add onion and cook until it softens, about 5 minutes. Add the nuts and cook, stirring constantly, until they begin to brown, about 3 minutes.
 2. Add the bread crumbs and sage to the onions and toss to mix. Add salt, pepper and scallions and toss to mix. Adjust seasoning. Add parsley, stir, and turn off heat.
 3. Place in large oven-proof container. *Do not pack.* At this point, you may wrap and place in the refrigerator for up to a day.
-4. Cover with foil (or lid), and bake in oven at 350-400 degrees for 30 minutes. Remove lid and bake 15 minutes more. Serve.
+4. Cover with foil (or lid), and bake in a 350 degree oven for 30 minutes. Remove lid and bake 15 minutes more. Serve.
 
 ### Notes
 
