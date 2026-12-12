@@ -1,382 +1,285 @@
 #!/usr/bin/env python3
+"""Build Table M incrementally, or render individual pages on local preview requests."""
 
-import sys
+import argparse
+import hashlib
+import http.server
+import json
 import os
 import shutil
 import subprocess
-import json
+import threading
 import time
-import yaml
-from pathlib import Path
-from datetime import datetime
-import random
-import argparse
-import pypandoc
 from concurrent.futures import ThreadPoolExecutor
+from datetime import date
+from functools import partial
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
-# Cap parallelism well above logical cores: each task spends most of its
-# time waiting on a pandoc subprocess, so the OS schedules them happily.
-WORKERS = min(32, (os.cpu_count() or 4) * 4)
+import yaml
 
-# Parse arguments
-parser = argparse.ArgumentParser(
-    description="Builds the site. If the -c flag is given, stops after resetting _site/ and _temp/."
-)
-parser.add_argument("-q", "--quiet", action="store_true", help="Quiet mode")
-parser.add_argument("-c", "--clean", action="store_true", help="Clean and exit")
-parser.add_argument("-s", "--serve", action="store_true", help="Serve _site/ on a local port after building")
-parser.add_argument("--port", type=int, default=8000, help="Port for --serve (default 8000)")
-args = parser.parse_args()
+from scripts.add_metadata import photo_path, resize_photo, write_metadata
+from scripts.filter_index import homepage
 
-QUIET = args.quiet
-CLEAN = args.clean
-HOMEPAGE_RECIPE_COUNT = 28
-
-TIME_START = time.time()
-
-
-def status(*message):
-    """Print status messages (unless in quiet mode)"""
-    if QUIET:
-        return
-    bold = "\033[1m"
-    normal = "\033[0m"
-    print(f"{bold}{' '.join(str(m) for m in message)}{normal}")
+SITE = Path("_site")
+TEMP = Path("_temp")
+CACHE = TEMP / "build-state.json"
+TEMPLATES = Path("_templates")
+EMPTY = TEMPLATES / "technical/empty.md"
+CONFIG = Path("config.yaml")
+FEATURED = Path("featured.yaml")
+METADATA = Path("scripts/add_metadata.py")
+WORKERS = min(12, (os.cpu_count() or 4) * 2)
+# Keep the large recipe body out of Pandoc's listing pages. Search still gets
+# the complete metadata. These are the fields used by recipe_list_item.partial.
+CARD_FIELDS = ("title", "category", "description", "updated", "htmlfile",
+               "image_validated", "image_validated_webp")
 
 
-def x(*cmd):
-    """Execute command and log it (unless in quiet mode)"""
-    if not QUIET:
-        print(f"↪ {' '.join(str(c) for c in cmd)}", file=sys.stderr)
-    subprocess.run(cmd, check=True)
+def files(directory):
+    return sorted(p for p in directory.rglob("*") if p.is_file() and p.name != ".DS_Store")
 
 
-def pandoc_convert(input_file, output_file, extra_args=None, to_format="html", template=None):
-    """
-    Convert files using pypandoc library (faster than subprocess)
-    """
-    if not QUIET:
-        args_str = ' '.join(extra_args) if extra_args else ''
-        print(f"↪ pypandoc {input_file} {args_str} -o {output_file}", file=sys.stderr)
-    
-    pypandoc.convert_file(
-        input_file,
-        to_format,
-        outputfile=output_file,
-        extra_args=extra_args
-    )
-
-def remove_and_recreate_dir(path):
-    """Remove directory if it exists and recreate it"""
-    if os.path.exists(path):
-        shutil.rmtree(path)
-    os.makedirs(path, exist_ok=True)
+def write_if_changed(path, text):
+    if not path.exists() or path.read_text(encoding="utf-8") != text:
+        # Keep the previous index or cache intact if the build is interrupted.
+        temporary = path.with_name(f".{path.name}.{os.getpid()}.tmp")
+        temporary.write_text(text, encoding="utf-8")
+        temporary.replace(path)
 
 
-# Reset directories
-status("Resetting _site/ and _temp_/...")
-remove_and_recreate_dir("_site")
-remove_and_recreate_dir("_temp")
+def slug(category):
+    return category.lower().replace(" ", "_").replace("/", "_")
 
-if CLEAN:
-    sys.exit(0)
 
-# Copy assets
-status("Copying assets...")
-x("cp", "-r", "_assets/", "_site/assets/")
+def pandoc(source, target, template, metadata, **values):
+    command = ["pandoc", str(source), "-t", "html", "--template", str(template)]
+    for path in metadata:
+        command.extend(["--metadata-file", str(path)])
+    for key, value in values.items():
+        command.extend(["--metadata", f"{key}={value}"])
+    temporary = target.with_name(f".{target.name}.{os.getpid()}.tmp")
+    try:
+        subprocess.run([*command, "-o", str(temporary)], check=True)
+        temporary.replace(target)
+    finally:
+        temporary.unlink(missing_ok=True)
 
-# Bundle salt-calculator meat + salt data so the inline brine widget can read them.
-status("Bundling brine widget data...")
-brine_data_src = Path("salt-calculator/src/data/meatData.json")
-salt_data_src = Path("salt-calculator/src/data/saltData.json")
-if brine_data_src.exists():
-    with open(brine_data_src, "r", encoding="utf-8") as f:
-        brine_payload = f.read().strip()
-    parts = ["window.__BRINE_DATA__ = " + brine_payload + ";\n"]
-    if salt_data_src.exists():
-        with open(salt_data_src, "r", encoding="utf-8") as f:
-            salt_payload = f.read().strip()
-        parts.append("window.__SALT_DATA__ = " + salt_payload + ";\n")
-    Path("_site/assets/brine-data.js").write_text("".join(parts), encoding="utf-8")
 
-# Build Vite SPAs and publish to _site/<name>/
-for spa in ("salt-calculator", "grill-calculator"):
-    spa_dir = Path(spa)
-    if spa_dir.exists() and (spa_dir / "package.json").exists():
-        status(f"Building {spa}...")
-        if not (spa_dir / "node_modules").exists():
-            subprocess.run(["npm", "install", "--no-audit", "--no-fund"], cwd=spa_dir, check=True)
-        subprocess.run(["./node_modules/.bin/vite", "build"], cwd=spa_dir, check=True)
-        x("cp", "-r", str(spa_dir / "dist"), f"_site/{spa}")
+class Build:
+    def __init__(self, page=None):
+        self.page = page
+        self.previous = json.loads(CACHE.read_text()) if CACHE.exists() else {}
+        self.outputs = {}
+        self.pages = []
+        self.card = TEMPLATES / "recipe_list_item.partial.html"
+        self.partials = sorted(p for p in TEMPLATES.glob("*.partial.html") if p != self.card)
 
-# Copy static files
-status("Copying static files...")
-for file in Path("_recipes").glob("*"):
-    if file.suffix == ".md":
-        continue
-    x("cp", str(file), "_site/")
+    def stale(self, target, sources):
+        # Remember each output's own inputs. Previewing one changed template
+        # must not mark the other pages that use it as up to date.
+        key = str(target)
+        signature = hashlib.sha256()
+        for source in sources:
+            info = source.stat()
+            signature.update(f"{source}:{info.st_mtime_ns}:{info.st_size}\n".encode())
+        self.outputs[key] = signature.hexdigest()
+        return self.previous.get(key) != self.outputs[key] or not target.is_file()
 
-# Install dependencies
-if Path("requirements.txt").exists():
-    subprocess.run([sys.executable, "-m", "pip", "install", "-r", "requirements.txt"], check=True)
+    def copy(self, source, target):
+        if self.stale(target, [source]):
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(source, target)
 
-# Extract metadata
-status("Extracting metadata...")
+    def assets(self):
+        for source in files(Path("_assets")):
+            self.copy(source, SITE / "assets" / source.relative_to("_assets"))
+        for source in Path("_recipes").iterdir():
+            if source.is_file() and source.suffix != ".md" and source.name != ".DS_Store":
+                self.copy(source, SITE / source.name)
 
-def extract_metadata_for(file):
-    file_str = str(file)
-    basename = file.stem
+        data = Path("salt-calculator/src/data")
+        meat, salt = data / "meatData.json", data / "saltData.json"
+        bundle = SITE / "assets/brine-data.js"
+        if meat.exists() and self.stale(bundle, [p for p in (meat, salt) if p.exists()]):
+            text = f"window.__BRINE_DATA__ = {meat.read_text().strip()};\n"
+            if salt.exists():
+                text += f"window.__SALT_DATA__ = {salt.read_text().strip()};\n"
+            bundle.write_text(text, encoding="utf-8")
 
-    subprocess.run(
-        [sys.executable, "scripts/add_metadata.py", file_str, "_temp/"],
-        check=True,
-    )
+        for name in ("salt-calculator", "grill-calculator"):
+            app = Path(name)
+            if not (app / "package.json").exists():
+                continue
+            sources = sorted(p for p in app.iterdir() if p.is_file() and not p.name.startswith("."))
+            sources += files(app / "src") + files(app / "public")
+            dist = app / "dist"
+            stamp = TEMP / (name + ".built")
+            if self.stale(stamp, sources) or not (dist / "index.html").exists():
+                if not (app / "node_modules/.bin/vite").exists():
+                    subprocess.run(["npm", "install", "--no-audit", "--no-fund"], cwd=app, check=True)
+                subprocess.run(["npm", "run", "build"], cwd=app, check=True)
+                stamp.touch()
+            for source in files(dist):
+                self.copy(source, SITE / name / source.relative_to(dist))
 
-    pandoc_convert(
-        file_str,
-        f"_temp/{basename}.category.txt",
-        extra_args=[
-            "--metadata-file", "config.yaml",
-            "--metadata-file", f"_temp/{basename}.yml",
-            "--metadata", f"basename={basename}",
-            "--template", "_templates/technical/category.template.txt"
-        ],
-        to_format="html"
-    )
+    def metadata(self, recipe):
+        fields = TEMP / recipe.with_suffix(".yml").name
+        output = TEMP / recipe.with_suffix(".metadata.json").name
+        previous = json.loads(output.read_text()) if output.exists() else {}
+        # Resolve the fallback again in case the original photo was added or removed.
+        photo = photo_path(recipe, previous)
+        if not previous or not photo.exists() or self.stale(fields, [recipe, METADATA, photo]):
+            data = write_metadata(recipe, fields)
+            self.stale(fields, [recipe, METADATA, photo_path(recipe, data)])
 
-    pandoc_convert(
-        file_str,
-        f"_temp/{basename}.metadata.json",
-        extra_args=[
-            "--metadata-file", f"_temp/{basename}.yml",
-            "--metadata", f"htmlfile={basename}.html",
-            "--template", "_templates/technical/metadata.template.json"
-        ],
-        to_format="html"
-    )
+        template = TEMPLATES / "technical/metadata.template.json"
+        if self.stale(output, [fields, recipe, template]):
+            pandoc(recipe, output, template, [fields], htmlfile=recipe.with_suffix(".html").name)
+            return json.loads(output.read_text())
+        return previous
 
-with ThreadPoolExecutor(max_workers=WORKERS) as pool:
-    list(pool.map(extract_metadata_for, Path("_recipes").glob("*.md")))
+    def photo(self, source):
+        target = SITE / source.with_suffix(".webp").name
+        if self.stale(target, [source, METADATA]):
+            resize_photo(source, target)
 
-# Copy webp files
-status("Copying webp files...")
-for file in Path("_temp").glob("*.webp"):
-    x("cp", str(file), "_site/")
+    def html(self, name, template_name, source=EMPTY, data=None, **values):
+        target = SITE / f"{name}.html"
+        if self.page is not None and self.page != target.name:
+            if str(target) in self.previous:
+                self.outputs[str(target)] = self.previous[str(target)]
+            return
+        template = TEMPLATES / template_name
+        metadata = [CONFIG] + ([data] if data else [])
+        deps = [source, template, *metadata, *self.partials]
+        if "search" in values:
+            deps.append(self.card)
+        if self.stale(target, deps):
+            self.pages.append(partial(pandoc, source, target, template, metadata, **values))
 
-# Group metadata by category
-status("Grouping metadata by category...")
-index_json_path = Path("_temp/index.json")
+    def listings(self, recipes, categories):
+        featured = (yaml.safe_load(FEATURED.read_text()) or {}) if FEATURED.exists() else {}
+        index = {"categories": []}
+        for category, items in sorted(categories.items()):
+            name = slug(category)
+            order = featured.get("categories", {}).get(name, [])
+            group = {
+                "category": category,
+                "category_faux_urlencoded": name,
+                "featured_recipes": [items[key] for key in order if key in items],
+                "recipes": [item for key, item in items.items() if key not in order],
+            }
+            index["categories"].append(group)
+            self.listing(name, "category.template.html", group)
 
-# Load featured recipes configuration
-featured_config = {}
-featured_yaml_path = Path("featured.yaml")
-if featured_yaml_path.exists():
-    with open(featured_yaml_path, "r") as f:
-        featured_config = yaml.safe_load(f) or {}
+        self.listing("index_all", "index.template.all.html", index)
+        self.listing("index", "index.template.html", homepage(index, featured.get("homepage", []), 28))
+        self.html("about", "about.template.html", title="dummy")
+        self.json(SITE / "search.json", recipes)
 
-# Read all category files
-categories_data = {}
-category_files = sorted(Path("_temp").glob("*.category.txt"))
+    def json(self, target, data):
+        text = json.dumps(data, ensure_ascii=False, indent=2)
+        self.outputs[str(target)] = hashlib.sha256(text.encode()).hexdigest()
+        if self.outputs[str(target)] != self.previous.get(str(target)) or not target.exists():
+            write_if_changed(target, text)
 
-for cat_file in category_files:
-    with open(cat_file, "r") as f:
-        content = f.read().strip()
-        if content:
-            parts = content.split(" ", 1)
-            if len(parts) == 2:
-                basename = parts[0]
-                category = parts[1]
-                if category not in categories_data:
-                    categories_data[category] = []
-                categories_data[category].append(basename)
+    def listing(self, name, template, data):
+        metadata = TEMP / (name + ".listing.json")
+        self.json(metadata, data)
+        self.html(name, template, data=metadata, title="dummy", search="true", updatedtime=date.today())
 
-# Build index.json
-index_data = {"categories": []}
+    def run(self):
+        SITE.mkdir(exist_ok=True)
+        TEMP.mkdir(exist_ok=True)
+        self.assets()
+        sources = sorted(Path("_recipes").glob("*.md"))
+        config = yaml.safe_load(CONFIG.read_text())
+        categories = {}
+        with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+            recipes = list(pool.map(self.metadata, sources))
+            photos = {Path("_recipes") / r["image_validated"] for r in recipes}
+            list(pool.map(self.photo, photos))
+            for source, recipe in zip(sources, recipes):
+                category = recipe.get("category") or config["strings"]["uncategorized_label"]
+                card = {key: recipe[key] for key in CARD_FIELDS if key in recipe}
+                categories.setdefault(category, {})[source.stem] = card
+                self.html(source.stem, "recipe.template.html", source, TEMP / source.with_suffix(".yml").name,
+                          basename=source.stem, category_faux_urlencoded=slug(category), updatedtime=recipe["updated"])
+            self.listings(recipes, categories)
+            jobs = [pool.submit(render) for render in self.pages]
+            for job in jobs:
+                job.result()
 
-for category in sorted(categories_data.keys()):
-    # Faux urlencode the category
-    category_faux_urlencoded = category.lower().replace(" ", "_").replace("/", "_")
-    
-    # Get featured recipes for this category
-    featured_basenames = featured_config.get("categories", {}).get(category_faux_urlencoded, [])
-    
-    category_obj = {
-        "category": category,
-        "category_faux_urlencoded": category_faux_urlencoded,
-        "featured_recipes": [],
-        "recipes": [],
-    }
+        # Only prune files created by this builder, after a successful run.
+        for old in self.previous.keys() - self.outputs.keys():
+            path = Path(old)
+            if ".." not in path.parts and (SITE in path.parents or TEMP in path.parents):
+                path.unlink(missing_ok=True)
+        write_if_changed(CACHE, json.dumps(self.outputs, sort_keys=True))
+        return len(self.pages)
 
-    # Collect all recipe metadata
-    all_recipes = []
-    for basename in categories_data[category]:
-        metadata_file = Path(f"_temp/{basename}.metadata.json")
-        if metadata_file.exists():
-            with open(metadata_file, "r") as f:
-                metadata = json.load(f)
-                all_recipes.append((basename, metadata))
-    
-    # Separate featured and regular recipes
-    featured_recipes = []
-    regular_recipes = []
-    
-    for basename, metadata in all_recipes:
-        if basename in featured_basenames:
-            featured_recipes.append((basename, metadata))
-        else:
-            regular_recipes.append((basename, metadata))
-    
-    # Sort featured recipes by order in featured.yaml
-    featured_recipes.sort(key=lambda x: featured_basenames.index(x[0]) if x[0] in featured_basenames else 999)
-    
-    # Add to category object
-    category_obj["featured_recipes"] = [metadata for _, metadata in featured_recipes]
-    category_obj["recipes"] = [metadata for _, metadata in regular_recipes]
 
-    index_data["categories"].append(category_obj)
-    
-    # Write category JSON file for category page building
-    category_json_path = Path(f"_temp/{category_faux_urlencoded}.category.json")
-    with open(category_json_path, "w", encoding="utf-8") as f:
-        json.dump(category_obj, f, indent=2, ensure_ascii=False)
+def build(page=None, quiet=False):
+    start = time.perf_counter()
+    count = Build(page).run()
+    if not quiet:
+        print(f"Rendered {count} HTML page(s) in {time.perf_counter() - start:.2f}s", flush=True)
 
-with open(index_json_path, "w", encoding="utf-8") as f:
-    json.dump(index_data, f, indent=2, ensure_ascii=False)
 
-# Build recipe pages
-status("Building recipe pages...")
+def serve(port, quiet):
+    # Recheck sources on page reload. CSS/JS, photos and search are plain static requests.
+    lock = threading.Lock()
 
-IS_CI = os.environ.get("GITHUB_ACTIONS") == "true"
+    class Preview(http.server.SimpleHTTPRequestHandler):
+        def __init__(self, *args, **kwargs):
+            super().__init__(*args, directory=str(SITE), **kwargs)
 
-def build_recipe_page(file):
-    file_str = str(file)
-    basename = file.stem
+        def do_GET(self):
+            # HTTP timestamps only have second precision. Honor rapid edits too.
+            del self.headers["If-Modified-Since"]
+            path = unquote(urlsplit(self.path).path)
+            if path.endswith(("/", ".html")):
+                try:
+                    with lock:
+                        build(Path(path).name or "index.html", quiet)
+                except Exception as error:
+                    print(error, file=sys.stderr)
+                    self.send_error(500, "Build failed. See the terminal for details.")
+                    return
+            super().do_GET()
 
-    category_file = Path(f"_temp/{basename}.category.txt")
-    with open(category_file, "r") as f:
-        category = f.read().strip().split(" ", 1)[1]
-    category_faux_urlencoded = category.lower().replace(" ", "_").replace("/", "_")
+        def end_headers(self):
+            self.send_header("Cache-Control", "no-store")
+            super().end_headers()
 
-    if IS_CI:
-        result = subprocess.run(
-            ["git", "log", "-1", "--date=short-local", "--pretty=format:%cd", file_str],
-            capture_output=True,
-            text=True,
-        )
-        updated_at = result.stdout.strip()
-    else:
-        updated_at = datetime.fromtimestamp(file.stat().st_mtime).strftime("%Y-%m-%d")
-
-    pandoc_convert(
-        file_str,
-        f"_site/{basename}.html",
-        extra_args=[
-            "--metadata-file", "config.yaml",
-            "--metadata-file", f"_temp/{basename}.yml",
-            "--metadata", f"basename={basename}",
-            "--metadata", f"category_faux_urlencoded={category_faux_urlencoded}",
-            "--metadata", f"updatedtime={updated_at}",
-            "--template", "_templates/recipe.template.html"
-        ]
-    )
-
-with ThreadPoolExecutor(max_workers=WORKERS) as pool:
-    list(pool.map(build_recipe_page, Path("_recipes").glob("*.md")))
-
-# Build category pages
-status("Building category pages...")
-
-def build_category_page(file):
-    basename = file.stem.replace(".category", "")
-    pandoc_convert(
-        "_templates/technical/empty.md",
-        f"_site/{basename}.html",
-        extra_args=[
-            "--metadata-file", "config.yaml",
-            "--metadata", "title=dummy",
-            "--metadata", "search=true",
-            "--metadata", f"updatedtime={datetime.now().strftime('%Y-%m-%d')}",
-            "--metadata-file", str(file),
-            "--template", "_templates/category.template.html"
-        ]
-    )
-
-with ThreadPoolExecutor(max_workers=WORKERS) as pool:
-    list(pool.map(build_category_page, Path("_temp").glob("*.category.json")))
-
-# Filter index for homepage (latest 21 recipes)
-status("Building index page...")
-subprocess.run([sys.executable, "scripts/filter_index.py", "_temp/index.json", "_temp/index_filtered.json", str(HOMEPAGE_RECIPE_COUNT)], check=True)
-
-pandoc_convert(
-    "_templates/technical/empty.md",
-    "_site/index.html",
-    extra_args=[
-        "--metadata-file", "config.yaml",
-        "--metadata", "title=dummy",
-        "--metadata", "search=true",
-        "--metadata", f"updatedtime={datetime.now().strftime('%Y-%m-%d')}",
-        "--metadata-file", "_temp/index_filtered.json",
-        "--template", "_templates/index.template.html"
-    ]
-)
-
-# Build index (all) page
-status("Building index (all) page...")
-pandoc_convert(
-    "_templates/technical/empty.md",
-    "_site/index_all.html",
-    extra_args=[
-        "--metadata-file", "config.yaml",
-        "--metadata", "title=dummy",
-        "--metadata", "search=true",
-        "--metadata", f"updatedtime={datetime.now().strftime('%Y-%m-%d')}",
-        "--metadata-file", "_temp/index.json",
-        "--template", "_templates/index.template.all.html"
-    ]
-)
-
-# Build about page
-status("Building about page...")
-pandoc_convert(
-    "_templates/technical/empty.md",
-    "_site/about.html",
-    extra_args=[
-        "--metadata-file", "config.yaml",
-        "--metadata", "title=dummy",
-        "--template", "_templates/about.template.html"
-    ]
-)
-
-# Assemble search index
-status("Assembling search index...")
-search_data = []
-for file in sorted(Path("_temp").glob("*.metadata.json")):
-    with open(file, "r") as f:
-        search_data.append(json.load(f))
-
-with open("_temp/search.json", "w", encoding="utf-8") as f:
-    json.dump(search_data, f, indent=2, ensure_ascii=False)
-
-x("cp", "-r", "_temp/search.json", "_site/")
-
-# Print completion message
-TIME_END = time.time()
-TIME_TOTAL = int(TIME_END - TIME_START)
-
-EMOJIS = "🍇🍈🍉🍊🍋🍌🍍🥭🍎🍏🍐🍑🍒🍓🥝🍅🥥🥑🍆🥔🥕🌽🌶️🥒🥬🥦"
-random_emoji = random.choice(EMOJIS)
-status(f"All done after {TIME_TOTAL} seconds! {random_emoji}")
-
-if args.serve:
-    import http.server
-    import socketserver
-
-    os.chdir("_site")
-    handler = http.server.SimpleHTTPRequestHandler
-    with socketserver.TCPServer(("", args.port), handler) as httpd:
-        print(f"\nServing _site/ at http://localhost:{args.port}/  (Ctrl-C to stop)")
+    with http.server.ThreadingHTTPServer(("127.0.0.1", port), Preview) as server:
+        print(f"Preview at http://127.0.0.1:{server.server_port}/ — refresh after editing. Ctrl-C to stop.", flush=True)
         try:
-            httpd.serve_forever()
+            server.serve_forever()
         except KeyboardInterrupt:
-            print("\nStopped.")
+            pass
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("-q", "--quiet", action="store_true")
+    parser.add_argument("-c", "--clean", action="store_true", help="Clear _site and _temp and exit")
+    parser.add_argument("--rebuild", action="store_true", help="Clear generated files and rebuild from scratch")
+    parser.add_argument("-s", "--serve", action="store_true", help="Preview locally and rebuild on refresh")
+    parser.add_argument("--port", type=int, default=8000)
+    args = parser.parse_args()
+    if args.clean or args.rebuild:
+        for folder in (SITE, TEMP):
+            if folder.is_dir():
+                shutil.rmtree(folder)
+    if args.clean:
+        return
+    if args.serve:
+        serve(args.port, args.quiet)
+    else:
+        build(quiet=args.quiet)
+
+
+if __name__ == "__main__":
+    main()

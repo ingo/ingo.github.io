@@ -15,3 +15,5 @@ grill-calculator/node_modules/
 grill-calculator/dist/
 salt-calculator/node_modules
 
+__pycache__/
+.venv/
