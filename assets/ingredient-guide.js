@@ -112,7 +112,47 @@
     return render;
   }
 
+  // From "how to read a recipe": words in the ingredient list that change how
+  // an ingredient is used, and the "until ..." cues that say when a step is done.
+  function wrap(root, pattern, className) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    for (const node of nodes) {
+      const matches = [...node.data.matchAll(pattern)].reverse();
+      for (const match of matches) {
+        const range = document.createRange();
+        range.setStart(node, match.index);
+        // Drop a closing parenthesis whose opener sits outside the match.
+        let text = match[0].trimEnd();
+        if ((text.match(/\)/g) || []).length > (text.match(/\(/g) || []).length) {
+          text = text.slice(0, text.lastIndexOf(')')).trimEnd();
+        }
+        if (!text) continue;
+        range.setEnd(node, match.index + text.length);
+        const span = document.createElement('span');
+        span.className = className;
+        range.surroundContents(span);
+      }
+    }
+  }
+  // "plus more for garnish" is only an optional extra, so skip it. A decimal
+  // point does not end a cue ("about 1.5 inches thick").
+  const ingredientWatch = /\b(?:[Dd]ivided|plus(?!\s+(?:more|extra))|[Rr]eserved|[Dd]iscarded|[Rr]oom temperature)\b/g;
+  const stepWatch = /\b(?:remaining|the rest|reserved)\b/gi;
+  const clause = '(?:[^.;:!?,]|\\.(?=\\d))*';
+  const stepCue = new RegExp(
+    '\\b(?:until|till)\\b(?!\\s+then\\b)' + clause +
+    '|\\bwhen\\b' + clause + '?\\b(?:golden|brown(?:ed)?|bubbl\\w+|tender|fragrant|translucent|thick(?:ened)?|' +
+    'soft(?:ened)?|firm|crisp\\w*|foamy|frothy|dark(?:ened)?|opaque|jiggl\\w+)\\b' + clause +
+    '|\\b(?:you (?:should|will|\u2019ll|\'ll) see|(?:is|are) done when)\\b' + clause, 'gi');
+
   rows.forEach(mark);
+  rows.forEach(row => wrap(row, ingredientWatch, 'ingredient-watch'));
+  document.querySelectorAll('.recipe-card__directions li').forEach(step => {
+    wrap(step, stepCue, 'step-cue');
+    wrap(step, stepWatch, 'step-watch');
+  });
   const renderers = Array.from(document.querySelectorAll('.ingredient input'), track);
   if (!document.querySelector('.ingredient .ingredient-prep')) {
     document.querySelector('.prep-key .ingredient-prep').remove();
@@ -125,6 +165,7 @@
   toggle.addEventListener('click', () => {
     guideOn = !guideOn;
     toggle.setAttribute('aria-checked', guideOn);
+    document.body.classList.toggle('guide-on', guideOn);
     renderers.forEach(render => render());
   });
 })();

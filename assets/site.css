@@ -1928,6 +1928,25 @@ div.recipe-card .recipe-card__ingredients ul li {
   display: none;
 }
 
+.guide-key {
+  display: none;
+}
+
+.equipment-note {
+  padding: .5em .9em;
+  border-left: 3px solid #667891;
+  background: rgba(102, 120, 145, .1);
+  font-size: .95em;
+}
+
+@media screen {
+  .guide-on .guide-key {
+    display: block;
+    margin: 0 0 1em;
+    font-size: 13px;
+  }
+}
+
 @media screen {
   .recipe-card__ingredients {
     --buy-tint: #dcebf3;
@@ -2063,6 +2082,17 @@ div.recipe-card .recipe-card__ingredients ul li {
     font-style: italic;
   }
 
+  .guide-on .ingredient-watch,
+  .guide-on .step-watch {
+    font-weight: 600;
+    text-decoration: underline dotted;
+    text-underline-offset: 3px;
+  }
+
+  .guide-on .step-cue {
+    background-color: #e1eed6;
+  }
+
   .ingredient input:indeterminate + span,
   .ingredient input:checked + span {
     --buy-tint: transparent;
@@ -2102,7 +2132,7 @@ div.recipe-card div.recipe-card__directions ul li:before,
 div.recipe-card div.recipe-card__directions ul li:after {
   position: absolute;
   left: 0;
-  top: -3px;
+  top: 0;
   width: 31px;
   height: 31px;
 }
