@@ -1928,6 +1928,18 @@ div.recipe-card .recipe-card__ingredients ul li {
   display: none;
 }
 
+.guide-key {
+  display: none;
+}
+
+@media screen {
+  .guide-on .guide-key {
+    display: block;
+    margin: 0 0 1em;
+    font-size: 13px;
+  }
+}
+
 @media screen {
   .recipe-card__ingredients {
     --buy-tint: #dcebf3;
@@ -2061,6 +2073,17 @@ div.recipe-card .recipe-card__ingredients ul li {
   .prep-toggle[aria-checked="true"] ~ * .ingredient-prep {
     background-color: var(--prep-tint);
     font-style: italic;
+  }
+
+  .guide-on .ingredient-watch,
+  .guide-on .step-watch {
+    font-weight: 600;
+    text-decoration: underline dotted;
+    text-underline-offset: 3px;
+  }
+
+  .guide-on .step-cue {
+    background-color: #e1eed6;
   }
 
   .ingredient input:indeterminate + span,

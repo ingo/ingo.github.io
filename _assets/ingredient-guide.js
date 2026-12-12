@@ -112,7 +112,34 @@
     return render;
   }
 
+  // From "how to read a recipe": words in the ingredient list that change how
+  // an ingredient is used, and the "until ..." cues that say when a step is done.
+  function wrap(root, pattern, className) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    for (const node of nodes) {
+      const matches = [...node.data.matchAll(pattern)].reverse();
+      for (const match of matches) {
+        const range = document.createRange();
+        range.setStart(node, match.index);
+        range.setEnd(node, match.index + match[0].trimEnd().length);
+        const span = document.createElement('span');
+        span.className = className;
+        range.surroundContents(span);
+      }
+    }
+  }
+  const ingredientWatch = /\b(?:[Dd]ivided|plus|[Rr]eserved|[Dd]iscarded|[Rr]oom temperature)\b/g;
+  const stepWatch = /\b(?:remaining|the rest|reserved)\b/gi;
+  const stepCue = /\buntil\b[^.;:!?,]*/gi;
+
   rows.forEach(mark);
+  rows.forEach(row => wrap(row, ingredientWatch, 'ingredient-watch'));
+  document.querySelectorAll('.recipe-card__directions li').forEach(step => {
+    wrap(step, stepCue, 'step-cue');
+    wrap(step, stepWatch, 'step-watch');
+  });
   const renderers = Array.from(document.querySelectorAll('.ingredient input'), track);
   if (!document.querySelector('.ingredient .ingredient-prep')) {
     document.querySelector('.prep-key .ingredient-prep').remove();
@@ -125,6 +152,7 @@
   toggle.addEventListener('click', () => {
     guideOn = !guideOn;
     toggle.setAttribute('aria-checked', guideOn);
+    document.body.classList.toggle('guide-on', guideOn);
     renderers.forEach(render => render());
   });
 })();
