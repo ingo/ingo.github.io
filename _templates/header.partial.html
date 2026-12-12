@@ -1,0 +1,40 @@
+<header id="masthead" class="site-header band" role="banner">
+    <div class="nav-gutter">
+        <div class="container">
+            <div class="nav">
+                <input class="nav__toggle" id="menu-toggle" type="checkbox">
+                <label class="nav__button nav-gutter" for="menu-toggle">
+                    <span><span class="burger">
+                            <b class="burger__slice burger__slice--top"></b>
+                            <b class="burger__slice burger__slice--middle"></b>
+                            <b class="burger__slice burger__slice--bottom"></b>
+                        </span>
+                    </span>
+                    <span class="nav__button-text sr-only">Menu</span>
+                </label>
+                <div class="nav__panel band">
+                    <div class="nav__zone nav__zone--left"></div>
+                    <div class="nav__zone nav__zone--middle">
+                        <div>
+                            <div class="brand">
+                                ${branding.partial.html()}
+                            </div>
+                        </div>
+                    </div>
+                    ${navigation.partial.html()}
+                </div>
+                <div class="brand brand--mobile">
+                    ${branding.partial.html()}
+                </div>
+                <div class="nav__spacer gutter"></div>
+            </div>
+        </div>
+    </div>
+$if(search)$
+    <aside class="search">
+        <input type="text" placeholder="$strings.search_placeholder$" id="search_input" disabled>
+        <div class="results" id="search_output"></div>
+        <script src="assets/search.js"></script>
+    </aside>
+$endif$
+</header>

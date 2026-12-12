@@ -3,192 +3,107 @@
 
 <head>
     ${head.partial.html()}
+    <script src="assets/title-wrap.js" defer></script>
     <title>$title$$if(index_title)$ - $index_title$$endif$</title>
-    <script type="text/javascript" id="jetpack-recipes-js-js-extra">
-        /* <![CDATA[ */
-        var jetpack_recipes_vars = { "pageTitle": "$title$ | ", "loadCSS": "\/assets\/wp-content\/plugins\/jetpack\/modules\/shortcodes\/css\/recipes-print.min.css" };
-        /* ]]> */
-    </script>
-    <style type="text/css">
-        .sub-title {
-            margin-bottom:20px !important; 
-        }     
-    </style>
 </head>
 
 <body
-    class="post-template-default single single-post postid-307 single-format-standard assets/wp-custom-logo u-content-background singular $if(landscape)$ entry-image--landscape $else$ entry-image--portrait $endif$ u-site-header-sticky u-footer-layout-stacked u-underlined-links site-title-hidden u-full-width-header u-site-header-full-width u-buttons-1 customify"
-    data-parallax data-ajaxloading>
+    class="recipe page-bg $if(landscape)$ recipe--landscape $else$ recipe--portrait $endif$ wide-header"
+   >
 
-    <div id="barba-wrapper" class="site u-wrap-text u-header-height-padding-top u-border-width">
-        <a class="skip-link screen-reader-text" href="#content">Skip to content</a>
-
-
-
-        <header id="masthead" class="site-header u-header-background u-content-bottom-spacing" role="banner">
-            <div class="u-header-sides-spacing">
-                <div class="o-wrapper  u-container-width  c-navbar__wrapper">
-
-
-                    <div class="c-navbar  c-navbar--dropdown  u-header-height">
-                        <input class="c-navbar__checkbox" id="menu-toggle" type="checkbox">
-                        <label class="c-navbar__label u-header-sides-spacing" for="menu-toggle">
-                            <span class="c-navbar__label-icon"><span class="c-burger c-burger--fade">
-                                    <b class="c-burger__slice c-burger__slice--top"></b>
-                                    <b class="c-burger__slice c-burger__slice--middle"></b>
-                                    <b class="c-burger__slice c-burger__slice--bottom"></b>
-                                </span>
-                            </span>
-                            <span class="c-navbar__label-text screen-reader-text">Menu</span>
-                        </label><!-- .c-navbar__label -->
+    <div class="site">
+        <a class="skip-link sr-only" href="#content">Skip to content</a>
 
 
 
-                        <div class="c-navbar__content  u-header-background">
-
-
-                            <div class="c-navbar__zone c-navbar__zone--left">
-                                <div class="header nav">
-
-                                    <div class="c-branding">
-
-
-                                        <div class="c-logo">
-                                            <div class="c-logo__default">
-                                                <a href="index.html" class="custom-logo-link" rel="home"><img
-                                                        width="1087" height="290" src="assets/images/tablem-logo2x.png"
-                                                        class="custom-logo" alt="Table M" decoding="async"
-                                                        srcset="assets/images/tablem-logo2x-800x213.png 800w"
-                                                        sizes="(max-width: 1087px) 100vw, 1087px"
-                                                        data-attachment-id="1764" data-permalink="assets/tablem-logo2x/"
-                                                        data-orig-file="assets/images/tablem-logo2x.png"
-                                                        data-orig-size="1087,290" data-comments-opened="1"
-                                                        data-image-meta="{&quot;aperture&quot;:&quot;0&quot;,&quot;credit&quot;:&quot;&quot;,&quot;camera&quot;:&quot;&quot;,&quot;caption&quot;:&quot;&quot;,&quot;created_timestamp&quot;:&quot;0&quot;,&quot;copyright&quot;:&quot;&quot;,&quot;focal_length&quot;:&quot;0&quot;,&quot;iso&quot;:&quot;0&quot;,&quot;shutter_speed&quot;:&quot;0&quot;,&quot;title&quot;:&quot;&quot;,&quot;orientation&quot;:&quot;0&quot;}"
-                                                        data-image-title="assets/images/tablem-logo2x"
-                                                        data-image-description="" data-image-caption=""
-                                                        data-medium-file="assets/images/tablem-logo2x-300x80.png"
-                                                        data-large-file="assets/images/tablem-logo2x-1024x273.png"></a>
-                                            </div>
-
-                                        </div>
-
-
-                                        <a href="/" rel="home">
-                                            <p class="site-title">Table M</p>
-                                        </a>
-
-                                        <p class="site-description site-description-text">FOOD x PHOTOGRAPHY</p>
-
-                                    </div>
-                                    <!-- .c-branding -->
-
-                                </div>
-                            </div>
-                            <!-- .c-navbar__zone -->
-
-
-                            <div class="c-navbar__zone c-navbar__zone--middle">
-                            </div>
-                            ${navigation.partial.html()}
-                        </div>
-                        <!-- .c-navbar__content -->
-
-
-                    </div>
-                    <!-- .c-navbar -->
-
-
-                </div>
-                <!-- .o-wrapper  .u-container-width -->
-            </div>
-            <!-- .u-header-sides-spacing -->
-        </header><!-- #masthead .site-header -->
+        ${header.partial.html()}<!-- #masthead .site-header -->
 
 
 
-        <div id="content" class="site-content barba-container u-content-background">
-            <div id="primary" class="content-area">
-                <div id="main" class="site-main u-content-top-spacing u-content-bottom-spacing" role="main">
-                    <div class="u-header-background">
-                        <div class="u-container-sides-spacing">
-                            <div class="o-wrapper u-container-width">
-                                <header class="entry-header">
+        <div id="content" class="site-content page-bg">
+            <div id="primary">
+                <div id="main" class="site-main" role="main">
+                    <div class="band">
+                        <div class="gutter">
+                            <div class="container">
+                                <header class="recipe-header">
 
                                     <div>
-                                        <div class="cats">
+                                        <div class="recipe-cat">
                                             $if(category)$<a
                                                 href="${category_faux_urlencoded}.html">$category$</a>$endif$
                                         </div>
                                     </div>
-                                    <h1 class="entry-title u-page-title-color">$title$</h1>
-                                    <div class="header-meta">
+                                    <h1 class="recipe-title title-dark">$title$</h1>
+                                    <div class="recipe-info">
                                         <span class="byline">
-                                            <span class="by">by</span>
-                                            <span class="author vcard">
+                                            <span>by</span>
+                                            <span>
                                                 $if(author)$
                                                     $if(source)$
-                                                        <a class="url fn n" href="$source$">$author$</a>
+                                                        <a href="$source$">$author$</a>
                                                     $else$
                                                         $author$ 
                                                     $endif$  
                                                 $elseif(source)$ 
-                                                    <a class="url fn n"
+                                                    <a
                                                         href="$source$">$strings.source_label$</a>
                                                 $else$
                                                     Unknown                         
                                                 $endif$ 
                                             </span>
                                         </span>
-                                        <span class="posted-on">
-                                            <time class="entry-date published">$updated$</time>
+                                        <span>
+                                            <time>$updated$</time>
                                         </span>
                                     </div>
                             </div>
                         </div>
                     </div>
 
-                    <div class="u-container-sides-spacing">
-                        <div class="o-wrapper u-container-width">
+                    <div class="gutter">
+                        <div class="container">
                             $if(landscape)$
-                            <div class="o-layout o-layout--blog">
-                                <div class="o-layout__main">
-
-                                    $if(image_validated_webp)$
-                                    <div class="entry-thumbnail">
-                                        <div>
-                                            <picture width="1024" height="683" class="attachment-pixelgrade_single_landscape size-pixelgrade_single_landscape wp-post-image is-loaded" alt="" decoding="async" loading="lazy">
-                                                <source srcset="$it.image_validated_webp$" type="image/webp">
-                                                <source srcset="$it.image_validated$" type="image/jpeg"> 
-                                                <img width="1024" height="683" src="$image_validated$"
-                                                class="attachment-pixelgrade_single_landscape size-pixelgrade_single_landscape wp-post-image is-loaded"
-                                                alt="" decoding="async">
-                                            </picture>
-                                        </div>
-                                    </div>
-                                    $endif$
-                                    <div class="entry-content  u-content-width">
+                            <div class="layout">
+                                <div class="layout__main">
+                            $endif$
+                            $if(image_validated_webp)$
+                            <div class="recipe-photo">
+                                <div>
+                                    <picture width="$if(landscape)$1024$else$683$endif$" height="$if(landscape)$683$else$1024$endif$" alt="" decoding="async" loading="lazy">
+                                        <source srcset="$it.image_validated_webp$" type="image/webp">
+                                        <source srcset="$it.image_validated$" type="image/jpeg">
+                                        <img width="$if(landscape)$1024$else$683$endif$" height="$if(landscape)$683$else$1024$endif$" src="$image_validated$" alt="" decoding="async">
+                                    </picture>
+                                </div>
+                            </div>
+                            $endif$
+                            $if(landscape)$$else$
+                            <div class="recipe-main clearfix">
+                            $endif$
+                                    <div class="recipe-body prose">
                                         <p>
                                             $if(description)$
                                             $description$
                                             $endif$
                                         </p>
 
-                                        <div class="hrecipe h-recipe jetpack-recipe" itemscope
+                                        <div class="recipe-card" itemscope
                                             itemtype="https://schema.org/Recipe">
-                                            <h3 class="p-name jetpack-recipe-title fn" itemprop="name">$title$</h3>
-                                            <ul class="jetpack-recipe-meta">
-                                                <li class="jetpack-recipe-servings p-yield yield"
-                                                    itemprop="recipeYield" style="padding: 10px 10px;">
+                                            <h3 class="recipe-card__title" itemprop="name">$title$</h3>
+                                            <ul class="recipe-card__meta">
+                                                <li
+                                                    itemprop="recipeYield">
                                                     <strong>Servings: </strong>$size$
                                                 </li>
-                                                <li class="jetpack-recipe-time" style="padding: 10px 10px;">
-                                                    <time itemprop="totalTime"><strong style="margin-bottom:0px">Time:</strong>
-                                                        <span class="time">$time$</span></time>
+                                                <li>
+                                                    <time itemprop="totalTime"><strong>Time:</strong>
+                                                        <span>$time$</span></time>
                                                 </li>
                                             </ul>
-                                            <div class="jetpack-recipe-content">
+                                            <div class="recipe-card__content">
                                                 $if(future-category)$
-                                                <div style="background: #FDFDCC;padding:10px 15px;width:100%;text-align:center">
+                                                <div class="recipe-card__notice">
                                                     These recipes have not been tested yet, but look promising.
                                                 </div>
                                                 $endif$
@@ -219,8 +134,8 @@
                                                 </div>
                                                 $endif$
 
-                                                <div class="jetpack-recipe-ingredients">
-                                                    <h3 class="jetpack-recipe-ingredients-title">Ingredients</h3>
+                                                <div class="recipe-card__ingredients">
+                                                    <h$if(landscape)$3$else$4$endif$ class="recipe-card__heading">Ingredients</h$if(landscape)$3$else$4$endif$>
                                                     $if(ingredients)$
                                                     $for(ingredients)$
                                                     $if(it.title)$
@@ -242,8 +157,8 @@
 
 
                                                 <p></p>
-                                                <div class="jetpack-recipe-directions e-instructions">
-                                                    <h3 class="jetpack-recipe-directions-title">Directions</h3>
+                                                <div class="recipe-card__directions">
+                                                    <h3 class="recipe-card__heading">Directions</h3>
                                                     $if(directions)$
                                                     $for(directions)$
                                                     $if(it.title)$
@@ -260,13 +175,13 @@
                                                     $endfor$
                                                     $endif$
                                                     <p></p>
-                                                    <ul class="jetpack-recipe-meta">
-                                                        <li class="jetpack-recipe-print"><a href="#">Print</a></li>
+                                                    <ul class="recipe-card__meta">
+                                                        <li class="recipe-card__print"><a href="#" onclick="window.print();return false">Print</a></li>
                                                     </ul>                                                    
                                                 </div>
 
                                                 $if(notes)$
-                                                <div class="jetpack-recipe-notes">
+                                                <div class="recipe-card__notes">
                                                     $for(notes)$
                                                     $if(it.title)$
                                                     <h3>$it.title$</h3>
@@ -299,171 +214,11 @@
                                             </div>
                                         </div>
                                     </div>
-                                    <!-- .entry-content -->
-
-                                    <footer class="entry-footer  u-content-width">
-
-                                    </footer>
-                                    <!-- .entry-footer -->
+                            <footer class="recipe-footer prose"></footer>
+                            $if(landscape)$
                                 </div>
                             </div>
                             $else$
-                            $if(image_validated_webp)$
-                            <div class="entry-thumbnail">
-                                <div>
-                                    <picture width="683" height="1024" class="attachment-pixelgrade_single_landscape size-pixelgrade_single_landscape wp-post-image is-loaded" alt="" decoding="async" loading="lazy">
-                                        <source srcset="$it.image_validated_webp$" type="image/webp">
-                                        <source srcset="$it.image_validated$" type="image/jpeg"> 
-                                        <img width="683" height="1024" src="$image_validated$"
-                                        class="attachment-pixelgrade_single_landscape size-pixelgrade_single_landscape wp-post-image is-loaded"
-                                        alt="" decoding="async">
-                                    </picture>
-                                </div>
-                            </div>
-                            $endif$
-                            <div class="single-main clearfix">
-
-                                <div class="entry-content  u-content-width">
-
-                                    <p>
-                                        $if(description)$
-                                        $description$
-                                        $endif$
-                                    </p>
-
-                                    <div class="hrecipe h-recipe jetpack-recipe" itemscope
-                                        itemtype="https://schema.org/Recipe">
-                                        <h3 class="p-name jetpack-recipe-title fn" itemprop="name">$title$</h3>
-                                        <ul class="jetpack-recipe-meta">
-                                            <li class="jetpack-recipe-servings p-yield yield"
-                                            itemprop="recipeYield" style="padding: 10px 10px;">
-                                            <strong>Servings: </strong>$size$
-                                            </li>
-                                            <li class="jetpack-recipe-time" style="padding: 10px 10px;">
-                                                <time itemprop="totalTime"><strong style="margin-bottom:0px">Time:</strong>
-                                                    <span class="time">$time$</span></time>
-                                            </li>
-                                        </ul>
-                                        <div class="jetpack-recipe-content">
-                                            $if(future-category)$
-                                            <div style="background: #FDFDCC;padding:10px 15px;width:100%;text-align:center">
-                                                These recipes have not been tested yet, but look promising.
-                                            </div>
-                                            $endif$
-                                            <p>
-                                                $if(backstory)$
-                                                $backstory$
-                                                $endif$
-                                            </p>
-
-                                            <p></p>
-                                            $if(brine)$
-                                            <div class="brine-comparison">
-                                                $if(brine.note)$
-                                                <p class="brine-comparison__note">$brine.note$</p>
-                                                $endif$
-                                                $if(brine.concentrationLabel)$
-                                                <div data-brine-concentration
-                                                     data-label="$brine.concentrationLabel$"
-                                                     data-default-water="$brine.concentrationWater$"
-                                                     data-default-water-unit="$brine.concentrationWaterUnit$"
-                                                     data-default-salt="$brine.concentrationSalt$"
-                                                     data-default-sugar="$brine.concentrationSugar$"
-                                                     data-default-hours="$brine.concentrationHours$"
-                                                     data-thickness="$brine.concentrationThickness$"></div>
-                                                $else$
-                                                <div data-brine-widget data-category="$brine.category$" data-cut="$brine.cut$" data-mode="$brine.mode$" data-default-weight="$brine.defaultWeight$" data-default-weight-unit="$brine.defaultWeightUnit$" data-salt-type="$brine.saltType$"></div>
-                                                $endif$
-                                            </div>
-                                            $endif$
-
-                                            <div class="jetpack-recipe-ingredients">
-                                                <h4 class="jetpack-recipe-ingredients-title">Ingredients</h4>
-                                                $if(ingredients)$
-                                                $for(ingredients)$
-                                                $if(it.title)$
-                                                <b class="sub-title">$it.title$</b>
-                                                $endif$
-                                                $if(it.list)$
-                                                <ul>
-                                                    $for(it.list)$
-                                                    <li>$it$</li>
-                                                    $endfor$
-                                                </ul>
-                                                <br/>
-                                                $endif$
-                                                $endfor$
-                                                $endif$
-                                                <p></p>
-                                            </div>
-
-
-
-                                            <p></p>
-                                            <div class="jetpack-recipe-directions e-instructions">
-                                                <h3 class="jetpack-recipe-directions-title">Directions</h3>
-                                                $if(directions)$
-                                                $for(directions)$
-                                                $if(it.title)$
-                                                <h4>$it.title$</h4>
-                                                $endif$
-                                                $if(it.list)$
-                                                <ul>
-                                                    $for(it.list)$
-                                                    <li>$it$</li>
-                                                    $endfor$
-                                                </ul>
-                                                <br/>
-                                                $endif$
-                                                $endfor$
-                                                $endif$
-                                                <p></p>
-                                                <ul class="jetpack-recipe-meta">
-                                                    <li class="jetpack-recipe-print"><a href="#">Print</a></li>
-                                                </ul>                                                
-                                            </div>
-
-                                            $if(notes)$
-                                            <div class="jetpack-recipe-notes">
-                                                $for(notes)$
-                                                $if(it.title)$
-                                                <h3>$it.title$</h3>
-                                                $endif$
-                                                $if(it.list)$
-                                                <ul>
-                                                    $for(it.list)$
-                                                    <li>$it$</li>
-                                                    $endfor$
-                                                </ul>
-                                                $endif$
-                                                $endfor$
-
-                                                $if(nutrition)$
-                                                <p class="nutrition">
-                                                    <img src="assets/tabler-icons/tabler-icon-clipboard-list.svg">
-                                                    ${for(nutrition)}
-                                                    $if(it.list)$
-                                                    $for(it.list)$
-                                                    $it$·${ sep }
-                                                    $endfor$
-                                                    </ul>
-                                                    $endif$
-                                                    ${endfor}
-                                                </p>
-                                                $endif$
-                                            </div>
-                                            $endif$                                            
-                                            <p></p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- .entry-content -->
-
-                                <footer class="entry-footer  u-content-width">
-
-                                </footer>
-                                <!-- .entry-footer -->
-
                             </div>
                             $endif$
                         </div>
@@ -473,22 +228,11 @@
 
             ${footer.partial.html()}
 
-            <span class="u-hidden  js-menu-mobile-label">Menu</span>
-
-            <div class="c-border"></div>
-
-
         </div>
         <!-- .barba-container -->
 
 
-        <div class="c-border"></div>
-        <div class="c-cursor"></div>
-
-
-        <script
-            type="text/javascript">window.WPCOM_sharing_counts = { "http:\/\/muschenetz.com\/tablem\/food\/black-sesame-summer-dressing\/": 307 };</script>
-    </div>
+        </div>
     <!-- #barba-wrapper -->
 
 

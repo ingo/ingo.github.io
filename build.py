@@ -84,7 +84,6 @@ if CLEAN:
 # Copy assets
 status("Copying assets...")
 x("cp", "-r", "_assets/", "_site/assets/")
-x("cp", "_assets/about.html", "_site/about.html")
 
 # Bundle salt-calculator meat + salt data so the inline brine widget can read them.
 status("Bundling brine widget data...")
@@ -295,6 +294,7 @@ def build_category_page(file):
         extra_args=[
             "--metadata-file", "config.yaml",
             "--metadata", "title=dummy",
+            "--metadata", "search=true",
             "--metadata", f"updatedtime={datetime.now().strftime('%Y-%m-%d')}",
             "--metadata-file", str(file),
             "--template", "_templates/category.template.html"
@@ -314,6 +314,7 @@ pandoc_convert(
     extra_args=[
         "--metadata-file", "config.yaml",
         "--metadata", "title=dummy",
+        "--metadata", "search=true",
         "--metadata", f"updatedtime={datetime.now().strftime('%Y-%m-%d')}",
         "--metadata-file", "_temp/index_filtered.json",
         "--template", "_templates/index.template.html"
@@ -328,9 +329,22 @@ pandoc_convert(
     extra_args=[
         "--metadata-file", "config.yaml",
         "--metadata", "title=dummy",
+        "--metadata", "search=true",
         "--metadata", f"updatedtime={datetime.now().strftime('%Y-%m-%d')}",
         "--metadata-file", "_temp/index.json",
         "--template", "_templates/index.template.all.html"
+    ]
+)
+
+# Build about page
+status("Building about page...")
+pandoc_convert(
+    "_templates/technical/empty.md",
+    "_site/about.html",
+    extra_args=[
+        "--metadata-file", "config.yaml",
+        "--metadata", "title=dummy",
+        "--template", "_templates/about.template.html"
     ]
 )
 
