@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>The 72 Hour Pizza Dough - Table M</title>
 </head>
 
@@ -180,21 +181,26 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1100 grams</b> (7 1/2c) bread flour</li>
-                                                                                                                <li><b>38 grams</b> (4 tsp) fine sea salt</li>
-                                                                                                                <li><b>2 gram</b> (1/2 tsp) active dry yeast</li>
-                                                                                                                <li><b>780 grams</b> or 3 1/4 cups of water</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1100 grams</b> (7 1/2c) bread flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>38 grams</b> (4 tsp) fine sea salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 gram</b> (1/2 tsp) active dry yeast</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>780 grams</b> or 3 1/4 cups of water</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For four pies, with starter:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>578 g</b> flour</li>
-                                                                                                                <li><b>22 g</b> sea salt</li>
-                                                                                                                <li><b>396g</b> water</li>
-                                                                                                                <li><b>100g</b> starter</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>578 g</b> flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>22 g</b> sea salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>396g</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>100g</b> starter</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -203,7 +209,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>In a large bowl, whisk together the bread flour, salt, and yeast.</li>

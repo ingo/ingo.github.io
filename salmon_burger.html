@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Salmon Burger - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>20 oz</b> salmon fillet, cut into 1/4-in dice</li>
-                                                                                                                <li><b>1 tbsp</b> Dijon mustard</li>
-                                                                                                                <li><b>1 tbsp</b> chopped fresh dill</li>
-                                                                                                                <li><b>To taste</b> salt</li>
-                                                                                                                <li><b>To taste</b> pepper</li>
-                                                                                                                <li><b>As needed</b> mayonnaise or tartar sauce</li>
-                                                                                                                <li><b>4</b> Brioche or other buns</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>20 oz</b> salmon fillet, cut into 1/4-in dice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> Dijon mustard</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> chopped fresh dill</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>To taste</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>To taste</b> pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>As needed</b> mayonnaise or tartar sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> Brioche or other buns</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -198,7 +204,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Gently combine the salmon, mustard and dill in a bowl. Add salt and pepper. Form into four patties, each about 1" thick. Cover with plastic wrap and refrigerate for at least 2 hours.</li>

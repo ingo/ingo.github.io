@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Waffles - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 3/4 cups</b> cake flour (can substitute 1/2 whole wheat)</li>
-                                                                                                                <li><b>2 tsp</b> baking powder</li>
-                                                                                                                <li><b>1/4 tsp</b> salt</li>
-                                                                                                                <li><b>1 tbsp</b> sugar</li>
-                                                                                                                <li><b>3</b> egg yolks</li>
-                                                                                                                <li><b>2 to 7 tablespoons</b> melted butter or oil</li>
-                                                                                                                <li><b>1 1/2 cups</b> milk</li>
-                                                                                                                <li><b>1 tsp</b> vanilla</li>
-                                                                                                                <li><b>3</b> egg whites</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 3/4 cups</b> cake flour (can substitute 1/2 whole wheat)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> baking powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> egg yolks</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 to 7 tablespoons</b> melted butter or oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 cups</b> milk</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> vanilla</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> egg whites</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>If using all-purpose flour, sift or whisk it before measuring.</li>

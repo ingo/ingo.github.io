@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Legitimate Hawaiian Poke - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 tbsp</b> ogo seaweed, dried (use nori strips or rehydrated wakame seaweed as a substitute)</li>
-                                                                                                                <li><b>1 lb</b> sashimi grade tuna loin or other sashimi grade fish you would like to eat raw</li>
-                                                                                                                <li><b>1/4 cup</b> sweet onion, sliced 1/4" thick or red/white onion rinsed under water</li>
-                                                                                                                <li><b>1 tbsp</b> sesame oil or olive oil</li>
-                                                                                                                <li><b>2 tsp</b> Hawaiian red sea salt or other salt to taste</li>
-                                                                                                                <li><b>1 tbsp</b> thin sliced green onion</li>
-                                                                                                                <li><b>1/4 tsp</b> red chili flakes such as Japanese schichimi pepper (optional for spice)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> ogo seaweed, dried (use nori strips or rehydrated wakame seaweed as a substitute)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 lb</b> sashimi grade tuna loin or other sashimi grade fish you would like to eat raw</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> sweet onion, sliced 1/4" thick or red/white onion rinsed under water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> sesame oil or olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> Hawaiian red sea salt or other salt to taste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> thin sliced green onion</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 tsp</b> red chili flakes such as Japanese schichimi pepper (optional for spice)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -198,7 +204,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>If using dried ogo seaweed, soak in water for about 5 minutes. Drain, squeeze out excess water, and rough chop into 1/4" pieces.</li>

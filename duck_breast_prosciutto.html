@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Duck Breast Prosciutto - Table M</title>
 </head>
 
@@ -180,14 +181,19 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2</b> boneless, skin-on duck breasts</li>
-                                                                                                                <li><b>Lots</b> of kosher salt</li>
-                                                                                                                <li><b>White pepper</b> to taste</li>
-                                                                                                                <li><b>Kitchen twine</b> for trussing</li>
-                                                                                                                <li><b>Cheesecloth</b> for wrapping</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> boneless, skin-on duck breasts</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Lots</b> of kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>White pepper</b> to taste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Kitchen twine</b> for trussing</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Cheesecloth</b> for wrapping</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -196,7 +202,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Score the skin side of the duck breasts with a sharp knife to allow the salt to penetrate better.</li>

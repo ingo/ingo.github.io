@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Watermelon Rind Pickles - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 pounds</b> watermelon rind, from a roughly 5-pound watermelon</li>
-                                                                                                                <li><b>1 cup</b> apple cider vinegar</li>
-                                                                                                                <li><b>1 cup</b> water</li>
-                                                                                                                <li><b>3/4 cup</b> sugar</li>
-                                                                                                                <li><b>1/4 cup</b> chopped candied or crystalized ginger</li>
-                                                                                                                <li><b>4 teaspoons</b> kosher salt</li>
-                                                                                                                <li><b>1 teaspoon</b> red pepper flake</li>
-                                                                                                                <li><b>1 teaspoon</b> allspice berries</li>
-                                                                                                                <li><b>1</b> star anise pod</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 pounds</b> watermelon rind, from a roughly 5-pound watermelon</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> apple cider vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 cup</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> chopped candied or crystalized ginger</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 teaspoons</b> kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 teaspoon</b> red pepper flake</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 teaspoon</b> allspice berries</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> star anise pod</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Using a sharp peeler, remove and discard the exterior green portion of the watermelon rind. You should now have rind that is mostly white, with a little bit of pink and/or red on one side. Cut into 1-inch cubes.</li>

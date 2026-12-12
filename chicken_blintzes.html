@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Ukrainian Chicken-Filled Blintzes - Table M</title>
 </head>
 
@@ -180,28 +181,33 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">Blintzes</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">Blintzes</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>5 cups</b> milk</li>
-                                                                                                                <li><b>2 cups</b> flour</li>
-                                                                                                                <li><b>4</b> eggs</li>
-                                                                                                                <li><b>3 tbsp.</b> vegetable oil</li>
-                                                                                                                <li><b>1 tsp.</b> salt</li>
-                                                                                                                <li><b>1/4 cup</b> sugar</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>5 cups</b> milk</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> eggs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp.</b> vegetable oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp.</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> sugar</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Filling</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>4 cups</b> cooked chicken (breast or thigh meat is fine)</li>
-                                                                                                                <li><b>2</b> medium onions</li>
-                                                                                                                <li><b>4</b> medium carrots</li>
-                                                                                                                <li><b>1/4-1/2</b> of a medium sized jicama</li>
-                                                                                                                <li><b>1/2 cup</b> chicken broth or water</li>
-                                                                                                                <li><b>2 tsp.</b> herb seasoning (Mrs. Dash or similar), or <b>1 tbsp.</b> fresh chopped herbs (dill, thyme, parsley or combination thereof)</li>
-                                                                                                                <li>salt</li>
-                                                                                                                <li>pepper</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 cups</b> cooked chicken (breast or thigh meat is fine)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> medium onions</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> medium carrots</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4-1/2</b> of a medium sized jicama</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> chicken broth or water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp.</b> herb seasoning (Mrs. Dash or similar), or <b>1 tbsp.</b> fresh chopped herbs (dill, thyme, parsley or combination thereof)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>pepper</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -210,7 +216,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Whisk eggs, sugar, oil and salt in medium bowl. Whisk in milk. Add flour and stir enough to remove most lumps. Cover bowl and place in refrigerator 20 or more minutes.</li>

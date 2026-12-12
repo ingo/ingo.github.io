@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Soft Herb Salad - Table M</title>
 </head>
 
@@ -180,26 +181,31 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                <b class="sub-title">For the loosely packed greens:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">For the loosely packed greens:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>2 cups</b> cilantro leaves</li>
-                                                                                                                <li><b>1 cup</b> flat-leaf parsley leaves</li>
-                                                                                                                <li><b>1 cup</b> small dill sprigs</li>
-                                                                                                                <li><b>1 cup</b> basil or mint leaves</li>
-                                                                                                                <li><b>1 cup</b> arugula leaves</li>
-                                                                                                                <li><b>2 cups</b> purslane, mâche or hearts of Boston lettuce leaves</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> cilantro leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> flat-leaf parsley leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> small dill sprigs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> basil or mint leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> arugula leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> purslane, mâche or hearts of Boston lettuce leaves</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For the dressing:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>4 tbsp</b> unsalted butter</li>
-                                                                                                                <li><b>1 cup</b> sliced almonds</li>
-                                                                                                                <li><b>Salt and coarsely ground black pepper</b></li>
-                                                                                                                <li><b>¼ tsp</b> red chile flakes or <b>1/2 tsp</b> crushed pink peppercorns (optional)</li>
-                                                                                                                <li><b>3 tbsp</b> lemon juice, more to taste</li>
-                                                                                                                <li><b>2 tbsp</b> olive oil, more to taste</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 tbsp</b> unsalted butter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> sliced almonds</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Salt and coarsely ground black pepper</b></span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ tsp</b> red chile flakes or <b>1/2 tsp</b> crushed pink peppercorns (optional)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp</b> lemon juice, more to taste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> olive oil, more to taste</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -208,7 +214,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Up to a day before serving, wash the herbs and greens: Fill a large bowl or clean sink with plenty of cold water. Immerse the leaves, swish around to loosen any dirt, then gently lift out. Dry in a salad spinner or by spreading them on clean kitchen towels. (If working ahead, refrigerate the dry leaves in sealed plastic bags or containers. Add a paper towel to each bag to absorb excess water.)</li>

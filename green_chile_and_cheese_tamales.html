@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Green Chile and Cheese Tamales - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1/2 cup</b> milk</li>
-                                                                                                                <li><b>1 1/4 cups plus 2 tablespoons</b> fresh corn kernels (frozen supersweet work very well)</li>
-                                                                                                                <li><b>1 cup</b> masa harina</li>
-                                                                                                                <li><b>3/4 cup plus 2 tablespoons</b> butter, softened</li>
-                                                                                                                <li><b>1 tsp</b> baking powder</li>
-                                                                                                                <li><b>1/2 tsp</b> salt</li>
-                                                                                                                <li>corn husks, soaked in hot water</li>
-                                                                                                                <li><b>1/2 cup</b> shredded jack cheese</li>
-                                                                                                                <li><b>1/2 cup</b> finely diced roasted green chiles</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> milk</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/4 cups plus 2 tablespoons</b> fresh corn kernels (frozen supersweet work very well)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> masa harina</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 cup plus 2 tablespoons</b> butter, softened</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> baking powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>corn husks, soaked in hot water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> shredded jack cheese</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> finely diced roasted green chiles</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Simmer the milk and corn together over medium heat for approximately 5 minutes. Strain the corn, reserve 1 cup, and then puree the rest with the milk. Add the puree to the masa harina and mix with a spoon.</li>

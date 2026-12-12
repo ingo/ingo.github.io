@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>The Best Crispy Roast Potatoes Ever - Table M</title>
 </head>
 
@@ -180,17 +181,22 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li>Kosher salt</li>
-                                                                                                                <li><b>1/2 tsp</b> baking soda</li>
-                                                                                                                <li><b>4 lbs</b> russet or Yukon Gold potatoes, peeled and cut into quarters, sixths, or eighths, depending on size</li>
-                                                                                                                <li><b>5 tbsp</b> extra-virgin olive oil, duck fat, goose fat, or beef fat</li>
-                                                                                                                <li>Small handful picked fresh rosemary leaves, finely chopped</li>
-                                                                                                                <li><b>3</b> medium cloves garlic, minced</li>
-                                                                                                                <li>Freshly ground black pepper</li>
-                                                                                                                <li>Small handful fresh parsley leaves, minced</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> baking soda</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 lbs</b> russet or Yukon Gold potatoes, peeled and cut into quarters, sixths, or eighths, depending on size</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>5 tbsp</b> extra-virgin olive oil, duck fat, goose fat, or beef fat</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Small handful picked fresh rosemary leaves, finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> medium cloves garlic, minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Freshly ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Small handful fresh parsley leaves, minced</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -199,7 +205,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Adjust oven rack to center position and preheat oven to 450°F (230°C) or 400°F (200°C) if using convection. Heat 2 quarts (2L) water in a large pot over high heat until boiling. Add 2 tablespoons kosher salt (about 1 ounce; 25g), baking soda, and potatoes and stir. Return to a boil, reduce to a simmer, and cook until a knife meets little resistance when inserted into a potato chunk, about 10 minutes after returning to a boil.</li>

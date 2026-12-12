@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Miso Cod (Black Cod with Miso) - Table M</title>
 </head>
 
@@ -180,19 +181,24 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>4 fillets</b> sablefish (gindara) (you can also use salmon, sea bass, etc.)</li>
-                                                                                                                <li><b>2 tsp</b> kosher/sea salt (use half for table salt)</li>
-                                                                                                                <li><b>2 Tbsp</b> sake</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 fillets</b> sablefish (gindara) (you can also use salmon, sea bass, etc.)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> kosher/sea salt (use half for table salt)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 Tbsp</b> sake</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Miso Marinade:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>6 Tbsp</b> miso (I use Saikyo Miso. You can substitute it with white miso)</li>
-                                                                                                                <li><b>3 Tbsp</b> mirin (if you use white miso, use 4 Tbsp mirin)</li>
-                                                                                                                <li><b>3 Tbsp</b> sake</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 Tbsp</b> miso (I use Saikyo Miso. You can substitute it with white miso)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 Tbsp</b> mirin (if you use white miso, use 4 Tbsp mirin)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 Tbsp</b> sake</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Gather all the ingredients. As you will be marinating this fish for a few days, select the freshest fish possible.</li>

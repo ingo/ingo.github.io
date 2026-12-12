@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Peruvian Fish Kebabs - Table M</title>
 </head>
 
@@ -180,21 +181,26 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1½ pounds</b> firm white fish, such as swordfish, halibut, or mahimahi (about 1 inch thick)</li>
-                                                                                                                <li>Salt</li>
-                                                                                                                <li><b>2</b> red bell peppers, cored and seeded</li>
-                                                                                                                <li><b>6 cloves</b> garlic, peeled</li>
-                                                                                                                <li><b>1 teaspoon</b> ground cumin</li>
-                                                                                                                <li><b>⅓ cup</b> distilled white vinegar</li>
-                                                                                                                <li><b>⅓ cup</b> fresh lemon juice</li>
-                                                                                                                <li>freshly ground black pepper</li>
-                                                                                                                <li><b>3 tablespoons</b> vegetable oil</li>
-                                                                                                                <li><b>1 tablespoon</b> aji amarillo powder or paste, ancho chile powder, or hot paprika</li>
-                                                                                                                <li><b>¼ teaspoon</b> ground turmeric (optional)</li>
-                                                                                                                <li>Lemon wedges, for serving</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1½ pounds</b> firm white fish, such as swordfish, halibut, or mahimahi (about 1 inch thick)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> red bell peppers, cored and seeded</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 cloves</b> garlic, peeled</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 teaspoon</b> ground cumin</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>⅓ cup</b> distilled white vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>⅓ cup</b> fresh lemon juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>freshly ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tablespoons</b> vegetable oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tablespoon</b> aji amarillo powder or paste, ancho chile powder, or hot paprika</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ teaspoon</b> ground turmeric (optional)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Lemon wedges, for serving</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -203,7 +209,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Rinse the fish under cold running water, then drain it and blot dry with paper towels. Cut the fish into 1-inch cubes, place it in a medium-size nonreactive bowl, and toss it with 1½ teaspoons of salt. Let the fish stand for 5 minutes. Meanwhile, cut the bell peppers into 1-inch squares and set aside.</li>

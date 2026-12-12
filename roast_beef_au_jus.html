@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Roast Beef Au Jus - Table M</title>
 </head>
 
@@ -180,20 +181,25 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> 4-5 beef roast, top sirloin preferred</li>
-                                                                                                                <li><b>1 tsp</b> olive oil</li>
-                                                                                                                <li><b>1</b> clove garlic</li>
-                                                                                                                <li><b>1 tsp</b> salt</li>
-                                                                                                                <li><b>½ tsp</b> pepper</li>
-                                                                                                                <li><b>½</b> onion</li>
-                                                                                                                <li><b>1</b> stalk celery</li>
-                                                                                                                <li><b>1</b> carrot</li>
-                                                                                                                <li><b>1 tbsp</b> Worcestershire Sauce</li>
-                                                                                                                <li><b>1 quart</b> beef stock</li>
-                                                                                                                <li><b>¼ cup</b> dry red wine</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> 4-5 beef roast, top sirloin preferred</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> clove garlic</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tsp</b> pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½</b> onion</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> stalk celery</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> carrot</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> Worcestershire Sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 quart</b> beef stock</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup</b> dry red wine</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -202,7 +208,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Preheat the oven to 300 F.</li>

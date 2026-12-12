@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Oklahoma Onion Burgers - Table M</title>
 </head>
 
@@ -180,15 +181,20 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 pound</b> ground beef, preferably 20 to 30 percent fat</li>
-                                                                                                                <li>Kosher salt and freshly ground black pepper</li>
-                                                                                                                <li><b>2 medium or 1 large</b> yellow or white onion, sliced as thinly as possible, and on a mandoline for best results (8 to 10 ounces of sliced onion)</li>
-                                                                                                                <li><b>4 slices</b> American cheese</li>
-                                                                                                                <li><b>4</b> soft, sturdy hamburger buns, such as King’s Hawaiian rolls</li>
-                                                                                                                <li>Dill pickle chips and condiments, as desired</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 pound</b> ground beef, preferably 20 to 30 percent fat</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Kosher salt and freshly ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 medium or 1 large</b> yellow or white onion, sliced as thinly as possible, and on a mandoline for best results (8 to 10 ounces of sliced onion)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 slices</b> American cheese</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> soft, sturdy hamburger buns, such as King’s Hawaiian rolls</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Dill pickle chips and condiments, as desired</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Line a 13-by-18-inch rimmed baking sheet with parchment paper. Divide the ground beef into 4 even balls. Working one ball at a time and using your hands, massage the meat until it is cohesive and tacky, about 15 seconds. Next, using clean hands, roll each into a smooth ball. Place the balls on the baking sheet, with 1 ball in the center of each quadrant. Refrigerate until ready to cook.</li>

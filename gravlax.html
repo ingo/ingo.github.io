@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Gravlax - Table M</title>
 </head>
 
@@ -184,16 +185,21 @@
                                                                                                                                                             <div data-brine-widget data-category="Seafood" data-cut="Lox" data-mode="dry" data-default-weight="1.5" data-default-weight-unit="lb" data-salt-type="Diamond Kosher"></div>
                                                                                                     </div>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> side salmon (sushi-grade)</li>
-                                                                                                                <li>kosher salt</li>
-                                                                                                                <li>sugar</li>
-                                                                                                                <li>Fresh pepper</li>
-                                                                                                                <li><b>1/2 cup</b> finely chopped dill</li>
-                                                                                                                <li>Vodka or aquavit for brushing</li>
-                                                                                                                <li>Light-flavored wood for cold-smoking</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> side salmon (sushi-grade)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Fresh pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> finely chopped dill</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Vodka or aquavit for brushing</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Light-flavored wood for cold-smoking</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -202,7 +208,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Measure the weight of the fish. Measure out 5% by weight in salt, and 2.5% in weight of sugar. So, for 100g fish, you have 5g salt, 2.5g sugar.</li>

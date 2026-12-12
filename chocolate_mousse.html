@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Chocolate Mousse - Table M</title>
 </head>
 
@@ -180,15 +181,20 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>½ cup/120 grams</b> heavy cream, plus more if needed and for serving if you’d like</li>
-                                                                                                                <li><b>12 ounces/340 grams</b> bittersweet chocolate, coarsely broken or chopped (see Tip)</li>
-                                                                                                                <li><b>8</b> large egg whites (265 grams/1 cup)</li>
-                                                                                                                <li><b>¼ cup/50 grams</b> granulated sugar</li>
-                                                                                                                <li><b>4</b> large egg yolks (56 grams)</li>
-                                                                                                                <li><b>1 teaspoon</b> pure vanilla extract</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup/120 grams</b> heavy cream, plus more if needed and for serving if you’d like</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>12 ounces/340 grams</b> bittersweet chocolate, coarsely broken or chopped (see Tip)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8</b> large egg whites (265 grams/1 cup)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup/50 grams</b> granulated sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> large egg yolks (56 grams)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 teaspoon</b> pure vanilla extract</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Bring an inch of water to a boil in a medium saucepan. Combine the cream and chocolate in a large heatproof bowl. When the water boils, turn the heat to low so the water is barely simmering or just steaming. Set the bowl over the saucepan and melt the chocolate, gently stirring with a whisk now and then.</li>

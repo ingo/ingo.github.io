@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Honey Graham Crackers - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>4 tbsp</b> unsalted butter, softened</li>
-                                                                                                                <li><b>1</b> large egg, well beaten</li>
-                                                                                                                <li><b>6 tbsp</b> granulated sugar</li>
-                                                                                                                <li><b>1/4 cup</b> honey</li>
-                                                                                                                <li><b>1/2 tsp</b> baking soda</li>
-                                                                                                                <li><b>2 tsp</b> water</li>
-                                                                                                                <li><b>3/4 tsp</b> salt</li>
-                                                                                                                <li><b>1 1/2 cups</b> whole-wheat flour, plus extra for dusting</li>
-                                                                                                                <li><b>3/4 cup</b> all-purpose flour</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 tbsp</b> unsalted butter, softened</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large egg, well beaten</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 tbsp</b> granulated sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> honey</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> baking soda</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 cups</b> whole-wheat flour, plus extra for dusting</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 cup</b> all-purpose flour</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Preheat the oven to 350 degrees. Have 2 ungreased rimmed baking sheets at hand.</li>

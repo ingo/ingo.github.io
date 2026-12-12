@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Pistachio Lamb Burgers - Table M</title>
 </head>
 
@@ -180,22 +181,27 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1/2 cup</b> pistachios</li>
-                                                                                                                <li><b>1 tbsp</b> ricotta</li>
-                                                                                                                <li><b>1 tbsp</b> olive oil</li>
-                                                                                                                <li><b>1 tbsp</b> lemon juice</li>
-                                                                                                                <li><b>1 tbsp</b> water</li>
-                                                                                                                <li><b>pinch</b> salt</li>
-                                                                                                                <li><b>1 lb</b> ground lamb</li>
-                                                                                                                <li><b>1 tbsp</b> chopped mint</li>
-                                                                                                                <li><b>1 tbsp</b> chopped parsley</li>
-                                                                                                                <li><b>1 tbsp</b> chopped basil</li>
-                                                                                                                <li><b>1</b> very small garlic clove (1/2 would be fine)</li>
-                                                                                                                <li><b>1 tbsp</b> mayo</li>
-                                                                                                                <li>Red onion slices, mustard, herbed goat cheese, and tomato for serving</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> pistachios</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> ricotta</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> lemon juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>pinch</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 lb</b> ground lamb</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> chopped mint</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> chopped parsley</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> chopped basil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> very small garlic clove (1/2 would be fine)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> mayo</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Red onion slices, mustard, herbed goat cheese, and tomato for serving</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -204,7 +210,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Puree the pistachios, ricotta, olive oil, lemon juice, water, and a pinch of salt.</li>

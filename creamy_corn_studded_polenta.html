@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Creamy Corn-Studded Polenta - Table M</title>
 </head>
 
@@ -180,15 +181,20 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>3 1/2 cups</b> low-salt chicken broth</li>
-                                                                                                                <li><b>1/2 cup</b> heavy whipping cream</li>
-                                                                                                                <li><b>1 teaspoon</b> salt</li>
-                                                                                                                <li><b>1 cup</b> polenta (coarse cornmeal)</li>
-                                                                                                                <li><b>3 cups</b> fresh corn kernels (from 3 ears)</li>
-                                                                                                                <li><b>1 tablespoon</b> butter</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 1/2 cups</b> low-salt chicken broth</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> heavy whipping cream</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 teaspoon</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> polenta (coarse cornmeal)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 cups</b> fresh corn kernels (from 3 ears)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tablespoon</b> butter</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Bring broth, cream, and salt to boil in a medium saucepan.</li>

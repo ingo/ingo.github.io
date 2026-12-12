@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Rye Sourdough and Smørrebrød - Table M</title>
 </head>
 
@@ -180,19 +181,24 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>234g</b> Sifted Rye Flour (Central Milling Medium Rye)</li>
-                                                                                                                <li><b>176g</b> Whole Grain Rye Flour (Central Milling Whole Rye)</li>
-                                                                                                                <li><b>176g</b> Freshly Milled Whole Grain Spelt</li>
-                                                                                                                <li><b>468g</b> Water</li>
-                                                                                                                <li><b>88g</b> Dark beer (stout, black lager, etc.)</li>
-                                                                                                                <li><b>12g</b> Fine sea salt</li>
-                                                                                                                <li><b>47g</b> Sourdough starter</li>
-                                                                                                                <li><b>65g</b> Sunflower Seeds (unsalted)</li>
-                                                                                                                <li><b>65g</b> Pumpkin Seeds (hulled &amp; unsalted)</li>
-                                                                                                                <li><b>30g</b> Flaxseeds (raw)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>234g</b> Sifted Rye Flour (Central Milling Medium Rye)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>176g</b> Whole Grain Rye Flour (Central Milling Whole Rye)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>176g</b> Freshly Milled Whole Grain Spelt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>468g</b> Water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>88g</b> Dark beer (stout, black lager, etc.)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>12g</b> Fine sea salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>47g</b> Sourdough starter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>65g</b> Sunflower Seeds (unsalted)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>65g</b> Pumpkin Seeds (hulled &amp; unsalted)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>30g</b> Flaxseeds (raw)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Prepare the levain and soaker the night before you plan to bake.</li>

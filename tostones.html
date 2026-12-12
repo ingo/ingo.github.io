@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Tostones - Table M</title>
 </head>
 
@@ -179,14 +180,19 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 cups</b> water</li>
-                                                                                                                <li><b>3</b> cloves garlic, smashed</li>
-                                                                                                                <li><b>2 tsp</b> kosher salt, plus extra for seasoning</li>
-                                                                                                                <li><b>1 1/2 cups</b> vegetable or canola oil</li>
-                                                                                                                <li><b>2</b> green plantains</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> cloves garlic, smashed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> kosher salt, plus extra for seasoning</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 cups</b> vegetable or canola oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> green plantains</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -195,7 +201,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Combine water, garlic and salt in medium size glass bowl and set aside.</li>

@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Muffuletta - Table M</title>
 </head>
 
@@ -180,32 +181,37 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">For the olive salad:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">For the olive salad:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>5</b> oil-packed Calabrian chiles or <b>1</b> fresh Fresno chile, chopped</li>
-                                                                                                                <li><b>1</b> shallot, finely chopped</li>
-                                                                                                                <li><b>2</b> garlic cloves, finely chopped</li>
-                                                                                                                <li><b>1 cup</b> Castelvetrano or green Cerignola olives, pitted, chopped</li>
-                                                                                                                <li><b>3/4 cup</b> Picholine or Spanish olives, pitted, chopped</li>
-                                                                                                                <li><b>1/2 cup</b> chopped drained piquillo peppers or roasted red peppers from a jar</li>
-                                                                                                                <li><b>1/3 cup</b> olive oil</li>
-                                                                                                                <li><b>3 tbsp</b> chopped drained capers</li>
-                                                                                                                <li><b>3 tbsp</b> red wine vinegar</li>
-                                                                                                                <li><b>1 tbsp</b> chopped oregano</li>
-                                                                                                                <li>Kosher salt, freshly ground pepper</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>5</b> oil-packed Calabrian chiles or <b>1</b> fresh Fresno chile, chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> shallot, finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> garlic cloves, finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> Castelvetrano or green Cerignola olives, pitted, chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 cup</b> Picholine or Spanish olives, pitted, chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> chopped drained piquillo peppers or roasted red peppers from a jar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/3 cup</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp</b> chopped drained capers</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp</b> red wine vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> chopped oregano</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Kosher salt, freshly ground pepper</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For assembly:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1</b> large ciabatta loaf or other soft Italian bread</li>
-                                                                                                                <li><b>1/4 pound</b> thinly sliced Genoa salami</li>
-                                                                                                                <li><b>1/4 pound</b> thinly sliced hot capocollo</li>
-                                                                                                                <li><b>1/4 pound</b> thinly sliced provolone cheese</li>
-                                                                                                                <li><b>1/2 pound</b> mozzarella</li>
-                                                                                                                <li><b>1/4 pound</b> thinly sliced mortadella</li>
-                                                                                                                <li><b>1/4 pound</b> thinly sliced prosciutto</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large ciabatta loaf or other soft Italian bread</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 pound</b> thinly sliced Genoa salami</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 pound</b> thinly sliced hot capocollo</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 pound</b> thinly sliced provolone cheese</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 pound</b> mozzarella</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 pound</b> thinly sliced mortadella</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 pound</b> thinly sliced prosciutto</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -214,7 +220,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                 <h4>Make the olive salad:</h4>
                                                                                                                                                                                                                                                                                                                         <ul>

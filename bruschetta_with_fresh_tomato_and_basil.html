@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Bruschetta with Fresh Tomato and Basil - Table M</title>
 </head>
 
@@ -180,15 +181,20 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>4</b> ripe medium tomatoes, about 1/2 pound each, coarsely chopped</li>
-                                                                                                                <li><b>1 cup</b> torn basil leaves, firmly packed</li>
-                                                                                                                <li><b>2 tsp</b> extra virgin olive oil</li>
-                                                                                                                <li><b>1 tsp</b> red wine vinegar</li>
-                                                                                                                <li><b>1</b> clove garlic, pounded into a paste with <b>1/2 tsp</b> salt</li>
-                                                                                                                <li><b>12 slices</b> bruschetta</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> ripe medium tomatoes, about 1/2 pound each, coarsely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> torn basil leaves, firmly packed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> extra virgin olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> red wine vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> clove garlic, pounded into a paste with <b>1/2 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>12 slices</b> bruschetta</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>In a bowl, mix together the tomatoes, basil, olive oil and vinegar. Add 1/4 teaspoon of the garlic paste, and blend well. Season to taste with salt and pepper. Let stand at room temperature for 2 hours, if possible.</li>

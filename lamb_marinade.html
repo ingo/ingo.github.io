@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Lamb Marinade - Table M</title>
 </head>
 
@@ -180,17 +181,22 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>3 tbsp</b> olive oil</li>
-                                                                                                                <li><b>1 1/2 tbsp</b> lemon juice</li>
-                                                                                                                <li><b>1 tbsp</b> Dijon mustard</li>
-                                                                                                                <li><b>1 tsp</b> honey</li>
-                                                                                                                <li><b>Dash</b> Worcestershire sauce</li>
-                                                                                                                <li><b>1 tsp</b> rosemary</li>
-                                                                                                                <li><b>1 tsp</b> garlic</li>
-                                                                                                                <li><b>1 tsp</b> fresh mint</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 tbsp</b> lemon juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> Dijon mustard</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> honey</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Dash</b> Worcestershire sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> rosemary</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> garlic</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> fresh mint</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -199,7 +205,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Combine all ingredients in a blender.</li>

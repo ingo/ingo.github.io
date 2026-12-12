@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Kosher Dill Pickles - Table M</title>
 </head>
 
@@ -180,15 +181,20 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>16 oz</b> spring water, room temperature</li>
-                                                                                                                <li><b>2 tbsp</b> Diamond Kosher Salt</li>
-                                                                                                                <li><b>2 tbsp</b> pickling spice</li>
-                                                                                                                <li><b>2-3</b> medium cloves of garlic</li>
-                                                                                                                <li>Several Persian cucumbers</li>
-                                                                                                                <li><b>1</b> sprig fresh dill</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>16 oz</b> spring water, room temperature</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> Diamond Kosher Salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> pickling spice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2-3</b> medium cloves of garlic</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Several Persian cucumbers</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> sprig fresh dill</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Add water and salt to a 32-oz plastic deli container. Place lid on tightly and shake vigorously to dissolve salt.</li>

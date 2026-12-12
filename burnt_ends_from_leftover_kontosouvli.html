@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Burnt Ends From Leftover Kontosouvli - Table M</title>
 </head>
 
@@ -180,27 +181,32 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 lbs</b> leftover pork kontosouvli</li>
-                                                                                                                <li>Greek coffee</li>
-                                                                                                                <li>Sea salt and black pepper</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 lbs</b> leftover pork kontosouvli</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Greek coffee</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Sea salt and black pepper</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">BBQ Sauce</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>2 cups</b> ketchup</li>
-                                                                                                                <li><b>1/2 cup</b> brown sugar</li>
-                                                                                                                <li><b>1/2 cup</b> red wine vinegar</li>
-                                                                                                                <li><b>1/2 cup</b> petimezi or honey</li>
-                                                                                                                <li><b>1 tbsp</b> smoked paprika (or 2-3 dashes of liquid smoke)</li>
-                                                                                                                <li><b>1 tsp</b> garlic powder</li>
-                                                                                                                <li><b>1 tsp</b> onion powder</li>
-                                                                                                                <li><b>2 tsp</b> black pepper</li>
-                                                                                                                <li>Shot of Maple Whiskey</li>
-                                                                                                                <li>Hot sauce to taste</li>
-                                                                                                                <li>Salt to taste</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> ketchup</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> brown sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> red wine vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> petimezi or honey</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> smoked paprika (or 2-3 dashes of liquid smoke)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> garlic powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> onion powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Shot of Maple Whiskey</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Hot sauce to taste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt to taste</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -209,7 +215,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Pre-heat your oven to 325F. Season your pork with salt and pepper and sprinkle all sides with Greek coffee and place your pork chunks in foil and place a pyrex or similar oven safe vessel. Place in the oven and roast for 45 minutes.</li>

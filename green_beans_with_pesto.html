@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Green Beans with Pesto - Table M</title>
 </head>
 
@@ -180,15 +181,20 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>200g</b> green beans</li>
-                                                                                                                <li><b>2 cloves</b> garlic</li>
-                                                                                                                <li><b>50g</b> parmesan cheese</li>
-                                                                                                                <li><b>50g</b> roasted pine nuts</li>
-                                                                                                                <li><b>1 bunch</b> basil leaves</li>
-                                                                                                                <li><b>2 tbsp</b> olive oil</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>200g</b> green beans</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cloves</b> garlic</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>50g</b> parmesan cheese</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>50g</b> roasted pine nuts</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 bunch</b> basil leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> olive oil</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Blanch the green beans in boiling water for 2-3 minutes, then drain and set aside.</li>

@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Thai Grilled Fish (Pla Pao) - Table M</title>
 </head>
 
@@ -180,27 +181,32 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">For the fish</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">For the fish</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>2</b> whole fish (also 1 fish works fine, just reduce ingredients)</li>
-                                                                                                                <li><b>½ kilo</b> of salt (big grain if possible)</li>
-                                                                                                                <li><b>2 tbsp</b> of all purpose flour</li>
-                                                                                                                <li><b>1 tbsp</b> of water</li>
-                                                                                                                <li><b>4 - 6</b> stalks lemongrass</li>
-                                                                                                                <li>small handful of kaffir lime leaves</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> whole fish (also 1 fish works fine, just reduce ingredients)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ kilo</b> of salt (big grain if possible)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> of all purpose flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> of water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 - 6</b> stalks lemongrass</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>small handful of kaffir lime leaves</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For the sauce seafood</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>6 tbsp</b> fresh lime juice</li>
-                                                                                                                <li><b>3 tbsp</b> water</li>
-                                                                                                                <li><b>2 tbsp</b> fish sauce</li>
-                                                                                                                <li><b>1 tbsp</b> sugar</li>
-                                                                                                                <li><b>½ tsp</b> of salt</li>
-                                                                                                                <li><b>15</b> cloves of garlic</li>
-                                                                                                                <li><b>20</b> Thai bird chilies (prik kee noo suan พริกขี้หนูสวน)</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 tbsp</b> fresh lime juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> fish sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tsp</b> of salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>15</b> cloves of garlic</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>20</b> Thai bird chilies (prik kee noo suan พริกขี้หนูสวน)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -209,7 +215,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                 <h4>Thai grilled fish (pla pao ปลาเผา)</h4>
                                                                                                                                                                                                                                                                                                                         <ul>

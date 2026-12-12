@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Chicken Kataifi Schnitzel with Schug Tehina - Table M</title>
 </head>
 
@@ -180,36 +181,41 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">Tehina (makes 4 cups):</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">Tehina (makes 4 cups):</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1</b> clove garlic</li>
-                                                                                                                <li><b>1</b> lemon, juiced</li>
-                                                                                                                <li><b>1 (16-ounce)</b> jar tehina (aka tahini)</li>
-                                                                                                                <li><b>1 tbsp</b> kosher salt</li>
-                                                                                                                <li><b>1 tsp</b> ground cumin</li>
-                                                                                                                <li><b>1-1½ cups</b> ice water</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> clove garlic</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> lemon, juiced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 (16-ounce)</b> jar tehina (aka tahini)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> ground cumin</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1-1½ cups</b> ice water</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Schug (makes about 2 cups):</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1/2 lb</b> stemmed serrano chiles</li>
-                                                                                                                <li><b>3 tbsp</b> kosher salt</li>
-                                                                                                                <li><b>3 tbsp</b> lemon juice</li>
-                                                                                                                <li><b>2 tbsp</b> canola oil</li>
-                                                                                                                <li><b>2 tsp</b> ground coriander</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 lb</b> stemmed serrano chiles</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp</b> kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp</b> lemon juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> canola oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> ground coriander</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Schnitzel:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>2</b> chicken breasts</li>
-                                                                                                                <li><b>2 tsp</b> kosher salt</li>
-                                                                                                                <li><b>1/2 cup</b> all-purpose flour</li>
-                                                                                                                <li><b>2</b> eggs</li>
-                                                                                                                <li><b>2 cups</b> finely chopped kataifi (1/2-inch strands)</li>
-                                                                                                                <li><b>1/2 cup</b> canola oil, as needed</li>
-                                                                                                                <li>sea salt, for serving</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> chicken breasts</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> all-purpose flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> eggs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> finely chopped kataifi (1/2-inch strands)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> canola oil, as needed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>sea salt, for serving</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -218,7 +224,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                 <h4>For the tehina:</h4>
                                                                                                                                                                                                                                                                                                                         <ul>

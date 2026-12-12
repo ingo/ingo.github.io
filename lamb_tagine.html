@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Lamb Tagine - Table M</title>
 </head>
 
@@ -180,22 +181,27 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> lamb shoulder, cut into 6 pieces</li>
-                                                                                                                <li>vegetable oil</li>
-                                                                                                                <li><b>1</b> medium onion, minced</li>
-                                                                                                                <li><b>1½ cups</b> chicken stock (or water)</li>
-                                                                                                                <li><b>1</b> teaspoon dried ginger</li>
-                                                                                                                <li><b>1½</b> teaspoons coarse salt, plus more if necessary</li>
-                                                                                                                <li><b>1</b> teaspoon turmeric</li>
-                                                                                                                <li><b>2</b> teaspoons sweet paprika</li>
-                                                                                                                <li><b>2</b> cinnamon sticks</li>
-                                                                                                                <li>freshly ground black pepper</li>
-                                                                                                                <li><b>1</b> bunch cilantro, rinsed and tied with a string</li>
-                                                                                                                <li><b>20</b> threads of saffron</li>
-                                                                                                                <li>juice of <b>½</b> lemon</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> lamb shoulder, cut into 6 pieces</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>vegetable oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> medium onion, minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1½ cups</b> chicken stock (or water)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> teaspoon dried ginger</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1½</b> teaspoons coarse salt, plus more if necessary</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> teaspoon turmeric</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> teaspoons sweet paprika</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> cinnamon sticks</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>freshly ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> bunch cilantro, rinsed and tied with a string</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>20</b> threads of saffron</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>juice of <b>½</b> lemon</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -204,7 +210,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Up to three days before you plan to make the Tagine, massage the lamb shoulder with the salt and let it sit in the refrigerator before you cook it.</li>

@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Gâteau d’Hélène (Coconut Cake) - Table M</title>
 </head>
 
@@ -180,28 +181,33 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                <b class="sub-title">For the Cake:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">For the Cake:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>¾ cup/170 grams</b> unsalted butter (1 1/2 sticks), at room temperature, plus more for greasing the pan</li>
-                                                                                                                <li><b>1 ½ cups/192 grams</b> all-purpose flour, plus more for dusting the pan</li>
-                                                                                                                <li><b>1 ½ teaspoons</b> baking powder</li>
-                                                                                                                <li><b>¼ teaspoon</b> fine sea salt</li>
-                                                                                                                <li><b>1 cup/200 grams</b> granulated sugar</li>
-                                                                                                                <li><b>1</b> Finely grated zest of 1 orange (save the juice for the filling)</li>
-                                                                                                                <li><b>3</b> large eggs, at room temperature</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¾ cup/170 grams</b> unsalted butter (1 1/2 sticks), at room temperature, plus more for greasing the pan</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ½ cups/192 grams</b> all-purpose flour, plus more for dusting the pan</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ½ teaspoons</b> baking powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ teaspoon</b> fine sea salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup/200 grams</b> granulated sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> Finely grated zest of 1 orange (save the juice for the filling)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> large eggs, at room temperature</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For the Filling and Frosting:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>¼ cup/60 milliliters</b> orange juice</li>
-                                                                                                                <li><b>2 tablespoons</b> dark rum (or more orange juice)</li>
-                                                                                                                <li><b>½ cup/160 grams</b> apricot preserves</li>
-                                                                                                                <li><b>1 ½ cups/360 milliliters</b> cold heavy cream</li>
-                                                                                                                <li><b>1 teaspoon</b> vanilla extract</li>
-                                                                                                                <li><b>⅓ cup/66 grams</b> granulated sugar</li>
-                                                                                                                <li><b>1 ½ cups/128 grams</b> unsweetened shredded coconut</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup/60 milliliters</b> orange juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> dark rum (or more orange juice)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup/160 grams</b> apricot preserves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ½ cups/360 milliliters</b> cold heavy cream</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 teaspoon</b> vanilla extract</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>⅓ cup/66 grams</b> granulated sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ½ cups/128 grams</b> unsweetened shredded coconut</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -210,7 +216,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Make the cake: Center a rack in the oven, and heat to 325 degrees. Butter an 8-inch springform pan. Line the bottom with parchment paper, and butter the paper; dust with flour and shake out the excess.</li>

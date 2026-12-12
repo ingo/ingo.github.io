@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Waffled Ham and Cheese Melt with Maple Butter - Table M</title>
 </head>
 
@@ -180,14 +181,19 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 tbsp</b> unsalted butter, at room temperature</li>
-                                                                                                                <li><b>2 slices</b> sandwich bread</li>
-                                                                                                                <li><b>2 ounces</b> Gruyère cheese, sliced</li>
-                                                                                                                <li><b>3 ounces</b> Black Forest ham, sliced</li>
-                                                                                                                <li><b>1 tbsp</b> <a href="http://www.epicurious.com/recipes/food/views/maple-butter">Maple Butter</a></li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> unsalted butter, at room temperature</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 slices</b> sandwich bread</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 ounces</b> Gruyère cheese, sliced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 ounces</b> Black Forest ham, sliced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> <a href="http://www.epicurious.com/recipes/food/views/maple-butter">Maple Butter</a></span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Special Equipment: Belgian or standard waffle maker</b>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Preheat the waffle iron on low.</li>

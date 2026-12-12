@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>My Favorite Brownies - Table M</title>
 </head>
 
@@ -179,16 +180,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>3 ounces</b> unsweetened chocolate, roughly chopped</li>
-                                                                                                                <li><b>1 stick</b> unsalted butter, plus extra for pan</li>
-                                                                                                                <li><b>1 1/3 cups</b> granulated sugar</li>
-                                                                                                                <li><b>2</b> large eggs</li>
-                                                                                                                <li><b>1 tsp</b> vanilla extract</li>
-                                                                                                                <li><b>1/2 tsp</b> flaky sea salt or <b>1/4 tsp</b> table salt</li>
-                                                                                                                <li><b>2/3 cup</b> all-purpose flour</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 ounces</b> unsweetened chocolate, roughly chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 stick</b> unsalted butter, plus extra for pan</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/3 cups</b> granulated sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> large eggs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> vanilla extract</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> flaky sea salt or <b>1/4 tsp</b> table salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2/3 cup</b> all-purpose flour</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Heat oven to 350°F. Line an 8×8-inch square baking pan with parchment, extending it up two sides, or foil. Butter the parchment or foil or spray it with a nonstick cooking spray.</li>

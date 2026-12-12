@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Crab Bisque - Table M</title>
 </head>
 
@@ -180,24 +181,29 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>3 tbsp</b> butter</li>
-                                                                                                                <li><b>1</b> medium onion, finely chopped</li>
-                                                                                                                <li><b>2</b> stalks celery, finely chopped</li>
-                                                                                                                <li>Kosher salt</li>
-                                                                                                                <li>Freshly ground black pepper</li>
-                                                                                                                <li><b>1 tsp</b> Old Bay seasoning</li>
-                                                                                                                <li><b>2</b> cloves garlic, minced</li>
-                                                                                                                <li><b>2 tbsp</b> tomato paste</li>
-                                                                                                                <li><b>3 tbsp</b> flour</li>
-                                                                                                                <li><b>4 c</b> fish stock (or low-sodium vegetable broth)</li>
-                                                                                                                <li><b>1 c</b> dry white wine</li>
-                                                                                                                <li><b>1</b> bay leaf</li>
-                                                                                                                <li><b>1/2 c</b> heavy cream</li>
-                                                                                                                <li><b>1 lb</b> lump crab meat</li>
-                                                                                                                <li>Freshly chopped parsley, for garnish</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp</b> butter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> medium onion, finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> stalks celery, finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Freshly ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> Old Bay seasoning</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> cloves garlic, minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> tomato paste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp</b> flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 c</b> fish stock (or low-sodium vegetable broth)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 c</b> dry white wine</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> bay leaf</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 c</b> heavy cream</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 lb</b> lump crab meat</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Freshly chopped parsley, for garnish</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -206,7 +212,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>In a large, heavy pot over medium heat, heat butter. Add onion and celery and cook until soft, about 5 minutes. Season with salt, pepper, and Old Bay, then stir in garlic and tomato paste. Cook until garlic is fragrant and tomato paste coats vegetables, about 2 minutes. Sprinkle over flour and cook until absorbed, 1 minute more.</li>

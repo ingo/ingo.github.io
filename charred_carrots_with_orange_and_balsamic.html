@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Charred Carrots With Orange and Balsamic - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 ½ pounds</b> rainbow carrots, scrubbed (about 8 large or 15 medium carrots)</li>
-                                                                                                                <li><b>3 tablespoons</b> good-quality olive oil</li>
-                                                                                                                <li><b>1 ½ teaspoons</b> minced fresh thyme leaves</li>
-                                                                                                                <li>Kosher salt and freshly ground black pepper</li>
-                                                                                                                <li><b>½</b> orange, zested and juiced</li>
-                                                                                                                <li><b>1 tablespoon</b> syrupy, aged balsamic vinegar</li>
-                                                                                                                <li>Fleur de sel or sea salt</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ½ pounds</b> rainbow carrots, scrubbed (about 8 large or 15 medium carrots)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tablespoons</b> good-quality olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ½ teaspoons</b> minced fresh thyme leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Kosher salt and freshly ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½</b> orange, zested and juiced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tablespoon</b> syrupy, aged balsamic vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Fleur de sel or sea salt</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -198,7 +204,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Position an oven rack 4 inches away from the broiler and heat the broiler.</li>

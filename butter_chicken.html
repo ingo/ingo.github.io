@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Butter Chicken - Table M</title>
 </head>
 
@@ -180,29 +181,34 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li>For the chicken</li>
-                                                                                                                <li><b>1 1/2 pounds</b> boneless, skinless chicken (white and/or dark meat), cut into 1 1/2-inch chunks</li>
-                                                                                                                <li><b>1 tbsp</b> fresh lime juice</li>
-                                                                                                                <li><b>1 tsp</b> Kashmiri chile powder (may substitute a combination of 2/3 teaspoons paprika and 1/3 teaspoon cayenne pepper)</li>
-                                                                                                                <li><b>2 tsp</b> garam masala</li>
-                                                                                                                <li><b>1 1/2 tsp</b> salt</li>
-                                                                                                                <li><b>1/4 cup</b> plain, full-fat yogurt</li>
-                                                                                                                <li><b>1 tbsp</b> minced garlic</li>
-                                                                                                                <li><b>1 tbsp</b> finely minced fresh ginger root</li>
-                                                                                                                <li>For the sauce</li>
-                                                                                                                <li><b>2 tbsp</b> canola or vegetable oil</li>
-                                                                                                                <li><b>1</b> yellow onion, finely chopped</li>
-                                                                                                                <li><b>4</b> medium tomatoes, hulled and chopped</li>
-                                                                                                                <li><b>1 tsp</b> minced garlic</li>
-                                                                                                                <li><b>2 tsp</b> peeled minced fresh ginger root</li>
-                                                                                                                <li><b>1 tbsp</b> bright red chili powder, such as Kashmiri chili powder (may substitute a combination of chili powder and paprika; see headnote)</li>
-                                                                                                                <li><b>1 tbsp</b> garam masala</li>
-                                                                                                                <li><b>1 tsp</b> ground cumin</li>
-                                                                                                                <li><b>2 tbsp</b> salted butter</li>
-                                                                                                                <li><b>1/3 cup</b> heavy cream</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>For the chicken</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 pounds</b> boneless, skinless chicken (white and/or dark meat), cut into 1 1/2-inch chunks</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> fresh lime juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> Kashmiri chile powder (may substitute a combination of 2/3 teaspoons paprika and 1/3 teaspoon cayenne pepper)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> garam masala</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> plain, full-fat yogurt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> minced garlic</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> finely minced fresh ginger root</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>For the sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> canola or vegetable oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> yellow onion, finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> medium tomatoes, hulled and chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> minced garlic</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> peeled minced fresh ginger root</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> bright red chili powder, such as Kashmiri chili powder (may substitute a combination of chili powder and paprika; see headnote)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> garam masala</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> ground cumin</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> salted butter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/3 cup</b> heavy cream</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -211,7 +217,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>For the chicken: Preheat the oven to 400 degrees. Grease a rimmed baking sheet with cooking oil spray.</li>

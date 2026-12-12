@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Bittersweet Chocolate Mousse With Fleur de Sel - Table M</title>
 </head>
 
@@ -180,11 +181,16 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>285 grams</b> bittersweet chocolate (about 10 ounces), roughly chopped, more as needed (see note)</li>
-                                                                                                                <li>Fleur de Sel, to taste</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>285 grams</b> bittersweet chocolate (about 10 ounces), roughly chopped, more as needed (see note)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Fleur de Sel, to taste</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -193,7 +199,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Create an ice bath in a large bowl using ice and a little cold water. Nestle a smaller bowl in ice bath.</li>

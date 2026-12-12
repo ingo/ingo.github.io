@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Pot Sticker Dipping Sauce - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1/4 cup</b> of soy sauce</li>
-                                                                                                                <li><b>2 tbsp</b> rice vinegar</li>
-                                                                                                                <li><b>1/4 cup</b> of water</li>
-                                                                                                                <li><b>2 tsp</b> sugar</li>
-                                                                                                                <li><b>1 tbsp</b> green onions, diced</li>
-                                                                                                                <li><b>1 clove</b> of garlic, minced</li>
-                                                                                                                <li><b>1/4 tsp</b> fresh ginger, minced</li>
-                                                                                                                <li><b>2 tsp</b> sesame oil</li>
-                                                                                                                <li><b>1/4 tsp</b> sriracha, optional</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> of soy sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> rice vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> of water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> green onions, diced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 clove</b> of garlic, minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 tsp</b> fresh ginger, minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> sesame oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 tsp</b> sriracha, optional</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Combine the soy sauce, rice vinegar, water, brown sugar, green onion, minced garlic, ginger, sesame oil, and sriracha sauce together in a small bowl; whisk until well combined.</li>

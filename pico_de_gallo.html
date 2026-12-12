@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Pico de Gallo - Table M</title>
 </head>
 
@@ -180,15 +181,20 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 1/2 pounds (680g)</b> ripe tomatoes, cut into 1/4- to 1/2-inch dice</li>
-                                                                                                                <li>Kosher salt</li>
-                                                                                                                <li><b>1/2</b> large white onion, finely diced</li>
-                                                                                                                <li><b>1 to 2</b> serrano or jalapeño chiles, finely diced (seeds and membranes removed for a milder salsa)</li>
-                                                                                                                <li><b>1/2 cup</b> finely chopped fresh cilantro leaves</li>
-                                                                                                                <li><b>1 tablespoon (15ml)</b> lime juice from 1 lime</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 pounds (680g)</b> ripe tomatoes, cut into 1/4- to 1/2-inch dice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2</b> large white onion, finely diced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 to 2</b> serrano or jalapeño chiles, finely diced (seeds and membranes removed for a milder salsa)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> finely chopped fresh cilantro leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tablespoon (15ml)</b> lime juice from 1 lime</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Season tomatoes with 1 teaspoon (4g) salt and toss to combine. Transfer to a fine-mesh strainer or colander set in a bowl and allow to drain for 20 to 30 minutes. Discard liquid.</li>

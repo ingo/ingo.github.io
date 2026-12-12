@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Grilled Spiny Lobster with Herbed Oil - Table M</title>
 </head>
 
@@ -180,30 +181,35 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">Herbed Oil</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">Herbed Oil</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1</b> large garlic head</li>
-                                                                                                                <li><b>¾ cup</b> extra-virgin olive oil</li>
-                                                                                                                <li><b>½ cup</b> fresh flat-leaf parsley (loosely packed)</li>
-                                                                                                                <li><b>½ cup</b> fresh basil (loosely packed)</li>
-                                                                                                                <li><b>1½ tsp</b> sea salt</li>
-                                                                                                                <li><b>1 tsp</b> crushed red pepper</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large garlic head</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¾ cup</b> extra-virgin olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> fresh flat-leaf parsley (loosely packed)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> fresh basil (loosely packed)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1½ tsp</b> sea salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> crushed red pepper</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Lobsters</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>4</b> live whole spiny lobsters (about <b>1½ lb</b> each)</li>
-                                                                                                                <li><b>3 gallons</b> cold water</li>
-                                                                                                                <li><b>1½ cups</b> dry white wine</li>
-                                                                                                                <li><b>¼ cup</b> white wine vinegar</li>
-                                                                                                                <li><b>¾ cup</b> sea salt</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> live whole spiny lobsters (about <b>1½ lb</b> each)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 gallons</b> cold water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1½ cups</b> dry white wine</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup</b> white wine vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¾ cup</b> sea salt</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">To Serve</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>8</b> lemon wedges</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8</b> lemon wedges</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -212,7 +218,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                 <h4>Make the Herbed Oil</h4>
                                                                                                                                                                                                                                                                                                                         <ul>

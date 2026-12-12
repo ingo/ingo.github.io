@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Parmesan Smashed Potatoes - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 lb</b> small or medium red or golden potatoes (around 12 total)</li>
-                                                                                                                <li><b>2 tbsp</b> olive oil divided</li>
-                                                                                                                <li><b>2 tbsp</b> unsalted butter melted</li>
-                                                                                                                <li><b>2 tbsp</b> grated Parmesan cheese</li>
-                                                                                                                <li><b>1 tsp</b> granulated garlic or garlic powder</li>
-                                                                                                                <li><b>½ tsp</b> salt</li>
-                                                                                                                <li><b>½ tsp</b> onion powder</li>
-                                                                                                                <li><b>½ tsp</b> black pepper</li>
-                                                                                                                <li><b>1 tbsp</b> chopped parsley</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 lb</b> small or medium red or golden potatoes (around 12 total)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> olive oil divided</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> unsalted butter melted</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> grated Parmesan cheese</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> granulated garlic or garlic powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tsp</b> onion powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tsp</b> black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> chopped parsley</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Steam, microwave or boil potatoes just until fork tender. Drain, set aside to cool.</li>

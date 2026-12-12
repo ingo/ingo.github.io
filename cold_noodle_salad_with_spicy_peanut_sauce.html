@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Cold Noodle Salad With Spicy Peanut Sauce - Table M</title>
 </head>
 
@@ -180,31 +181,36 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                <b class="sub-title">For the Salad:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">For the Salad:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>Kosher salt</b></li>
-                                                                                                                <li><b>10 ounces</b> soba noodles</li>
-                                                                                                                <li><b>1</b> medium zucchini or cucumber (about 6 ounces)</li>
-                                                                                                                <li><b>5</b> radishes (about 4 ounces)</li>
-                                                                                                                <li><b>1</b> bell pepper (any color)</li>
-                                                                                                                <li><b>1 tbsp</b> sesame oil</li>
-                                                                                                                <li><b>½ cup</b> roasted salted peanuts (about 2 ounces), roughly chopped</li>
-                                                                                                                <li><b>2</b> scallions, trimmed and finely chopped</li>
-                                                                                                                <li>Handful of cilantro leaves</li>
-                                                                                                                <li><b>1</b> lime, cut into wedges for serving</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Kosher salt</b></span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>10 ounces</b> soba noodles</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> medium zucchini or cucumber (about 6 ounces)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>5</b> radishes (about 4 ounces)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> bell pepper (any color)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> sesame oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> roasted salted peanuts (about 2 ounces), roughly chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> scallions, trimmed and finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Handful of cilantro leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> lime, cut into wedges for serving</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For the Spicy Peanut Sauce:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>½ cup</b> smooth peanut butter (not natural)</li>
-                                                                                                                <li><b>¼ cup</b> soy sauce</li>
-                                                                                                                <li><b>2 tbsp</b> maple syrup</li>
-                                                                                                                <li><b>2 tbsp</b> lime juice (from 1 lime)</li>
-                                                                                                                <li><b>1 tbsp</b> sesame oil</li>
-                                                                                                                <li><b>2 tsp</b> chile oil or hot sauce, plus more to taste</li>
-                                                                                                                <li><b>1</b> garlic clove, grated</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> smooth peanut butter (not natural)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup</b> soy sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> maple syrup</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> lime juice (from 1 lime)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> sesame oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> chile oil or hot sauce, plus more to taste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> garlic clove, grated</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -213,7 +219,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Bring a pot of salted water to the boil. Add the soba, stir to prevent sticking, and cook according to package instructions until just tender. Rinse under cold water until the noodles are completely cold.</li>

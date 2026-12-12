@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Pain de Mie - Table M</title>
 </head>
 
@@ -180,19 +181,24 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>100g</b> 100% hydration starter</li>
-                                                                                                                <li><b>2/3 cup (152g)</b> milk</li>
-                                                                                                                <li><b>1 cup (177g)</b> lukewarm water</li>
-                                                                                                                <li><b>3/8 cup (6 tablespoons, 85g)</b> butter</li>
-                                                                                                                <li><b>2 1/4 teaspoons</b> salt</li>
-                                                                                                                <li><b>3 tablespoons (35g)</b> sugar</li>
-                                                                                                                <li><b>1/4 cup (28g)</b> Baker’s Special Dry Milk or non-fat dry milk</li>
-                                                                                                                <li><b>3 tablespoons (35g)</b> potato flour</li>
-                                                                                                                <li><b>4 3/4 cups (517g)</b> King Arthur Unbleached All-Purpose Flour</li>
-                                                                                                                <li><b>2 teaspoons</b> instant yeast</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>100g</b> 100% hydration starter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2/3 cup (152g)</b> milk</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup (177g)</b> lukewarm water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/8 cup (6 tablespoons, 85g)</b> butter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 1/4 teaspoons</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tablespoons (35g)</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup (28g)</b> Baker’s Special Dry Milk or non-fat dry milk</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tablespoons (35g)</b> potato flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 3/4 cups (517g)</b> King Arthur Unbleached All-Purpose Flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 teaspoons</b> instant yeast</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Combine all of the ingredients, and mix and knead — using your hands, a mixer, or a bread machine set on the dough cycle — to form a smooth, soft dough.</li>

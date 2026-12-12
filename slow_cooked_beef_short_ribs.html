@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Slow-Cooked Beef Short Ribs - Table M</title>
 </head>
 
@@ -180,19 +181,24 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li>Olive oil, for frying</li>
-                                                                                                                <li><b>6</b> thick-cut meaty beef short ribs</li>
-                                                                                                                <li><b>1</b> large head of garlic, cut in half horizontally</li>
-                                                                                                                <li><b>1 tbsp</b> tomato purée</li>
-                                                                                                                <li><b>1 x 750ml</b> bottle red wine</li>
-                                                                                                                <li><b>1 litre</b> beef stock</li>
-                                                                                                                <li><b>150g</b> pancetta lardons</li>
-                                                                                                                <li><b>250g</b> small chestnut mushrooms, trimmed and halved</li>
-                                                                                                                <li>Sea salt and freshly ground black pepper</li>
-                                                                                                                <li>Chopped flat leaf parsley, to garnish</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Olive oil, for frying</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6</b> thick-cut meaty beef short ribs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large head of garlic, cut in half horizontally</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> tomato purée</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 x 750ml</b> bottle red wine</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 litre</b> beef stock</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>150g</b> pancetta lardons</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>250g</b> small chestnut mushrooms, trimmed and halved</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Sea salt and freshly ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Chopped flat leaf parsley, to garnish</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Preheat the oven to 170°C/Gas 3.</li>

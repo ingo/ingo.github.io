@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Kartoffelknödel - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1500g</b> raw potatoes</li>
-                                                                                                                <li><b>375g</b> peeled and cooked potatoes, cooled</li>
-                                                                                                                <li><b>1/4 l</b> milk, heated</li>
-                                                                                                                <li><b>2</b> old stale rolls</li>
-                                                                                                                <li><b>40g</b> butter</li>
-                                                                                                                <li><b>1</b> egg</li>
-                                                                                                                <li><b>1 pinch</b> salt</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1500g</b> raw potatoes</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>375g</b> peeled and cooked potatoes, cooled</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 l</b> milk, heated</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> old stale rolls</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>40g</b> butter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> egg</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 pinch</b> salt</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -198,7 +204,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Wash the raw potatoes, peel them, grate them, and squeeze out any extra liquid by placing the potatoes inside a towel and wringing out the towel, reserving the liquid. Let the starch settle out of the liquid and pour off the top liquid.</li>

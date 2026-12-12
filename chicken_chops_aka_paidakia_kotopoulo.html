@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Chicken Chops aka Paidakia Kotopoulo - Table M</title>
 </head>
 
@@ -180,20 +181,25 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>4</b> chicken leg quarters</li>
-                                                                                                                <li><b>1/4 cup</b> vegetable oil</li>
-                                                                                                                <li><b>3</b> cloves minced garlic</li>
-                                                                                                                <li><b>1/4 cup</b> grated onion</li>
-                                                                                                                <li><b>2 tsp</b> seasoning salt</li>
-                                                                                                                <li><b>1 tsp</b> ground pepper</li>
-                                                                                                                <li><b>1/2 tsp</b> sweet paprika</li>
-                                                                                                                <li><b>2</b> bay leaves</li>
-                                                                                                                <li><b>2 tsp</b> dried Greek oregano</li>
-                                                                                                                <li><b>1/2</b> juice of lemon</li>
-                                                                                                                <li>Lemon wedges for garnish, sea salt, dried Greek oregano</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> chicken leg quarters</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> vegetable oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> cloves minced garlic</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> grated onion</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> seasoning salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> ground pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> sweet paprika</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> bay leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> dried Greek oregano</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2</b> juice of lemon</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Lemon wedges for garnish, sea salt, dried Greek oregano</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -202,7 +208,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Separate your the leg from the thigh. Pat-dry your pieces of chicken with paper towel. Hold the chicken pieces with one hand (tuck in your fingers) and cut the chicken into 2-3 pieces across the bone (about the size of a large chicken wing).</li>

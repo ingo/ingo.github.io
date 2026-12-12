@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Grilled Pork Skewers - Table M</title>
 </head>
 
@@ -180,14 +181,19 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>300 g</b> pork loin or neck</li>
-                                                                                                                <li><b>50 g</b> pork back fat (optional)</li>
-                                                                                                                <li><b>12-15</b> bamboo skewers</li>
-                                                                                                                <li><b>3</b> pandanus leaves (optional)</li>
-                                                                                                                <li><b>1/4 cup</b> coconut cream</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>300 g</b> pork loin or neck</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>50 g</b> pork back fat (optional)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>12-15</b> bamboo skewers</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> pandanus leaves (optional)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> coconut cream</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For the Marinade * 1 tsp cleaned and chopped coriander roots * pinch of salt * 1 tsp chopped garlic * ½ tsp ground white pepper * 2 tbsp shaved palm sugar * dash of dark soy sauce * 2 tbsp fish sauce * 2 tbsp vegetable oil</b>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Slice the pork into thinnish pieces about <b>2 cm</b> square. Cut the pork fat, if using, into small rectangles, say <b>2 cm x 5 mm</b>.</li>

@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Zucchini Farro Salad - Table M</title>
 </head>
 
@@ -180,26 +181,31 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">Salad:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">Salad:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>2</b> medium zucchini squash, thinly sliced</li>
-                                                                                                                <li><b>2</b> medium summer squash, thinly sliced</li>
-                                                                                                                <li><b>2 cups</b> kale, torn</li>
-                                                                                                                <li><b>2 tbsp</b> olive oil</li>
-                                                                                                                <li><b>½ tsp</b> salt</li>
-                                                                                                                <li><b>2 cups</b> cooked farro</li>
-                                                                                                                <li><b>1 cup</b> cooked corn kernels</li>
-                                                                                                                <li><b>3</b> scallions, finely sliced</li>
-                                                                                                                <li><b>1 cup</b> finely chopped cilantro</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> medium zucchini squash, thinly sliced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> medium summer squash, thinly sliced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> kale, torn</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> cooked farro</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> cooked corn kernels</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> scallions, finely sliced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> finely chopped cilantro</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Dressing:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>2 tbsp</b> neutral oil</li>
-                                                                                                                <li><b>1 tbsp</b> Meyer lemon juice or light vinegar</li>
-                                                                                                                <li><b>1 tbsp</b> Bragg’s or tamari</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> neutral oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> Meyer lemon juice or light vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> Bragg’s or tamari</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -208,7 +214,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>For the dressing, in a bowl, whisk together the lemon juice, oil and tamari.</li>

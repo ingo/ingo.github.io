@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Guacamole With Grilled Corn - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2</b> ears corn, shucked</li>
-                                                                                                                <li><b>½</b> medium yellow or white onion, roughly chopped (scant 1 cup or 4 ounces)</li>
-                                                                                                                <li><b>1</b> serrano or jalapeño chile, seeded and roughly chopped (more or less to taste)</li>
-                                                                                                                <li><b>2 cups</b> loosely packed cilantro leaves and fine stems, roughly chopped, plus more for garnish</li>
-                                                                                                                <li><b>1 teaspoon</b> kosher salt, plus more to taste</li>
-                                                                                                                <li><b>4</b> medium or 3 large avocados</li>
-                                                                                                                <li><b>1 tablespoon</b> freshly squeezed lime juice, plus more to taste</li>
-                                                                                                                <li><b>4 ounces</b> crumbled Cotija (scant 1 cup)</li>
-                                                                                                                <li>Tortilla chips, for serving</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> ears corn, shucked</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½</b> medium yellow or white onion, roughly chopped (scant 1 cup or 4 ounces)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> serrano or jalapeño chile, seeded and roughly chopped (more or less to taste)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> loosely packed cilantro leaves and fine stems, roughly chopped, plus more for garnish</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 teaspoon</b> kosher salt, plus more to taste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> medium or 3 large avocados</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tablespoon</b> freshly squeezed lime juice, plus more to taste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 ounces</b> crumbled Cotija (scant 1 cup)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Tortilla chips, for serving</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Prepare a coal or gas grill so it’s at high heat. Add the corn and cook, turning occasionally, until the kernels are lightly blackened in spots all over, 5 to 15 minutes. When corn is cool enough to handle, hold one ear upright in a large bowl and, using a sharp knife, cut off the kernels. Discard the cob, then repeat with the other ear. Let cool completely before adding to the finished guacamole.</li>

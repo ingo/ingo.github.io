@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Summer-Squash Soup with Parsley Mint Pistou - Table M</title>
 </head>
 
@@ -180,27 +181,32 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">For squash soup</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">For squash soup</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>3/4 stick</b> unsalted butter, cut into pieces</li>
-                                                                                                                <li><b>1</b> medium onion, halved lengthwise and thinly sliced crosswise</li>
-                                                                                                                <li><b>1/2 tsp</b> salt</li>
-                                                                                                                <li><b>2 lb</b> yellow summer squash, halved and thinly sliced</li>
-                                                                                                                <li><b>2</b> carrots, thinly sliced</li>
-                                                                                                                <li><b>1</b> yellow-fleshed potato (1/2 lb), peeled, halved</li>
-                                                                                                                <li><b>4 cups</b> chicken stock or reduced-sodium chicken broth</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 stick</b> unsalted butter, cut into pieces</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> medium onion, halved lengthwise and thinly sliced crosswise</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 lb</b> yellow summer squash, halved and thinly sliced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> carrots, thinly sliced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> yellow-fleshed potato (1/2 lb), peeled, halved</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 cups</b> chicken stock or reduced-sodium chicken broth</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For pistou</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>3/4 cup</b> loosely packed fresh mint leaves</li>
-                                                                                                                <li><b>1/2 cup</b> loosely packed fresh flat-leaf parsley sprigs</li>
-                                                                                                                <li><b>1</b> large scallion, chopped (1/2 cup)</li>
-                                                                                                                <li><b>1/4 cup</b> extra-virgin olive oil</li>
-                                                                                                                <li><b>2 tbsp</b> water</li>
-                                                                                                                <li><b>1/4 tsp</b> salt</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 cup</b> loosely packed fresh mint leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> loosely packed fresh flat-leaf parsley sprigs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large scallion, chopped (1/2 cup)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> extra-virgin olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 tsp</b> salt</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -209,7 +215,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Melt butter in a 6- to 8-quart wide heavy pot over moderate heat, then cook onion with salt, stirring, until softened, about 8 minutes.</li>

@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Smoked Black Cod Spread - Table M</title>
 </head>
 
@@ -180,17 +181,22 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>12 oz</b> smoked black cod (can be made using recipe from <a href="hot_smoked_salmon.html">Hot Smoked Salmon</a>)</li>
-                                                                                                                <li><b>8 oz</b> cream cheese, room temperature</li>
-                                                                                                                <li><b>2 tbsp</b> minced shallot</li>
-                                                                                                                <li><b>2 tbsp</b> chopped parsley</li>
-                                                                                                                <li><b>1 tbsp</b> fresh lemon juice</li>
-                                                                                                                <li><b>1 tbsp</b> Worstershire Sauce</li>
-                                                                                                                <li><b>1/4 cup</b> chopped roasted macadamia nuts</li>
-                                                                                                                <li><b>Salt</b>, to taste</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>12 oz</b> smoked black cod (can be made using recipe from <a href="hot_smoked_salmon.html">Hot Smoked Salmon</a>)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8 oz</b> cream cheese, room temperature</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> minced shallot</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> chopped parsley</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> fresh lemon juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> Worstershire Sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> chopped roasted macadamia nuts</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Salt</b>, to taste</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -199,7 +205,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Flake the fish, discarding skin and bones.</li>

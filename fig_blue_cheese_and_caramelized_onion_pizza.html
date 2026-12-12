@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Fig, Blue Cheese and Caramelized Onion Pizza - Table M</title>
 </head>
 
@@ -180,31 +181,36 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1/2</b> recipe Pizza Dough</li>
-                                                                                                                <li><b>6</b> black mission figs, cut crosswise into thin rounds</li>
-                                                                                                                <li>Caramelized Onions (see below)</li>
-                                                                                                                <li><b>1 cup</b> shredded mozzarella cheese</li>
-                                                                                                                <li><b>1/4 cup</b> blue cheese, crumbled</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2</b> recipe Pizza Dough</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6</b> black mission figs, cut crosswise into thin rounds</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Caramelized Onions (see below)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> shredded mozzarella cheese</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> blue cheese, crumbled</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Caramelized Onions</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1</b> medium yellow onion, sliced thinly into rings</li>
-                                                                                                                <li><b>1 tsp</b> olive oil</li>
-                                                                                                                <li>salt</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> medium yellow onion, sliced thinly into rings</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>salt</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Garlic Alfredo Sauce</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>2 tbsp.</b> butter</li>
-                                                                                                                <li><b>1/2 cup</b> heavy cream</li>
-                                                                                                                <li><b>1 cup</b> shredded Parmesan cheese</li>
-                                                                                                                <li><b>1</b> clove garlic, minced</li>
-                                                                                                                <li>salt</li>
-                                                                                                                <li>pepper (white preferred)</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp.</b> butter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> heavy cream</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> shredded Parmesan cheese</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> clove garlic, minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>pepper (white preferred)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -213,7 +219,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Place a baking stone in the oven on the lowest shelf. Heat the oven to 500 degrees.</li>

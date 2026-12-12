@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Asparagus and Herb Lasagna - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2</b> large garlic cloves, peeled</li>
-                                                                                                                <li>Salt</li>
-                                                                                                                <li><b>2 pounds</b> asparagus</li>
-                                                                                                                <li><b>1</b> recipe olive oil béchamel</li>
-                                                                                                                <li><b>3/4 cup plus 1 tablespoon</b> freshly grated Parmesan</li>
-                                                                                                                <li><b>1/2 cup</b> finely chopped fresh herbs, such as tarragon, chervil, parsley, chives, basil, arugula</li>
-                                                                                                                <li><b>1/2 pound</b> no-boil lasagna noodles</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> large garlic cloves, peeled</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 pounds</b> asparagus</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> recipe olive oil béchamel</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 cup plus 1 tablespoon</b> freshly grated Parmesan</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> finely chopped fresh herbs, such as tarragon, chervil, parsley, chives, basil, arugula</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 pound</b> no-boil lasagna noodles</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -198,7 +204,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li><p>

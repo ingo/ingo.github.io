@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Paella - Table M</title>
 </head>
 
@@ -180,37 +181,42 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                <b class="sub-title">For a 16”/40cm round pan:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">For a 16”/40cm round pan:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><strong>6</strong> cups homemade or low-salt chicken broth; more as needed</li>
-                                                                                                                <li><strong>1/2</strong> tsp. saffron</li>
-                                                                                                                <li><strong>1</strong> tsp. smoked Spanish paprika</li>
-                                                                                                                <li>Salt to taste</li>
-                                                                                                                <li><strong>1/4</strong> cup olive oil; more if needed</li>
-                                                                                                                <li><strong>4</strong> skin-on chicken bone-in or boneless thighs, chopped in half, and seasoned with salt and pepper, or brined in advance (skin-on is better, but skinless is okay)</li>
-                                                                                                                <li><strong>1</strong> small head garlic (remove excess papery skins, trim the top, and make a shallow cut around its equator to speed cooking), plus 4 cloves garlic, thinly sliced</li>
-                                                                                                                <li><strong>1</strong> medium red bell pepper, roasted, cored, seeded, and cut into 1-inch wide strips</li>
-                                                                                                                <li><strong>1</strong> cup artichoke hearts (frozen artichokes from Trader Joe’s work great)</li>
-                                                                                                                <li><strong>3</strong> oz. green beans (about 16), trimmed. If you can get flat green beans, even better</li>
-                                                                                                                <li><strong>1</strong> small onion, grated on the largest holes of a box grater</li>
-                                                                                                                <li><strong>1</strong> ripe tomato, halved horizontally and grated on the largest holes of a box grater (discard the skin), or 3/4 cup tomato sauce</li>
-                                                                                                                <li><strong>2</strong> cups Calsparra/<a href="https://www.amazon.com/Santo-Tomas-Bomba-Rice-Pound/dp/B01N4EDDH4/">Bomba</a>/Arborio rice (Bomba rice is best, if you can get it. Other short-grain rice, like sushi rice, will work okay, but rinse it vigorously) </li>
-                                                                                                                <li><strong>1</strong> sprig fresh rosemary</li>
-                                                                                                                <li><strong>2</strong> lemons, cut in wedges for garnish</li>
-                                                                                                                <li><strong>3-4</strong> links of sausage (chorizo or other sausage. We prefer Aidells Chicken &amp; Apple Smoked Chicken Sausage), chopped into bite-size pieces.</li>
-                                                                                                                <li>alioli (a garlicky mayonnaise for which exist many recipes online. If you are pressed for time, some good mayo + crushed garlic + lemon juice + a little salt works as a reasonable substitute, if not authentic)</li>
-                                                                                                                <li>3.5 lbs. of charcoal briquets. Yes, weighing them helps with reproducibility of the recipe time after time, especially when using a charcoal grill. I learned this trick from Alton Brown.</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>6</strong> cups homemade or low-salt chicken broth; more as needed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>1/2</strong> tsp. saffron</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>1</strong> tsp. smoked Spanish paprika</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt to taste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>1/4</strong> cup olive oil; more if needed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>4</strong> skin-on chicken bone-in or boneless thighs, chopped in half, and seasoned with salt and pepper, or brined in advance (skin-on is better, but skinless is okay)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>1</strong> small head garlic (remove excess papery skins, trim the top, and make a shallow cut around its equator to speed cooking), plus 4 cloves garlic, thinly sliced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>1</strong> medium red bell pepper, roasted, cored, seeded, and cut into 1-inch wide strips</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>1</strong> cup artichoke hearts (frozen artichokes from Trader Joe’s work great)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>3</strong> oz. green beans (about 16), trimmed. If you can get flat green beans, even better</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>1</strong> small onion, grated on the largest holes of a box grater</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>1</strong> ripe tomato, halved horizontally and grated on the largest holes of a box grater (discard the skin), or 3/4 cup tomato sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>2</strong> cups Calsparra/<a href="https://www.amazon.com/Santo-Tomas-Bomba-Rice-Pound/dp/B01N4EDDH4/">Bomba</a>/Arborio rice (Bomba rice is best, if you can get it. Other short-grain rice, like sushi rice, will work okay, but rinse it vigorously) </span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>1</strong> sprig fresh rosemary</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>2</strong> lemons, cut in wedges for garnish</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>3-4</strong> links of sausage (chorizo or other sausage. We prefer Aidells Chicken &amp; Apple Smoked Chicken Sausage), chopped into bite-size pieces.</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>alioli (a garlicky mayonnaise for which exist many recipes online. If you are pressed for time, some good mayo + crushed garlic + lemon juice + a little salt works as a reasonable substitute, if not authentic)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>3.5 lbs. of charcoal briquets. Yes, weighing them helps with reproducibility of the recipe time after time, especially when using a charcoal grill. I learned this trick from Alton Brown.</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For a 14”/30cm round pan:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><strong>4</strong> cups homemade or low-salt chicken broth; more as needed</li>
-                                                                                                                <li><strong>1/4</strong> tsp. saffron</li>
-                                                                                                                <li><strong>2/3</strong> tsp. smoked Spanish paprika</li>
-                                                                                                                <li><strong>1 1/4</strong> cups Calsparra/Bomba rice</li>
-                                                                                                                <li><strong>everything else, use about 1/3 less</strong></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>4</strong> cups homemade or low-salt chicken broth; more as needed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>1/4</strong> tsp. saffron</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>2/3</strong> tsp. smoked Spanish paprika</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>1 1/4</strong> cups Calsparra/Bomba rice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><strong>everything else, use about 1/3 less</strong></span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -219,7 +225,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>If using a grill, light ~20-30 briquets (~1.5 lbs.) and allow them to burn nicely. If using the stove, set the pan over your largest burner (or over two burners) on medium heat, noticing if the pan sits level. (If not, choose another burner or try to create a level surface.)</li>

@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>The Most Amazing Roasted Artichokes - Table M</title>
 </head>
 
@@ -180,15 +181,20 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>3</b> fresh artichokes</li>
-                                                                                                                <li><b>2</b> large fresh lemons, juiced</li>
-                                                                                                                <li><b>2 tbsp</b> olive oil (or melted butter)</li>
-                                                                                                                <li><b>6</b> cloves garlic, peeled and roughly-chopped</li>
-                                                                                                                <li>fresh rosemary (plus additional fresh thyme, oregano, or sage, if you’d like)</li>
-                                                                                                                <li>coarse sea salt and freshly-cracked black pepper</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> fresh artichokes</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> large fresh lemons, juiced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> olive oil (or melted butter)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6</b> cloves garlic, peeled and roughly-chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>fresh rosemary (plus additional fresh thyme, oregano, or sage, if you’d like)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>coarse sea salt and freshly-cracked black pepper</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Heat oven to 400°F.</li>

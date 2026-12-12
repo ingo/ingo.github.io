@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Salmon Salad - Table M</title>
 </head>
 
@@ -180,17 +181,22 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 lb</b> center-cut sushi-grade salmon</li>
-                                                                                                                <li><b>2 tbsp</b> tobiko</li>
-                                                                                                                <li><b>2 tbsp</b> masago</li>
-                                                                                                                <li><b>2 tbsp</b> mayonnaise (Kewpie brand preferred)</li>
-                                                                                                                <li><b>1 tbsp</b> sesame oil</li>
-                                                                                                                <li><b>1 tsp</b> Aleppo pepper flakes</li>
-                                                                                                                <li><b>2</b> green onions</li>
-                                                                                                                <li><b>to taste</b> sale</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 lb</b> center-cut sushi-grade salmon</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> tobiko</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> masago</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> mayonnaise (Kewpie brand preferred)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> sesame oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> Aleppo pepper flakes</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> green onions</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>to taste</b> sale</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -199,7 +205,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Chop salmon into 1/4" cubes.</li>

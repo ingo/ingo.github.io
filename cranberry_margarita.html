@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Cranberry Margarita - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 1/4 cup</b> cranberry juice</li>
-                                                                                                                <li><b>1/2 cup</b> sugar (or more, depending on the sweetness of the juice)</li>
-                                                                                                                <li><b>1 1/2 cup</b> fresh/frozen whole cranberries, rinsed</li>
-                                                                                                                <li><b>3/4 cup</b> fresh squeezed lime juice</li>
-                                                                                                                <li><b>3/4 cup</b> tequila</li>
-                                                                                                                <li><b>1/2 cup</b> Grand Marnier or Triple Sec</li>
-                                                                                                                <li>Ice</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/4 cup</b> cranberry juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> sugar (or more, depending on the sweetness of the juice)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 cup</b> fresh/frozen whole cranberries, rinsed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 cup</b> fresh squeezed lime juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 cup</b> tequila</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> Grand Marnier or Triple Sec</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Ice</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -198,7 +204,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Pour half of mixture in the blender and fill rest with ice. Blend.</li>

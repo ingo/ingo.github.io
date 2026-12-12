@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Lone Star Cilantro Jalapeño Mayonnaise - Table M</title>
 </head>
 
@@ -180,17 +181,22 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 ¾ cups</b> mayonnaise</li>
-                                                                                                                <li><b>2 tablespoons</b> water</li>
-                                                                                                                <li><b>2 tablespoons</b> distilled white vinegar</li>
-                                                                                                                <li><b>1</b> rinsed and stemmed jalapeño chili (remove seeds for less heat)</li>
-                                                                                                                <li><b>1</b> peeled garlic clove</li>
-                                                                                                                <li><b>½ cup</b> lightly packed fresh cilantro</li>
-                                                                                                                <li><b>to taste</b> salt</li>
-                                                                                                                <li><b>to taste</b> pepper</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ¾ cups</b> mayonnaise</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> distilled white vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> rinsed and stemmed jalapeño chili (remove seeds for less heat)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> peeled garlic clove</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> lightly packed fresh cilantro</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>to taste</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>to taste</b> pepper</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -199,7 +205,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>In a blender or food processor, combine all ingredients.</li>

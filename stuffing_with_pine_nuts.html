@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Stuffing with Pine Nuts - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 sticks</b> butter</li>
-                                                                                                                <li><b>1 cup</b> minced onion</li>
-                                                                                                                <li><b>1/2 cup</b> pine nuts</li>
-                                                                                                                <li><b>6 to 8 cups</b> fresh bread crumbs (see note)</li>
-                                                                                                                <li><b>1 tbsp</b> minced fresh sage (very important)</li>
-                                                                                                                <li><b>salt</b></li>
-                                                                                                                <li><b>pepper</b></li>
-                                                                                                                <li><b>1/2 cup</b> minced scallions</li>
-                                                                                                                <li><b>1/2 cup</b> minced fresh flat-leaf parsley</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 sticks</b> butter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> minced onion</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> pine nuts</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 to 8 cups</b> fresh bread crumbs (see note)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> minced fresh sage (very important)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>salt</b></span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>pepper</b></span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> minced scallions</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> minced fresh flat-leaf parsley</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Melt butter over medium heat in a large, deep skillet. Add onion and cook until it softens, about 5 minutes. Add the nuts and cook, stirring constantly, until they begin to brown, about 3 minutes.</li>

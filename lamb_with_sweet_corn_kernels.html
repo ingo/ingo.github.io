@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Lamb with Sweet Corn Kernels - Table M</title>
 </head>
 
@@ -180,32 +181,37 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1/2</b> medium onion, coarsely chopped</li>
-                                                                                                                <li><b>3</b> cloves garlic</li>
-                                                                                                                <li>Small amount of neutral oil</li>
-                                                                                                                <li><b>1-1/2 TB</b> ghee</li>
-                                                                                                                <li><b>3</b> cloves</li>
-                                                                                                                <li><b>2</b> cardamom pods</li>
-                                                                                                                <li><b>1</b> cinnamon stick</li>
-                                                                                                                <li><b>1</b> bay leaf</li>
-                                                                                                                <li><b>1 lb.</b> lamb stew meat</li>
-                                                                                                                <li><b>1/4 c.</b> plain yogurt</li>
-                                                                                                                <li><b>1 tsp.</b> Indian chili powder</li>
-                                                                                                                <li><b>1-1/2 tsp.</b> ground coriander</li>
-                                                                                                                <li><b>1/2 tsp.</b> ground turmeric</li>
-                                                                                                                <li><b>1/2 tsp.</b> cumin seeds</li>
-                                                                                                                <li>Salt</li>
-                                                                                                                <li><b>1-1/4 c.</b> water</li>
-                                                                                                                <li>Kernels removed from <b>2</b> ears of sweet corn, then roughly puréed</li>
-                                                                                                                <li><b>1-1/2 tsp.</b> green chilies, de-seeded and chopped fine</li>
-                                                                                                                <li><b>1-1/2 tsp.</b> sugar</li>
-                                                                                                                <li><b>1/2 c.</b> milk</li>
-                                                                                                                <li><b>2 TB</b> chickpea flour</li>
-                                                                                                                <li>Juice of <b>1</b> lime</li>
-                                                                                                                <li>Chopped cilantro</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2</b> medium onion, coarsely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> cloves garlic</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Small amount of neutral oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1-1/2 TB</b> ghee</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> cloves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> cardamom pods</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> cinnamon stick</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> bay leaf</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 lb.</b> lamb stew meat</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 c.</b> plain yogurt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp.</b> Indian chili powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1-1/2 tsp.</b> ground coriander</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp.</b> ground turmeric</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp.</b> cumin seeds</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1-1/4 c.</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Kernels removed from <b>2</b> ears of sweet corn, then roughly puréed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1-1/2 tsp.</b> green chilies, de-seeded and chopped fine</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1-1/2 tsp.</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 c.</b> milk</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 TB</b> chickpea flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Juice of <b>1</b> lime</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Chopped cilantro</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -214,7 +220,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Cook onion and garlic in a small amount of oil in a small skillet until slightly browned. Remove with a slotted spoon and place in a blender or mini food processor. Pureé with a small amount of water or yogurt. Set aside.</li>

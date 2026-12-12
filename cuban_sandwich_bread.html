@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Cuban Sandwich Bread - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>4 cups</b> King Arthur Unbleached All-Purpose Flour</li>
-                                                                                                                <li><b>4 teaspoons</b> sugar</li>
-                                                                                                                <li><b>2 teaspoons</b> salt</li>
-                                                                                                                <li><b>2 1/4 teaspoons</b> instant yeast or active dry yeast</li>
-                                                                                                                <li><b>4 tablespoons</b> butter or <b>3 tablespoons</b> lard, cut into small pieces</li>
-                                                                                                                <li><b>1 1/4 cups</b> lukewarm water</li>
-                                                                                                                <li>Rolls</li>
-                                                                                                                <li>Roast Pork and Marinade</li>
-                                                                                                                <li>Sandwich filling</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 cups</b> King Arthur Unbleached All-Purpose Flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 teaspoons</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 teaspoons</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 1/4 teaspoons</b> instant yeast or active dry yeast</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 tablespoons</b> butter or <b>3 tablespoons</b> lard, cut into small pieces</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/4 cups</b> lukewarm water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Rolls</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Roast Pork and Marinade</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Sandwich filling</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>To make the rolls: Mix, then knead together all of the dough ingredients — by hand, or using a stand mixer or bread machine set on the dough cycle — to make a smooth, supple dough.</li>

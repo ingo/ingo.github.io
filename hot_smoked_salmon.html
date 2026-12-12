@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Hot Smoked Salmon - Table M</title>
 </head>
 
@@ -191,13 +192,18 @@
                                                          data-thickness="1"></div>
                                                                                                     </div>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> fresh salmon/steelhead trout fillet, scales removed, skin on. Other fish work too, including black cod.</li>
-                                                                                                                <li><b>5% brine</b> to cover the fish (5 parts salt: 5 parts sugar: 100 parts water)</li>
-                                                                                                                <li><b>2 parts</b> garlic powder, measured to the amount of water above (not garlic salt)</li>
-                                                                                                                <li><b>1</b> clean brown paper bag or a few sheets of unused paper</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> fresh salmon/steelhead trout fillet, scales removed, skin on. Other fish work too, including black cod.</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>5% brine</b> to cover the fish (5 parts salt: 5 parts sugar: 100 parts water)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 parts</b> garlic powder, measured to the amount of water above (not garlic salt)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> clean brown paper bag or a few sheets of unused paper</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -206,7 +212,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Run your fingers over the flesh of the fish and make sure all the pin bones are gone. If not, drape the fish over the edge of a bowl so the bones stick out, and yank them with tweezers or needle-nose pliers.</li>

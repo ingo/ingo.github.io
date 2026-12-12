@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Peking Duck with Mandarin Pancakes and Plum Sauce - Table M</title>
 </head>
 
@@ -180,23 +181,28 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                <b class="sub-title">For the Duck:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">For the Duck:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1</b> whole duck, about 4 pounds</li>
-                                                                                                                <li><b>1/4 cup</b> kosher salt</li>
-                                                                                                                <li><b>2 tbsp</b> five-spice powder</li>
-                                                                                                                <li><b>1/4 cup</b> maltose syrup, agave syrup, or honey</li>
-                                                                                                                <li><b>1/4 cup</b> rice vinegar</li>
-                                                                                                                <li><b>3 tsp</b> soy sauce</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> whole duck, about 4 pounds</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> five-spice powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> maltose syrup, agave syrup, or honey</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> rice vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tsp</b> soy sauce</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">To Serve:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><a href="peking_duck_pancakes.html">Peking duck pancakes</a></li>
-                                                                                                                <li><b>6</b> scallions, white and light green parts only, finely sliced lengthwise</li>
-                                                                                                                <li><b>1</b> small cucumber, seeded and cut into 4-inch long matchsticks</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><a href="peking_duck_pancakes.html">Peking duck pancakes</a></span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6</b> scallions, white and light green parts only, finely sliced lengthwise</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> small cucumber, seeded and cut into 4-inch long matchsticks</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -205,7 +211,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Mix the salt and five-spice powder in a bowl.</li>

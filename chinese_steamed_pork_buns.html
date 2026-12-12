@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Chinese Steamed Pork Buns - Table M</title>
 </head>
 
@@ -180,36 +181,41 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                <b class="sub-title">Yeast Activation</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">Yeast Activation</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1 tsp</b> active dry yeast powder</li>
-                                                                                                                <li><b>1/4 cup / 65 ml</b> warm water</li>
-                                                                                                                <li><b>1 tbsp</b> white sugar</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> active dry yeast powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup / 65 ml</b> warm water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> white sugar</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Dough</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1/2 cup /125 ml</b> warm water</li>
-                                                                                                                <li><b>4 tbsp /70g</b> white sugar</li>
-                                                                                                                <li><b>2 cups / 300g</b> plain flour (all purpose)</li>
-                                                                                                                <li><b>1 cup / 155g</b> cornflour / cornstarch</li>
-                                                                                                                <li><b>1/4 cup / 65 ml</b> vegetable oil</li>
-                                                                                                                <li><b>2 1/2 tsp</b> baking powder</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup /125 ml</b> warm water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 tbsp /70g</b> white sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups / 300g</b> plain flour (all purpose)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup / 155g</b> cornflour / cornstarch</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup / 65 ml</b> vegetable oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 1/2 tsp</b> baking powder</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Pork Filling</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1 tbsp</b> vegetable oil</li>
-                                                                                                                <li><b>1/3 cup</b> finely chopped escalot or white onion (Note 1)</li>
-                                                                                                                <li><b>1 tbsp</b> sugar</li>
-                                                                                                                <li><b>1 1/2 tbsp</b> soy sauce, regular or light (not dark)</li>
-                                                                                                                <li><b>1 1/2 tbsp</b> oyster sauce (can sub Hoisin)</li>
-                                                                                                                <li><b>1 tbsp</b> sesame oil</li>
-                                                                                                                <li><b>1/2 cup</b> water</li>
-                                                                                                                <li><b>1 tbsp</b> cornflour dissolved in <b>1 tbsp</b> water</li>
-                                                                                                                <li><b>1 1/2 cups</b> Chinese Barbecue Pork, diced (Note 2)</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> vegetable oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/3 cup</b> finely chopped escalot or white onion (Note 1)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 tbsp</b> soy sauce, regular or light (not dark)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 tbsp</b> oyster sauce (can sub Hoisin)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> sesame oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> cornflour dissolved in <b>1 tbsp</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 cups</b> Chinese Barbecue Pork, diced (Note 2)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -218,7 +224,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Yeast Activation: Place yeast, sugar and water in a small bowl. Mix, then set aside for 10 minutes until it becomes foamy.</li>

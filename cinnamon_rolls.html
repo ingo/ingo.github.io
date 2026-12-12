@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Cinnamon Rolls - Table M</title>
 </head>
 
@@ -180,19 +181,24 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1/2 cup</b> whole milk</li>
-                                                                                                                <li><b>2 to 3 tablespoons</b> granulated sugar</li>
-                                                                                                                <li><b>2 teaspoons</b> instant yeast</li>
-                                                                                                                <li><b>1 large</b> egg</li>
-                                                                                                                <li><b>2 tablespoons</b> unsalted butter, melted</li>
-                                                                                                                <li><b>1/2 teaspoon</b> salt</li>
-                                                                                                                <li><b>2 1/2 cups</b> King Arthur Unbleached All-Purpose Flour</li>
-                                                                                                                <li><b>1/4 cup</b> unsalted butter, melted, divided</li>
-                                                                                                                <li><b>1/2 cup</b> light brown sugar, packed</li>
-                                                                                                                <li><b>2 tablespoons</b> ground cinnamon</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> whole milk</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 to 3 tablespoons</b> granulated sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 teaspoons</b> instant yeast</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 large</b> egg</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> unsalted butter, melted</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 teaspoon</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 1/2 cups</b> King Arthur Unbleached All-Purpose Flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> unsalted butter, melted, divided</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> light brown sugar, packed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> ground cinnamon</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>To make the tangzhong: Combine both the ingredients in a small saucepan, and whisk until no lumps remain.</li>

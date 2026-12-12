@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>The Best BBQ Pulled Pork - Table M</title>
 </head>
 
@@ -184,14 +185,19 @@
                                                                                                                                                             <div data-brine-widget data-category="Pork" data-cut="Pork Belly" data-mode="dry" data-default-weight="" data-default-weight-unit="" data-salt-type=""></div>
                                                                                                     </div>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> Pork Butt (4 to 6 pounds)</li>
-                                                                                                                <li>Salt for dry brining</li>
-                                                                                                                <li><b>1</b> bottle of Meathead’s Memphis Dust</li>
-                                                                                                                <li>Water or yellow mustard for slathering</li>
-                                                                                                                <li><b>4 ounces</b> of wood chips, pellets, or chunks</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> Pork Butt (4 to 6 pounds)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt for dry brining</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> bottle of Meathead’s Memphis Dust</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Water or yellow mustard for slathering</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 ounces</b> of wood chips, pellets, or chunks</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Trim most of the fat from the exterior of the meat but not all of it. Leave no more than <b>1/8"</b>. If your butt is not already tied, hogtie it with kite string.</li>

@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Asian Slaw with Ginger Soy and Sesame - Table M</title>
 </head>
 
@@ -181,23 +182,28 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>4 cups</b> purple cabbage (shredded)</li>
-                                                                                                                <li><b>2</b> large carrots (peeled and cut into julienne strips)</li>
-                                                                                                                <li><b>1</b> red bell pepper (cored, seeded, and cut into julienne strips)</li>
-                                                                                                                <li><b>1</b> yellow bell pepper (cored, seeded, and cut into julienne strips)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 cups</b> purple cabbage (shredded)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> large carrots (peeled and cut into julienne strips)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> red bell pepper (cored, seeded, and cut into julienne strips)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> yellow bell pepper (cored, seeded, and cut into julienne strips)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For the Dressing:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1/4 cup</b> rice vinegar</li>
-                                                                                                                <li><b>2 tablespoons</b> oil (neutral such as grapeseed or canola)</li>
-                                                                                                                <li><b>2 tablespoons</b> soy sauce</li>
-                                                                                                                <li><b>1 tablespoon</b> light brown sugar</li>
-                                                                                                                <li><b>1 tablespoon</b> ginger (fresh grated)</li>
-                                                                                                                <li><b>2 teaspoons</b> toasted sesame oil</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> rice vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> oil (neutral such as grapeseed or canola)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> soy sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tablespoon</b> light brown sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tablespoon</b> ginger (fresh grated)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 teaspoons</b> toasted sesame oil</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -206,7 +212,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>In a large bowl, toss together the cabbage, carrots, and peppers.</li>

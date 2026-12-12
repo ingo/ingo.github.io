@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Kalua Pork - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2.5–3 pounds</b> boneless pork shoulder, cut into 3–4 large pieces</li>
-                                                                                                                <li><b>8–10 cloves</b> garlic, sliced in half lengthwise</li>
-                                                                                                                <li><b>2 tablespoons</b> olive oil</li>
-                                                                                                                <li><b>1 large</b> banana leaf, thawed if frozen &amp; cut into 3 smaller pieces</li>
-                                                                                                                <li><b>2 tablespoons</b> Hawaiian sea salt</li>
-                                                                                                                <li><b>1 1/2 tablespoons</b> liquid smoke, divided</li>
-                                                                                                                <li><b>2 cups</b> water or chicken stock</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2.5–3 pounds</b> boneless pork shoulder, cut into 3–4 large pieces</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8–10 cloves</b> garlic, sliced in half lengthwise</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 large</b> banana leaf, thawed if frozen &amp; cut into 3 smaller pieces</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> Hawaiian sea salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 tablespoons</b> liquid smoke, divided</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> water or chicken stock</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -198,7 +204,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Preheat the oven to 325 degrees F, ensuring a rack is positioned in the center of the oven.</li>

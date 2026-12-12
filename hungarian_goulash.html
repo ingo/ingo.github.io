@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Hungarian Goulash - Table M</title>
 </head>
 
@@ -180,24 +181,29 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>4 tbsp</b> olive oil</li>
-                                                                                                                <li><b>2 1/2 lbs</b> stewing beef lean, cut into 1 inch pieces</li>
-                                                                                                                <li><b>1 tsp</b> salt or to taste</li>
-                                                                                                                <li><b>1 tsp</b> pepper or to taste</li>
-                                                                                                                <li><b>2</b> large onions roughly chopped</li>
-                                                                                                                <li><b>5 cloves</b> garlic minced</li>
-                                                                                                                <li><b>3 tbsp</b> sweet paprika</li>
-                                                                                                                <li><b>1 tsp</b> caraway seeds ground</li>
-                                                                                                                <li><b>1 tsp</b> oregano dried</li>
-                                                                                                                <li><b>3</b> bay leaves</li>
-                                                                                                                <li><b>1 tsp</b> brown sugar</li>
-                                                                                                                <li><b>1/2 cup</b> tomato sauce</li>
-                                                                                                                <li><b>2 tbsp</b> balsamic vinegar</li>
-                                                                                                                <li><b>4 cups</b> beef broth no salt added</li>
-                                                                                                                <li><b>2 tbsp</b> parsley chopped, for garnish</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 tbsp</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 1/2 lbs</b> stewing beef lean, cut into 1 inch pieces</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> salt or to taste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> pepper or to taste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> large onions roughly chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>5 cloves</b> garlic minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp</b> sweet paprika</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> caraway seeds ground</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> oregano dried</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> bay leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> brown sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> tomato sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> balsamic vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 cups</b> beef broth no salt added</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> parsley chopped, for garnish</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -206,7 +212,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Heat a large deep skillet or Dutch oven over high heat then add the olive oil.</li>

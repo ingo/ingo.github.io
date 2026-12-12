@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Soy Sauce, Brown Sugar and Seasonings for Salmon, Trout and other Fish - Table M</title>
 </head>
 
@@ -184,15 +185,20 @@
                                                                                                                                                             <div data-brine-widget data-category="Seafood" data-cut="Fish" data-mode="wet" data-default-weight="" data-default-weight-unit="" data-salt-type=""></div>
                                                                                                     </div>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>8-10 pounds</b> fillets, skin on, rinsed, patted dry, cut into small pieces. A good size is about 3″ x 6″, but smaller or slightly larger is fine. Small trout can be cleaned and smoked whole.</li>
-                                                                                                                <li><b>8 cups</b> water</li>
-                                                                                                                <li><b>2 cups</b> soy sauce (Kikkoman is our favorite)</li>
-                                                                                                                <li><b>1 cup</b> brown sugar</li>
-                                                                                                                <li><b>¾ cup</b> sea salt or kosher salt (Do not use iodized salt. It will impart an unpleasant flavor.)</li>
-                                                                                                                <li><b>1½ tbsp</b> granulated garlic</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8-10 pounds</b> fillets, skin on, rinsed, patted dry, cut into small pieces. A good size is about 3″ x 6″, but smaller or slightly larger is fine. Small trout can be cleaned and smoked whole.</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8 cups</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> soy sauce (Kikkoman is our favorite)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> brown sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¾ cup</b> sea salt or kosher salt (Do not use iodized salt. It will impart an unpleasant flavor.)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1½ tbsp</b> granulated garlic</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Mix brining ingredients together in a large bowl.</li>

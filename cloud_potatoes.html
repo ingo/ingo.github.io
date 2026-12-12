@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Cloud Potatoes - Table M</title>
 </head>
 
@@ -180,17 +181,22 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>Yellow potatoes</b> (leave the peels on and cube them)</li>
-                                                                                                                <li><b>Mayo</b></li>
-                                                                                                                <li><b>2 cups</b> chicken stock</li>
-                                                                                                                <li><b>1 block</b> cream cheese</li>
-                                                                                                                <li><b>Butter</b> (unsalted)</li>
-                                                                                                                <li><b>Salt</b> (to taste)</li>
-                                                                                                                <li><b>White pepper</b></li>
-                                                                                                                <li>Optional: <b>Bacon bits</b> or <b>chives</b></li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Yellow potatoes</b> (leave the peels on and cube them)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Mayo</b></span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> chicken stock</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 block</b> cream cheese</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Butter</b> (unsalted)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Salt</b> (to taste)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>White pepper</b></span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Optional: <b>Bacon bits</b> or <b>chives</b></span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -199,7 +205,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Cube the potatoes (wash them first!). Add them to a pot.</li>

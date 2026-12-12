@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Couscous with Parmesan and Zucchini - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 tsp</b> olive oil</li>
-                                                                                                                <li><b>1 cup</b> “instant” couscous</li>
-                                                                                                                <li><b>1</b> zucchini, diced</li>
-                                                                                                                <li><b>1/2</b> red or yellow bell pepper, seeded and diced</li>
-                                                                                                                <li><b>1/4 cup</b> Parmesan, cubed into 1/8 squares</li>
-                                                                                                                <li><b>1 tsp</b> chopped thyme</li>
-                                                                                                                <li><b>1 tsp</b> chopped parsley</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> “instant” couscous</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> zucchini, diced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2</b> red or yellow bell pepper, seeded and diced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> Parmesan, cubed into 1/8 squares</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> chopped thyme</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> chopped parsley</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -198,7 +204,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Prepare the couscous as directed and keep warm. One traditional method is to heat 1 cup water with 1 tsp. butter and a little salt in a pan until boiling, remove from heat, add the dry couscous and cover for 5 minutes. Fluff with a fork.</li>

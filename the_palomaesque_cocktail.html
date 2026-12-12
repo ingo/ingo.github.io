@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>The Palomaesque Cocktail - Table M</title>
 </head>
 
@@ -180,15 +181,20 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 measure</b> lime juice</li>
-                                                                                                                <li><b>1 measure</b> tequila</li>
-                                                                                                                <li><b>1 measure</b> grapefruit soda</li>
-                                                                                                                <li><b>1 measure</b> smoky mezcal</li>
-                                                                                                                <li><b>1 measure</b> fresh grapefruit juice</li>
-                                                                                                                <li><b>1 measure</b> Cocchi Americano</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 measure</b> lime juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 measure</b> tequila</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 measure</b> grapefruit soda</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 measure</b> smoky mezcal</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 measure</b> fresh grapefruit juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 measure</b> Cocchi Americano</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Combine all ingredients in a cocktail shaker.</li>

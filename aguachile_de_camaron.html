@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Aguachile de Camarón - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li>Shrimp</li>
-                                                                                                                <li>Lime juice</li>
-                                                                                                                <li>Salt and pepper</li>
-                                                                                                                <li>Cilantro</li>
-                                                                                                                <li>Cucumber</li>
-                                                                                                                <li>Jalapeño peppers</li>
-                                                                                                                <li>Garlic</li>
-                                                                                                                <li>Water</li>
-                                                                                                                <li>Additional cucumbers and onions for serving</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Shrimp</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Lime juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt and pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Cilantro</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Cucumber</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Jalapeño peppers</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Garlic</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Additional cucumbers and onions for serving</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Slice each shrimp lengthwise from its head to its tail and remove the shell and legs.</li>

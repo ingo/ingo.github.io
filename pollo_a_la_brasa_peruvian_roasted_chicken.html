@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Pollo a la Brasa (Peruvian Roasted Chicken) - Table M</title>
 </head>
 
@@ -180,10 +181,15 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> whole broiler/fryer chicken (2-3 pounds), or bone-in/skin-on chicken pieces of your choice</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> whole broiler/fryer chicken (2-3 pounds), or bone-in/skin-on chicken pieces of your choice</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For the marinade: * 2 tbsp soy sauce * Juice of 2 limes * 5 cloves garlic * 1 tsp fresh ginger, minced * ¼ cup dark beer * 1 tbsp extra virgin olive oil * 1 tsp balsamic vinegar * 1 tbsp huacatay paste * 1 tbsp aji panca paste * 1½ tsp ground cumin * ¾ tsp ground annatto, for the red color * 1 tsp dried oregano * 1 tsp dried rosemary * 1 tsp salt * ½ tsp freshly ground black pepper * ½ tsp cayenne pepper (more or less according to heat preference) * Peruvian Aji Verde Sauce, for serving</b>
@@ -193,7 +199,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Combine all the marinade ingredients in a food processor and blend until smooth.</li>

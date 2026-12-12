@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Lemon Goop - Table M</title>
 </head>
 
@@ -180,24 +181,29 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">FOR THE GOOP AND SYRUP:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">FOR THE GOOP AND SYRUP:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>6</b> large lemons</li>
-                                                                                                                <li><b>1 ½ cups</b> granulated sugar</li>
-                                                                                                                <li><b>2 teaspoons</b> fine sea salt</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6</b> large lemons</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ½ cups</b> granulated sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 teaspoons</b> fine sea salt</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">FOR THE VINAIGRETTE:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>6 tablespoons</b> olive oil</li>
-                                                                                                                <li><b>2 tablespoons</b> goop syrup</li>
-                                                                                                                <li><b>2 tablespoons</b> goop</li>
-                                                                                                                <li><b>2 tablespoons</b> sherry vinegar</li>
-                                                                                                                <li><b>2 tablespoons</b> cider vinegar</li>
-                                                                                                                <li><b>1 teaspoon</b> honey</li>
-                                                                                                                <li>Salt and pepper, to taste</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 tablespoons</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> goop syrup</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> goop</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> sherry vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> cider vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 teaspoon</b> honey</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt and pepper, to taste</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -206,7 +212,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Make the goop and syrup: Remove the zest from 3 lemons, taking care not to include any white cottony pith. Coarsely chop the zest, and set aside.</li>

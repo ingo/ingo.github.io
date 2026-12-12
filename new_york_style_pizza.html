@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>New York Style Pizza - Table M</title>
 </head>
 
@@ -180,17 +181,22 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>22 1/2 ounces</b> (about 4 1/2 cups) bread flour, plus more for dusting</li>
-                                                                                                                <li><b>1 1/2 tablespoons</b> sugar</li>
-                                                                                                                <li><b>0.35 ounces</b> (about 3 teaspoons) kosher salt</li>
-                                                                                                                <li><b>2 teaspoons</b> instant yeast</li>
-                                                                                                                <li><b>3 tablespoons</b> extra-virgin olive oil</li>
-                                                                                                                <li><b>15 ounces</b> lukewarm water</li>
-                                                                                                                <li><b>1 batch</b> <a href="http://www.seriouseats.com/recipes/2010/10/new-york-style-pizza-sauce.html">New York Style Pizza Sauce</a></li>
-                                                                                                                <li><b>1 pound</b> grated full-fat dry mozzarella cheese (about 4 cups), placed in freezer for at least 15 minutes</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>22 1/2 ounces</b> (about 4 1/2 cups) bread flour, plus more for dusting</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 tablespoons</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>0.35 ounces</b> (about 3 teaspoons) kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 teaspoons</b> instant yeast</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tablespoons</b> extra-virgin olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>15 ounces</b> lukewarm water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 batch</b> <a href="http://www.seriouseats.com/recipes/2010/10/new-york-style-pizza-sauce.html">New York Style Pizza Sauce</a></span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 pound</b> grated full-fat dry mozzarella cheese (about 4 cups), placed in freezer for at least 15 minutes</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -199,7 +205,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Combine flour, sugar, salt, and yeast in bowl of food processor. Pulse 3 to 4 times until incorporated. Add olive oil and water. Run food processor until mixture forms ball that rides around the bowl above the blade, about 15 seconds. Continue processing 15 seconds longer.</li>

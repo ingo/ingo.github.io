@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Grilled Chicken Caesar Salad - Table M</title>
 </head>
 
@@ -180,20 +181,25 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>⅔ cup</b> extra-virgin olive oil</li>
-                                                                                                                <li><b>4</b> salt-cured anchovies, rinsed and dried</li>
-                                                                                                                <li><b>½ cup</b> lemon juice</li>
-                                                                                                                <li><b>3 tbsp</b> Worcestershire sauce</li>
-                                                                                                                <li><b>2 cloves</b> garlic, minced</li>
-                                                                                                                <li><b>2 pounds</b> skinless and boneless chicken breasts</li>
-                                                                                                                <li><b>2</b> hard-cooked eggs</li>
-                                                                                                                <li><b>¼ cup</b> Parmigiano-Reggiano</li>
-                                                                                                                <li>Salt and ground black pepper to taste</li>
-                                                                                                                <li><b>2 heads</b> romaine lettuce</li>
-                                                                                                                <li><b>4 slices</b> whole-grain bread, without crusts</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>⅔ cup</b> extra-virgin olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> salt-cured anchovies, rinsed and dried</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> lemon juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp</b> Worcestershire sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cloves</b> garlic, minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 pounds</b> skinless and boneless chicken breasts</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> hard-cooked eggs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup</b> Parmigiano-Reggiano</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt and ground black pepper to taste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 heads</b> romaine lettuce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 slices</b> whole-grain bread, without crusts</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -202,7 +208,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Place 2 tablespoons of olive oil in a small saucepan. Add anchovies and cook on low, stirring, until they fall apart and meld with the oil. Place in a small bowl. Add the lemon juice, Worcestershire sauce, garlic and remaining olive oil.</li>

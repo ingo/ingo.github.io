@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Thai Coconut Soup (Khao Soi) - Table M</title>
 </head>
 
@@ -180,21 +181,26 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>4 ounces</b> dry rice noodles</li>
-                                                                                                                <li><b>1 tbsp</b> coconut or olive oil</li>
-                                                                                                                <li><b>2 tsp</b> ginger/garlic paste</li>
-                                                                                                                <li><b>1/2 tbsp</b> Thai yellow Curry Paste (store bought)</li>
-                                                                                                                <li><b>1 can</b> coconut milk (14oz)</li>
-                                                                                                                <li><b>1 3/4 cup</b> chicken broth (or use water and one chicken bouillon cube)</li>
-                                                                                                                <li><b>1</b> peeled and chopped eggplant</li>
-                                                                                                                <li><b>2 tbsp</b> fish sauce</li>
-                                                                                                                <li><b>2 tbsp</b> soy sauce</li>
-                                                                                                                <li><b>2 ½ tbsp</b> sugar, or alternative substitute</li>
-                                                                                                                <li><b>1</b> lime</li>
-                                                                                                                <li>Garnish with fresh basil or cilantro, bean sprouts, scallions, or thinly sliced red onions.</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 ounces</b> dry rice noodles</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> coconut or olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> ginger/garlic paste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tbsp</b> Thai yellow Curry Paste (store bought)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 can</b> coconut milk (14oz)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 3/4 cup</b> chicken broth (or use water and one chicken bouillon cube)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> peeled and chopped eggplant</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> fish sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> soy sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 ½ tbsp</b> sugar, or alternative substitute</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> lime</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Garnish with fresh basil or cilantro, bean sprouts, scallions, or thinly sliced red onions.</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -203,7 +209,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Place noodles in a shallow baking dish and boil enough water to just cover them.</li>

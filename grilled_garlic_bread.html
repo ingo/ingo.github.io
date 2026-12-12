@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Grilled Garlic Bread - Table M</title>
 </head>
 
@@ -180,14 +181,19 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li>1 large (or 2 small loaves) baguette or ciabatta bread, preferably whole grain</li>
-                                                                                                                <li>Olive oil</li>
-                                                                                                                <li><b>2</b> garlic cloves, not peeled</li>
-                                                                                                                <li><b>1</b> large ripe tomato, halved (optional)</li>
-                                                                                                                <li>Coarse salt such as kosher or Maldon</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>1 large (or 2 small loaves) baguette or ciabatta bread, preferably whole grain</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> garlic cloves, not peeled</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large ripe tomato, halved (optional)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Coarse salt such as kosher or Maldon</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -196,7 +202,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Cut bread in half lengthwise, and cut in half crosswise if very long. Brush cut surfaces of bread lightly with olive oil. Under a broiler or on a grill, toast bread, turning a few times, until cut surfaces are golden brown. (If using a broiler, you can place bread directly on the oven rack.)</li>

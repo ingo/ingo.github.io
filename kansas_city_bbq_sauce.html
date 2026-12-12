@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Kansas City BBQ Sauce - Table M</title>
 </head>
 
@@ -180,22 +181,27 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>14 oz</b> can crushed tomatoes</li>
-                                                                                                                <li><b>1 cup</b> ketchup</li>
-                                                                                                                <li><b>¾ cup</b> brown sugar</li>
-                                                                                                                <li><b>½ cup</b> apple cider vinegar</li>
-                                                                                                                <li><b>½ cup</b> molasses</li>
-                                                                                                                <li><b>1 tbsp</b> smoked paprika</li>
-                                                                                                                <li><b>1 tbsp</b> salt</li>
-                                                                                                                <li><b>2 tsp</b> ground black pepper</li>
-                                                                                                                <li><b>1 tsp</b> chili powder</li>
-                                                                                                                <li><b>1 tsp</b> garlic powder</li>
-                                                                                                                <li><b>1 tsp</b> onion powder</li>
-                                                                                                                <li><b>½ tsp</b> red pepper flakes</li>
-                                                                                                                <li><b>½ tsp</b> ground mustard</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>14 oz</b> can crushed tomatoes</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> ketchup</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¾ cup</b> brown sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> apple cider vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> molasses</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> smoked paprika</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> chili powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> garlic powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> onion powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tsp</b> red pepper flakes</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tsp</b> ground mustard</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -204,7 +210,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Combine all ingredients in a medium saucepan. Whisk to combine. Bring to a boil over medium heat, then reduce the heat to low to simmer.</li>

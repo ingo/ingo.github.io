@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Peruvian Chicha Morada - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 pound</b> dried Peruvian purple corn on the cob (approximately 4 medium-sized ears)</li>
-                                                                                                                <li><b>1 gallon</b> water</li>
-                                                                                                                <li><b>1 stick</b> cinnamon (about 4 to 5 inches long)</li>
-                                                                                                                <li><b>6</b> whole cloves</li>
-                                                                                                                <li><b>1/2 cup</b> white sugar</li>
-                                                                                                                <li><b>3</b> green apples (or crisp pears; can use yellow apples or pears)</li>
-                                                                                                                <li><b>4</b> key limes</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 pound</b> dried Peruvian purple corn on the cob (approximately 4 medium-sized ears)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 gallon</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 stick</b> cinnamon (about 4 to 5 inches long)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6</b> whole cloves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> white sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> green apples (or crisp pears; can use yellow apples or pears)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> key limes</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -198,7 +204,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Rinse the ears of purple corn under the faucet to remove any dust or foreign matter. Place the ears, plus any stray grains that may have fallen off, in a large pot together with the water, cinnamon, and cloves. Put the pot over high heat on the stove; once the water reaches the boiling point, reduce the heat to medium-low. Allow this to boil for about 50 minutes.</li>

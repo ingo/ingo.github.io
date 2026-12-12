@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Hefeknödel with Paprika Chicken - Table M</title>
 </head>
 
@@ -180,22 +181,27 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>476g</b> flour (doppelgriffiges)</li>
-                                                                                                                <li><b>1.25 tsp</b> instant dry yeast</li>
-                                                                                                                <li><b>1/2 tsp</b> salt</li>
-                                                                                                                <li><b>1.5 cups</b> milk</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>476g</b> flour (doppelgriffiges)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1.25 tsp</b> instant dry yeast</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1.5 cups</b> milk</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For the Paprika Chicken:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>2.5 tbsp</b> paprika</li>
-                                                                                                                <li><b>1 tsp</b> salt</li>
-                                                                                                                <li><b>1/8 tsp</b> turmeric</li>
-                                                                                                                <li><b>1/2 tsp</b> coriander</li>
-                                                                                                                <li><b>1/2 tsp</b> cumin</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2.5 tbsp</b> paprika</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/8 tsp</b> turmeric</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> coriander</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> cumin</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -204,7 +210,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Start by making the Hefeknödel. Combine the flour, yeast, and salt in a large bowl. Gradually add the milk, stirring until a dough forms. Cover and let rise in a warm place until doubled in size.</li>

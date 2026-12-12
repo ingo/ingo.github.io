@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Grape Tomato ‘Quick Kimchi’ - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 pound</b> grape tomatoes (about 2 to 3 cups), halved lengthwise</li>
-                                                                                                                <li><b>1 tsp</b> kosher salt</li>
-                                                                                                                <li><b>2 tbsp</b> white distilled vinegar</li>
-                                                                                                                <li><b>½ tsp</b> finely grated garlic</li>
-                                                                                                                <li><b>1 tbsp + 1 tsp</b> sesame oil</li>
-                                                                                                                <li><b>1 tbsp</b> gochugaru</li>
-                                                                                                                <li><b>2 tsp</b> fish sauce</li>
-                                                                                                                <li><b>1 tsp</b> granulated sugar</li>
-                                                                                                                <li>Thinly sliced scallions, chopped chives, or cilantro or flat-leaf parsley leaves for garnish (optional)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 pound</b> grape tomatoes (about 2 to 3 cups), halved lengthwise</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> white distilled vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tsp</b> finely grated garlic</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp + 1 tsp</b> sesame oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> gochugaru</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> fish sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> granulated sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Thinly sliced scallions, chopped chives, or cilantro or flat-leaf parsley leaves for garnish (optional)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>In a medium bowl, toss the tomatoes with the salt, transfer to a colander, and let sit in the sink to drain, about 30 minutes. Meanwhile, in the same bowl, add the vinegar and garlic and set aside.</li>

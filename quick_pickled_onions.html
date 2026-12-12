@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Quick Pickled Onions - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> medium red onion, very thinly sliced (.5 to 1.3mm on mandolin)</li>
-                                                                                                                <li><b>½ cup</b> water</li>
-                                                                                                                <li><b>¼ cup</b> distilled white vinegar</li>
-                                                                                                                <li><b>¼ cup</b> apple cider vinegar or additional white vinegar</li>
-                                                                                                                <li><b>1 ½ tablespoons</b> maple syrup</li>
-                                                                                                                <li><b>1 ½ teaspoons</b> fine sea salt</li>
-                                                                                                                <li><b>¼ teaspoon</b> aleppo pepper flakes (optional, for heat)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> medium red onion, very thinly sliced (.5 to 1.3mm on mandolin)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup</b> distilled white vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup</b> apple cider vinegar or additional white vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ½ tablespoons</b> maple syrup</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ½ teaspoons</b> fine sea salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ teaspoon</b> aleppo pepper flakes (optional, for heat)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -198,7 +204,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Pack the onions into a 1-pint mason jar or similar heat-safe vessel. Place the jar in the sink, to catch any splashes of hot vinegar later.</li>

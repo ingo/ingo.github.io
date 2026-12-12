@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Sangak Bread - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 tbsp</b> Dry yeast</li>
-                                                                                                                <li><b>2 1/2 cups</b> Warm water</li>
-                                                                                                                <li><b>3 cups</b> Whole wheat flour (sifted)</li>
-                                                                                                                <li><b>1 cup</b> Strong white flour</li>
-                                                                                                                <li><b>4 tbsp</b> Sesame seeds</li>
-                                                                                                                <li><b>1 1/2 tsp</b> Salt</li>
-                                                                                                                <li>Cooking and peanut oil, as needed</li>
-                                                                                                                <li>Baking stone</li>
-                                                                                                                <li>Baker’s peel</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> Dry yeast</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 1/2 cups</b> Warm water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 cups</b> Whole wheat flour (sifted)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> Strong white flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 tbsp</b> Sesame seeds</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 tsp</b> Salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Cooking and peanut oil, as needed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Baking stone</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Baker’s peel</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Mix the yeast and 1/4 cup of warm water in a bowl. Let the mixture stand for 5 minutes and then add salt and 1 1/2 cups of warm water. Let this stand for 10 minutes. Slowly add the rest of the warm water, and flour while mixing until it becomes smooth and consistent.</li>

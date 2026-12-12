@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Mama Mia’s Macaroni Salad - Table M</title>
 </head>
 
@@ -180,22 +181,27 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 cups</b> of uncooked shell pasta</li>
-                                                                                                                <li><b>1 cup</b> mayonnaise</li>
-                                                                                                                <li><b>1/2 cup</b> sour cream</li>
-                                                                                                                <li><b>1/8 cup</b> cider vinegar</li>
-                                                                                                                <li><b>1/8 cup</b> sugar</li>
-                                                                                                                <li><b>1/2 tsp</b> pepper</li>
-                                                                                                                <li><b>1 tsp</b> onion powder</li>
-                                                                                                                <li><b>1 tsp</b> salt</li>
-                                                                                                                <li><b>1 tsp</b> garlic salt</li>
-                                                                                                                <li><b>1 tbsp</b> Dijon mustard</li>
-                                                                                                                <li><b>1/2</b> bell pepper</li>
-                                                                                                                <li><b>1/2</b> red onion</li>
-                                                                                                                <li><b>1/4</b> shredded cheddar cheese</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> of uncooked shell pasta</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> mayonnaise</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> sour cream</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/8 cup</b> cider vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/8 cup</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> onion powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> garlic salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> Dijon mustard</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2</b> bell pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2</b> red onion</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4</b> shredded cheddar cheese</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -204,7 +210,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Boil and drain pasta. Set aside to cool to room temperature.</li>

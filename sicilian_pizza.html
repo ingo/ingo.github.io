@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Sicilian Pizza - Table M</title>
 </head>
 
@@ -180,23 +181,28 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>100%</b> High-gluten flour (14.5 % protein)</li>
-                                                                                                                <li><b>62%</b> Water (60 F)</li>
-                                                                                                                <li><b>0.5%</b> Fresh yeast (or <b>0.2%</b> IDY)</li>
-                                                                                                                <li><b>2.5%</b> Salt</li>
-                                                                                                                <li><b>2.5%</b> Olive oil</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>100%</b> High-gluten flour (14.5 % protein)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>62%</b> Water (60 F)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>0.5%</b> Fresh yeast (or <b>0.2%</b> IDY)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2.5%</b> Salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2.5%</b> Olive oil</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For standard batch:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>50 pounds</b> High-gluten flour</li>
-                                                                                                                <li><b>31 pounds</b> Water</li>
-                                                                                                                <li><b>4 ounces</b> Fresh yeast (or <b>1.6 ounces</b> IDY)</li>
-                                                                                                                <li><b>20 ounces</b> Salt</li>
-                                                                                                                <li><b>20 ounces</b> Olive oil (by weight)</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>50 pounds</b> High-gluten flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>31 pounds</b> Water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 ounces</b> Fresh yeast (or <b>1.6 ounces</b> IDY)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>20 ounces</b> Salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>20 ounces</b> Olive oil (by weight)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -205,7 +211,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Combine water, yeast and half of the flour in mixing bowl. Mix on slow speed for 3 minutes. Let stand for 20 minutes.</li>

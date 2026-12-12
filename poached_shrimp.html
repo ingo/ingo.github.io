@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Poached Shrimp - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 tsp</b> sea salt</li>
-                                                                                                                <li><b>2</b> lemons, halved, plus more for serving</li>
-                                                                                                                <li><b>3</b> bay leaves</li>
-                                                                                                                <li><b>1 handful</b> fresh thyme leaves</li>
-                                                                                                                <li><b>1 handful</b> fresh flat-leaf parsley</li>
-                                                                                                                <li><b>1/4 cup</b> seafood seasoning (optional, recommended: Old Bay or Zatarains shrimp boil. If leaving out, use more salt to compensate)</li>
-                                                                                                                <li><b>2 pounds</b> jumbo shrimp, with shells and tails on (heads optional)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> sea salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> lemons, halved, plus more for serving</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> bay leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 handful</b> fresh thyme leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 handful</b> fresh flat-leaf parsley</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> seafood seasoning (optional, recommended: Old Bay or Zatarains shrimp boil. If leaving out, use more salt to compensate)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 pounds</b> jumbo shrimp, with shells and tails on (heads optional)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -198,7 +204,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                 <h4>Traditional stovetop method:</h4>
                                                                                                                                                                                                                                                                                                                         <ul>

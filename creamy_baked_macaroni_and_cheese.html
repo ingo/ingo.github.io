@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Creamy Baked Macaroni and Cheese - Table M</title>
 </head>
 
@@ -180,21 +181,26 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>Salt</b></li>
-                                                                                                                <li><b>1 pound</b> cavatappi or elbow macaroni</li>
-                                                                                                                <li><b>½ cup</b> unsalted butter</li>
-                                                                                                                <li><b>½ cup</b> all-purpose flour</li>
-                                                                                                                <li><b>6 cups</b> whole milk</li>
-                                                                                                                <li><b>1 pound</b> sharp or extra-sharp yellow Cheddar, coarsely grated (5 1/4 cups)</li>
-                                                                                                                <li><b>8 ounces</b> Velveeta, torn into pieces</li>
-                                                                                                                <li><b>4 ounces</b> Pecorino Romano, coarsely grated (1 cup)</li>
-                                                                                                                <li><b>½ teaspoon</b> dry mustard powder</li>
-                                                                                                                <li><b>¼ teaspoon</b> onion powder</li>
-                                                                                                                <li><b>Pinch</b> of ground cayenne</li>
-                                                                                                                <li><b>Freshly ground black pepper</b></li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Salt</b></span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 pound</b> cavatappi or elbow macaroni</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> unsalted butter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> all-purpose flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 cups</b> whole milk</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 pound</b> sharp or extra-sharp yellow Cheddar, coarsely grated (5 1/4 cups)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8 ounces</b> Velveeta, torn into pieces</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 ounces</b> Pecorino Romano, coarsely grated (1 cup)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ teaspoon</b> dry mustard powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ teaspoon</b> onion powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Pinch</b> of ground cayenne</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Freshly ground black pepper</b></span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -203,7 +209,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Heat oven to 350 degrees.</li>

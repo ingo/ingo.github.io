@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Slow-Cooked Lamb Shoulder - Table M</title>
 </head>
 
@@ -180,25 +181,30 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>3.5 lb / 1.8kg</b> lamb shoulder (bone in)</li>
-                                                                                                                <li><b>2 tbsp</b> olive oil</li>
-                                                                                                                <li><b>2 tsp</b> salt</li>
-                                                                                                                <li><b>1 tsp</b> black pepper</li>
-                                                                                                                <li><b>1</b> onion, quartered (no need to peel)</li>
-                                                                                                                <li><b>1</b> head garlic, cut in half horizontally</li>
-                                                                                                                <li><b>3</b> garlic cloves, cut into slivers</li>
-                                                                                                                <li><b>8</b> sprigs rosemary</li>
-                                                                                                                <li><b>1 cup / 250ml</b> water</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3.5 lb / 1.8kg</b> lamb shoulder (bone in)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> onion, quartered (no need to peel)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> head garlic, cut in half horizontally</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> garlic cloves, cut into slivers</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8</b> sprigs rosemary</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup / 250ml</b> water</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Gravy</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>2 tbsp</b> flour</li>
-                                                                                                                <li><b>2 cups / 500 ml</b> beef broth (or 1 cup red wine + 1 cup water)</li>
-                                                                                                                <li>Salt and pepper</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups / 500 ml</b> beef broth (or 1 cup red wine + 1 cup water)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt and pepper</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -207,7 +213,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Preheat oven to 220C/425F (fan forced/convection) / 240C/465F (standard).</li>

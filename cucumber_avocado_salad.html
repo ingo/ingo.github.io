@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Cucumber-Avocado Salad - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2</b> scallions, trimmed then sliced crosswise 1/4-inch-thick</li>
-                                                                                                                <li>Ice</li>
-                                                                                                                <li><b>1 pound</b> cucumbers (such as 6 Persian or mini seedless, or 1 English)</li>
-                                                                                                                <li>Kosher salt</li>
-                                                                                                                <li><b>2</b> very ripe avocados</li>
-                                                                                                                <li><b>2 tablespoons</b> fresh lemon or lime juice, or unseasoned rice vinegar, plus more as needed</li>
-                                                                                                                <li>Red-pepper flakes or hot sauce, for serving</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> scallions, trimmed then sliced crosswise 1/4-inch-thick</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Ice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 pound</b> cucumbers (such as 6 Persian or mini seedless, or 1 English)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> very ripe avocados</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> fresh lemon or lime juice, or unseasoned rice vinegar, plus more as needed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Red-pepper flakes or hot sauce, for serving</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -198,7 +204,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Transfer the scallions to a small bowl of ice water to crisp.</li>

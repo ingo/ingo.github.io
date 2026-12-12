@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Chicken Salad à la Danny Kaye - Table M</title>
 </head>
 
@@ -180,36 +181,41 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">Chicken:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">Chicken:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1</b> chicken, about 3 ½ #</li>
-                                                                                                                <li><b>½</b> sliced carrot</li>
-                                                                                                                <li><b>1</b> small leek, washed and left whole</li>
-                                                                                                                <li><b>1</b> rib celery, washed and left whole</li>
-                                                                                                                <li><b>1 tsp</b> salt</li>
-                                                                                                                <li><b>¼ tsp</b> black peppercorns</li>
-                                                                                                                <li><b>2</b> sprigs thyme</li>
-                                                                                                                <li><b>2</b> bay leaves</li>
-                                                                                                                <li><b>7 cups</b> warm water, enough to cover the chicken</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> chicken, about 3 ½ #</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½</b> sliced carrot</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> small leek, washed and left whole</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> rib celery, washed and left whole</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ tsp</b> black peppercorns</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> sprigs thyme</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> bay leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>7 cups</b> warm water, enough to cover the chicken</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Dressing:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>2 tbsp</b> Dijon mustard</li>
-                                                                                                                <li><b>1 tbsp</b> white wine vinegar</li>
-                                                                                                                <li><b>1 tsp</b> finely chopped garlic</li>
-                                                                                                                <li><b>¼ tsp</b> salt</li>
-                                                                                                                <li><b>¼ tsp</b> freshly ground black pepper</li>
-                                                                                                                <li><b>½ tsp</b> Tabasco</li>
-                                                                                                                <li><b>5 tbsp</b> extra-virgin olive oil</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> Dijon mustard</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> white wine vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> finely chopped garlic</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ tsp</b> freshly ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tsp</b> Tabasco</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>5 tbsp</b> extra-virgin olive oil</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Garnishes:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1 dozen</b> Boston lettuce leaves</li>
-                                                                                                                <li><b>2 dozen</b> fresh tarragon leaves</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 dozen</b> Boston lettuce leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 dozen</b> fresh tarragon leaves</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -218,7 +224,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Place the chicken in a narrow pot, breast side down. Add remaining ingredients. Water should come about 1” above the chicken. Bring to a gentle boil and boil for 5 minutes, covered. Remove from heat and let it sit in the hot broth for 30 minutes (until breast reaches 165).</li>

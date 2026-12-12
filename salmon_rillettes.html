@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Salmon Rillettes - Table M</title>
 </head>
 
@@ -180,28 +181,33 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1/2 pound</b> center-cut, skinless salmon fillet</li>
-                                                                                                                <li><b>1 tablespoon</b> anise-flavored liqueur, such as Pernod</li>
-                                                                                                                <li>Freshly ground white pepper</li>
-                                                                                                                <li><b>1</b> celery rib</li>
-                                                                                                                <li><b>1</b> leek, halved lengthwise</li>
-                                                                                                                <li><b>1</b> small onion, quartered lengthwise</li>
-                                                                                                                <li><b>1</b> bay leaf</li>
-                                                                                                                <li><b>1 teaspoon</b> black peppercorns</li>
-                                                                                                                <li><b>1 cup</b> dry white wine</li>
-                                                                                                                <li><b>4 cups</b> water</li>
-                                                                                                                <li><b>4 tablespoons</b> unsalted butter, softened</li>
-                                                                                                                <li><b>1</b> large shallot, minced (<b>1/4 cup</b>)</li>
-                                                                                                                <li><b>1 tablespoon</b> sour cream</li>
-                                                                                                                <li><b>1/4 pound</b> skinless hot-smoked trout, flaked</li>
-                                                                                                                <li><b>2 tablespoons</b> snipped chives</li>
-                                                                                                                <li><b>1 tablespoons</b> tarragon vinegar</li>
-                                                                                                                <li><b>1 tablespoon</b> extra-virgin olive oil</li>
-                                                                                                                <li><b>1/4 teaspoon</b> smoked sweet paprika</li>
-                                                                                                                <li>Toasted baguette slices, for serving</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 pound</b> center-cut, skinless salmon fillet</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tablespoon</b> anise-flavored liqueur, such as Pernod</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Freshly ground white pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> celery rib</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> leek, halved lengthwise</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> small onion, quartered lengthwise</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> bay leaf</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 teaspoon</b> black peppercorns</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> dry white wine</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 cups</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 tablespoons</b> unsalted butter, softened</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large shallot, minced (<b>1/4 cup</b>)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tablespoon</b> sour cream</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 pound</b> skinless hot-smoked trout, flaked</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> snipped chives</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tablespoons</b> tarragon vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tablespoon</b> extra-virgin olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 teaspoon</b> smoked sweet paprika</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Toasted baguette slices, for serving</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -210,7 +216,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>On a plate, sprinkle the salmon with the anise liqueur and season with salt and white pepper. Cover with plastic wrap and let stand at room temperature for 30 minutes.</li>

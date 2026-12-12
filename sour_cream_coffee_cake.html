@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Sour-Cream Coffee Cake - Table M</title>
 </head>
 
@@ -180,27 +181,32 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                <b class="sub-title">For the cake:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">For the cake:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>½ cup/113 grams</b> unsalted butter at room temperature</li>
-                                                                                                                <li><b>1 ¼ cups/260 grams</b> sugar</li>
-                                                                                                                <li><b>2</b> large eggs</li>
-                                                                                                                <li><b>1 ½ cups/188 grams</b> flour</li>
-                                                                                                                <li><b>1 ½ teaspoons</b> baking powder</li>
-                                                                                                                <li><b>½ teaspoon</b> baking soda</li>
-                                                                                                                <li><b>½ teaspoon</b> salt</li>
-                                                                                                                <li><b>1 ¼ cups/300 grams</b> sour cream</li>
-                                                                                                                <li><b>1 teaspoon</b> vanilla</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup/113 grams</b> unsalted butter at room temperature</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ¼ cups/260 grams</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> large eggs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ½ cups/188 grams</b> flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ½ teaspoons</b> baking powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ teaspoon</b> baking soda</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ teaspoon</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ¼ cups/300 grams</b> sour cream</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 teaspoon</b> vanilla</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For the topping:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>½ cup/104 grams</b> sugar</li>
-                                                                                                                <li><b>2 teaspoons</b> all-purpose flour</li>
-                                                                                                                <li><b>1 tablespoon</b> cinnamon</li>
-                                                                                                                <li><b>⅓ cup/70 grams</b> chopped pecans or walnuts</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup/104 grams</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 teaspoons</b> all-purpose flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tablespoon</b> cinnamon</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>⅓ cup/70 grams</b> chopped pecans or walnuts</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -209,7 +215,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Preheat oven to 350 degrees and generously butter a 9-by-13-inch baking pan. Cream butter and sugar together until light and fluffy. Add eggs one at a time, beating well after each addition.</li>

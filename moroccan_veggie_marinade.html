@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Moroccan Veggie Marinade - Table M</title>
 </head>
 
@@ -180,19 +181,24 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1/4 cup</b> olive oil</li>
-                                                                                                                <li><b>1/4 cup</b> lime juice</li>
-                                                                                                                <li><b>3-4</b> cloves garlic, minced</li>
-                                                                                                                <li><b>1 tsp</b> ground coriander</li>
-                                                                                                                <li><b>1/2 tsp</b> ground cumin</li>
-                                                                                                                <li><b>1 tsp</b> paprika</li>
-                                                                                                                <li><b>1 tsp</b> chili powder</li>
-                                                                                                                <li><b>1/2 tbsp</b> salt (preferably flaked kosher)</li>
-                                                                                                                <li><b>1/2 tbsp</b> ground black pepper</li>
-                                                                                                                <li>Fresh cilantro and mint to taste, chopped fine</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> lime juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3-4</b> cloves garlic, minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> ground coriander</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> ground cumin</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> paprika</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> chili powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tbsp</b> salt (preferably flaked kosher)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tbsp</b> ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Fresh cilantro and mint to taste, chopped fine</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Whisk all ingredients together thoroughly.</li>

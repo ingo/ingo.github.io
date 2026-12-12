@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Pear Cream Soda - Table M</title>
 </head>
 
@@ -180,17 +181,22 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>4 lbs.</b> ripe pears</li>
-                                                                                                                <li><b>1</b> vanilla bean</li>
-                                                                                                                <li><b>1 2/3 c.</b> sugar</li>
-                                                                                                                <li><b>1/8 tsp.</b> Cream of Tartar</li>
-                                                                                                                <li><b>1/8 tsp.</b> Ale Yeast (available from a brewer’s supply shop)</li>
-                                                                                                                <li><b>1</b> sheet cheesecloth</li>
-                                                                                                                <li>Clean, sanitized bottles. We used four Lorina lemonade bottles, each 1 liter in size</li>
-                                                                                                                <li><b>1</b> clean and sanitized small plastic screw-top bottle, .3 to .5 liters in size</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 lbs.</b> ripe pears</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> vanilla bean</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 2/3 c.</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/8 tsp.</b> Cream of Tartar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/8 tsp.</b> Ale Yeast (available from a brewer’s supply shop)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> sheet cheesecloth</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Clean, sanitized bottles. We used four Lorina lemonade bottles, each 1 liter in size</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> clean and sanitized small plastic screw-top bottle, .3 to .5 liters in size</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -199,7 +205,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Wash pears and grate in a food processor. Set aside. Heat 4 1/2 liters of good water (spring water or filtered tap) over medium heat to a boil. Add sugar and stir to dissolve. Add pears, return to a boil, and remove from heat. Split vanilla bean, scrape seeds and drop seeds and pod into pear mixture. Add Cream of Tartar, stir thoroughly and cover pot. Let steep 30 minutes.</li>

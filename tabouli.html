@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Lebanese Tabouli - Table M</title>
 </head>
 
@@ -180,30 +181,35 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">Tabouli:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">Tabouli:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>4 bunches</b> parsley (curly or flat-leaf)</li>
-                                                                                                                <li><b>3 medium</b> tomatoes</li>
-                                                                                                                <li><b>4</b> scallions</li>
-                                                                                                                <li><b>1 cup</b> mint leaves</li>
-                                                                                                                <li><b>1/2 cup</b> #1 fine grain bulgar wheat (or quinoa)</li>
-                                                                                                                <li><b>1</b> lemon</li>
-                                                                                                                <li><b>1/2 cup</b> olive oil</li>
-                                                                                                                <li><b>1 tsp</b> salt</li>
-                                                                                                                <li><b>1 tsp</b> Lebanese 7-spice</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 bunches</b> parsley (curly or flat-leaf)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 medium</b> tomatoes</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> scallions</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> mint leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> #1 fine grain bulgar wheat (or quinoa)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> lemon</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> Lebanese 7-spice</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Lebanese 7-spice:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1 tsp</b> ground cumin</li>
-                                                                                                                <li><b>1 tsp</b> ground cinnamon</li>
-                                                                                                                <li><b>1 tsp</b> ground allspice</li>
-                                                                                                                <li><b>1 tsp</b> ground coriander</li>
-                                                                                                                <li><b>1/2 tsp</b> ground nutmeg</li>
-                                                                                                                <li><b>1/2 tsp</b> ground cloves</li>
-                                                                                                                <li><b>1/2 tsp</b> ground cardamom</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> ground cumin</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> ground cinnamon</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> ground allspice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> ground coriander</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> ground nutmeg</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> ground cloves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> ground cardamom</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -212,7 +218,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>If using medium grain bulgar, pour 1/2 cup boiling water over the bulgar wheat in a small bowl. Cover with a plate, set aside. If using fine grain bulgar, you can toss it right in the salad at the end (the same with cooked quinoa).</li>

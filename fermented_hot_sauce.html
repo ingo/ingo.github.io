@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Fermented Hot Sauce - Table M</title>
 </head>
 
@@ -180,28 +181,33 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">Salt Water Brine:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">Salt Water Brine:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>5 cups</b> filtered water, lukewarm</li>
-                                                                                                                <li><b>6 1/4 teaspoons</b> finely ground sea salt (or Pink Himalayan salt) – use <b>1 1/4 teaspoon</b> salt, per <b>1 cup of water</b>.</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>5 cups</b> filtered water, lukewarm</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 1/4 teaspoons</b> finely ground sea salt (or Pink Himalayan salt) – use <b>1 1/4 teaspoon</b> salt, per <b>1 cup of water</b>.</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Jar Fillings:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1 pound</b> chili peppers, sliced in half (about 6–7 cups)</li>
-                                                                                                                <li><b>1</b> carrot, very thinly sliced (do not peel)</li>
-                                                                                                                <li><b>4–6</b> garlic cloves, cut in quarters</li>
-                                                                                                                <li><b>1–2</b> shallots, sliced (or ½ an onion)</li>
-                                                                                                                <li>Optional: herbs (oregano, cilantro, celery leaves)</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 pound</b> chili peppers, sliced in half (about 6–7 cups)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> carrot, very thinly sliced (do not peel)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4–6</b> garlic cloves, cut in quarters</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1–2</b> shallots, sliced (or ½ an onion)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Optional: herbs (oregano, cilantro, celery leaves)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">After fermenting, add optional seasonings to taste. Keep in mind the “heat” will mellow with age.</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1–3 tablespoons</b> apple cider vinegar, (optional- for extra tang and for more healthy probiotics)</li>
-                                                                                                                <li>honey sugar to taste (optional, good if making Sriracha style)</li>
-                                                                                                                <li>If your hot sauce is not hot enough, you can always add cayenne or ground chipotle to taste. Free free to add spices- cumin, coriander, allspice, etc. Make this your own.</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1–3 tablespoons</b> apple cider vinegar, (optional- for extra tang and for more healthy probiotics)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>honey sugar to taste (optional, good if making Sriracha style)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>If your hot sauce is not hot enough, you can always add cayenne or ground chipotle to taste. Free free to add spices- cumin, coriander, allspice, etc. Make this your own.</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -210,7 +216,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Heat the water and stir the sea salt into the warm water until dissolved. Let cool to room temp.</li>

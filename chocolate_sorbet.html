@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Chocolate Sorbet - Table M</title>
 </head>
 
@@ -180,15 +181,20 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 1/4 cups</b> water</li>
-                                                                                                                <li><b>1 cup</b> sugar</li>
-                                                                                                                <li><b>3/4 cup</b> unsweetened Dutch-process cocoa powder</li>
-                                                                                                                <li>A pinch of salt</li>
-                                                                                                                <li><b>6 ounces</b> bittersweet or semisweet chocolate, finely chopped (the bittersweet Pound Plus bar from Trader Joe’s is fine)</li>
-                                                                                                                <li><b>1/2 tsp</b> vanilla extract, or 1/2 a vanilla bean. If using a vanilla beam split and scrape out the seeds with a knife.</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 1/4 cups</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 cup</b> unsweetened Dutch-process cocoa powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>A pinch of salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 ounces</b> bittersweet or semisweet chocolate, finely chopped (the bittersweet Pound Plus bar from Trader Joe’s is fine)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> vanilla extract, or 1/2 a vanilla bean. If using a vanilla beam split and scrape out the seeds with a knife.</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>In a four-quart saucepan, whisk together 1 1/2 cups of the water with the sugar, cocoa powder, and salt.</li>

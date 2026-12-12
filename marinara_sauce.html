@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Marinara Sauce - Table M</title>
 </head>
 
@@ -180,15 +181,20 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> 28-ounce can whole San Marzano tomatoes, certified D.O.P. if possible</li>
-                                                                                                                <li><b>¼ cup</b> extra-virgin olive oil</li>
-                                                                                                                <li><b>7</b> garlic cloves, peeled and slivered</li>
-                                                                                                                <li><b>1</b> Small dried whole chile, or pinch crushed red pepper flakes</li>
-                                                                                                                <li><b>1 tsp</b> kosher salt</li>
-                                                                                                                <li><b>1</b> large fresh basil sprig, or 1/4 teaspoon dried oregano, more to taste</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> 28-ounce can whole San Marzano tomatoes, certified D.O.P. if possible</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup</b> extra-virgin olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>7</b> garlic cloves, peeled and slivered</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> Small dried whole chile, or pinch crushed red pepper flakes</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large fresh basil sprig, or 1/4 teaspoon dried oregano, more to taste</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Pour tomatoes into a large bowl and crush with your hands. Pour 1 cup water into can and slosh it around to get tomato juices. Reserve.</li>

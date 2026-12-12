@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Fresh Fennel Salad with Parmesan - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> fresh fennel bulb</li>
-                                                                                                                <li>Parmesan cheese</li>
-                                                                                                                <li>Light vinegar (white wine or apple cider is best, but you can use half the quantity of balsamic in a pinch)</li>
-                                                                                                                <li>Good-quality extra virgin olive oil</li>
-                                                                                                                <li><b>1</b> lime</li>
-                                                                                                                <li>Salt</li>
-                                                                                                                <li>Freshly ground pepper (or white pepper if you have it)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> fresh fennel bulb</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Parmesan cheese</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Light vinegar (white wine or apple cider is best, but you can use half the quantity of balsamic in a pinch)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Good-quality extra virgin olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> lime</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Freshly ground pepper (or white pepper if you have it)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For a twist: Add julienned jicama or fresh sugar snap peas (snapped into bite-sized halves).</b>
@@ -199,7 +205,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>If not already removed, cut off the long, leafy fronds at the top of the fennel bulb.</li>

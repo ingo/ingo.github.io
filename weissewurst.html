@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Weißewurst - Table M</title>
 </head>
 
@@ -180,21 +181,26 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>5 kg</b> pork belly</li>
-                                                                                                                <li><b>1 kg</b> veal (optional)</li>
-                                                                                                                <li><b>2 kg</b> ice</li>
-                                                                                                                <li><b>3 g</b> ground nutmeg</li>
-                                                                                                                <li><b>0.5 g</b> lemon powder</li>
-                                                                                                                <li><b>1 g</b> ground black pepper</li>
-                                                                                                                <li><b>20 g</b> salt</li>
-                                                                                                                <li><b>1 g</b> finely chopped parsley (dried or fresh)</li>
-                                                                                                                <li><b>0.5-1 g</b> MSG (optional)</li>
-                                                                                                                <li><b>25 g</b> phosphate + salt (without umrotungsmittel)</li>
-                                                                                                                <li><b>1</b> minced onion</li>
-                                                                                                                <li>Pig intestine casings (small intestine)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>5 kg</b> pork belly</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 kg</b> veal (optional)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 kg</b> ice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 g</b> ground nutmeg</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>0.5 g</b> lemon powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 g</b> ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>20 g</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 g</b> finely chopped parsley (dried or fresh)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>0.5-1 g</b> MSG (optional)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>25 g</b> phosphate + salt (without umrotungsmittel)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> minced onion</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Pig intestine casings (small intestine)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -203,7 +209,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Grind meat using medium grinding plate (2-5mm), adding ice as you go. Mixture cannot go over 12 degrees centigrade, or it will be ruined.</li>

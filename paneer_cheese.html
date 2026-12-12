@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Paneer Cheese - Table M</title>
 </head>
 
@@ -180,12 +181,17 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2</b> gallons or liters fresh whole milk</li>
-                                                                                                                <li><b>1/2 tsp</b> citric acid</li>
-                                                                                                                <li><b>8 oz</b> water</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> gallons or liters fresh whole milk</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> citric acid</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8 oz</b> water</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -194,7 +200,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Begin by heating 1 gallon of fresh milk to 185-194F (85-90C). You can best do this by placing the pot with milk into a sous vide bath held to 185 degrees. If you do this in a pot on the stove make sure you heat the milk slowly and stir it well as it heats.</li>

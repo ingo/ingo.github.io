@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Maryland Crab Cakes - Table M</title>
 </head>
 
@@ -180,20 +181,25 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> large egg</li>
-                                                                                                                <li><b>1/4 cup</b> (60g) mayonnaise</li>
-                                                                                                                <li><b>1 tbsp</b> chopped fresh parsley (or 2 teaspoons dried)</li>
-                                                                                                                <li><b>2 tsp</b> dijon mustard</li>
-                                                                                                                <li><b>2 tsp</b> worcestershire sauce</li>
-                                                                                                                <li><b>1 tsp</b> Old Bay seasoning (up to 1 and 1/2 teaspoons for a spicier kick)</li>
-                                                                                                                <li><b>1 tsp</b> fresh lemon juice, plus more for serving</li>
-                                                                                                                <li><b>1/8 tsp</b> salt</li>
-                                                                                                                <li><b>1 lb</b> fresh lump crab meat</li>
-                                                                                                                <li><b>2/3 cup</b> Saltine cracker crumbs (about 14 crackers)</li>
-                                                                                                                <li><b>2 tbsp</b> (30g) melted salted or unsalted butter (optional)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large egg</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> (60g) mayonnaise</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> chopped fresh parsley (or 2 teaspoons dried)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> dijon mustard</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> worcestershire sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> Old Bay seasoning (up to 1 and 1/2 teaspoons for a spicier kick)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> fresh lemon juice, plus more for serving</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/8 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 lb</b> fresh lump crab meat</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2/3 cup</b> Saltine cracker crumbs (about 14 crackers)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> (30g) melted salted or unsalted butter (optional)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -202,7 +208,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Whisk the egg, mayonnaise, parsley, dijon mustard, worcestershire sauce, Old Bay, lemon juice, and salt together in a large bowl. Place the crab meat on top, followed by the cracker crumbs. With a rubber spatula or large spoon, very gently and carefully fold together. You don’t want to break up that crab meat!</li>

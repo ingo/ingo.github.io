@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Yakitori Chicken With Ginger, Garlic and Soy Sauce - Table M</title>
 </head>
 
@@ -180,17 +181,22 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 pound</b> chicken livers, gizzards or boneless thigh meat</li>
-                                                                                                                <li><b>½ cup</b> dark soy sauce or tamari</li>
-                                                                                                                <li><b>¼ cup</b> mirin</li>
-                                                                                                                <li><b>2 tablespoons</b> sake or dry sherry</li>
-                                                                                                                <li><b>1 tablespoon</b> brown sugar</li>
-                                                                                                                <li><b>2</b> garlic cloves, peeled and smashed</li>
-                                                                                                                <li><b>½ teaspoon</b> grated fresh ginger</li>
-                                                                                                                <li>Scallions, thinly sliced, for garnish</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 pound</b> chicken livers, gizzards or boneless thigh meat</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> dark soy sauce or tamari</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup</b> mirin</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> sake or dry sherry</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tablespoon</b> brown sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> garlic cloves, peeled and smashed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ teaspoon</b> grated fresh ginger</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Scallions, thinly sliced, for garnish</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -199,7 +205,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Cut chicken into one-inch pieces and place in a shallow dish.</li>

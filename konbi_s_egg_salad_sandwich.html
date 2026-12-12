@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Konbi’s Egg Salad Sandwich - Table M</title>
 </head>
 
@@ -180,19 +181,24 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li>Ice cubes, for ice baths</li>
-                                                                                                                <li><b>1</b> scallion, very thinly sliced</li>
-                                                                                                                <li><b>1 tbsp</b> Kewpie mayonnaise, plus more for spreading on bread</li>
-                                                                                                                <li><b>1 tbsp</b> crème fraîche</li>
-                                                                                                                <li><b>1½ tsp</b> rice wine vinegar</li>
-                                                                                                                <li><b>1½ tsp</b> Dijon mustard, plus more for spreading on bread</li>
-                                                                                                                <li>Kosher salt</li>
-                                                                                                                <li><b>12</b> large eggs</li>
-                                                                                                                <li>Flaky sea salt, such as Maldon</li>
-                                                                                                                <li><b>8 slices</b> <a href="https://cooking.nytimes.com/recipes/1016275-japanese-milk-bread">milk bread</a>, brioche or white sandwich bread</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Ice cubes, for ice baths</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> scallion, very thinly sliced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> Kewpie mayonnaise, plus more for spreading on bread</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> crème fraîche</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1½ tsp</b> rice wine vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1½ tsp</b> Dijon mustard, plus more for spreading on bread</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>12</b> large eggs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Flaky sea salt, such as Maldon</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8 slices</b> <a href="https://cooking.nytimes.com/recipes/1016275-japanese-milk-bread">milk bread</a>, brioche or white sandwich bread</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Fill a large pot with water, leaving a few inches of space at the top, and bring to a boil over high. Prepare 2 ice baths in 2 medium bowls.</li>

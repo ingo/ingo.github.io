@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Russian Black Bread - Table M</title>
 </head>
 
@@ -180,30 +181,35 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li>Starter consisting of <b>181g</b> flour + <b>180g</b> water</li>
-                                                                                                                <li><b>1 1/2 tsp</b> instant yeast</li>
-                                                                                                                <li>Pinch of sugar</li>
-                                                                                                                <li><b>118 grams</b> warm water (105 to 115 degrees)</li>
-                                                                                                                <li><b>290 grams</b> water</li>
-                                                                                                                <li><b>85g</b> molasses</li>
-                                                                                                                <li><b>57g</b> apple cider vinegar</li>
-                                                                                                                <li><b>4 tbsp</b> unsalted butter</li>
-                                                                                                                <li><b>28g</b> unsweetened chocolate</li>
-                                                                                                                <li><b>1/2 cup</b> whole-wheat flour</li>
-                                                                                                                <li><b>306g</b> medium rye flour</li>
-                                                                                                                <li><b>201g</b> unbleached, all-purpose or bread flour</li>
-                                                                                                                <li><b>1 cup</b> bran</li>
-                                                                                                                <li><b>1 tbsp</b> caraway seeds</li>
-                                                                                                                <li><b>1/2 tsp</b> fennel seeds</li>
-                                                                                                                <li><b>1 tbsp</b> salt</li>
-                                                                                                                <li><b>1 tbsp</b> instant espresso powder</li>
-                                                                                                                <li><b>1 tbsp</b> minced shallots/<b>2 tsp</b> onion powder</li>
-                                                                                                                <li><b>1/4 cup</b> cornmeal (optional)</li>
-                                                                                                                <li><b>1 tbsp</b> unbleached all-purpose flour (optional)</li>
-                                                                                                                <li><b>1 tsp</b> caraway seeds (optional)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Starter consisting of <b>181g</b> flour + <b>180g</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 tsp</b> instant yeast</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Pinch of sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>118 grams</b> warm water (105 to 115 degrees)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>290 grams</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>85g</b> molasses</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>57g</b> apple cider vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 tbsp</b> unsalted butter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>28g</b> unsweetened chocolate</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> whole-wheat flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>306g</b> medium rye flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>201g</b> unbleached, all-purpose or bread flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> bran</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> caraway seeds</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> fennel seeds</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> instant espresso powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> minced shallots/<b>2 tsp</b> onion powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> cornmeal (optional)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> unbleached all-purpose flour (optional)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> caraway seeds (optional)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -212,7 +218,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>In a small bowl, combine yeast and sugar with warm water. Stir to dissolve and let stand until foamy, about 10 minutes.</li>

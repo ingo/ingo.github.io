@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Mixed-Greens-and-Herb Salad with Figs and Walnuts - Table M</title>
 </head>
 
@@ -180,20 +181,25 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1/2 cup</b> walnuts</li>
-                                                                                                                <li><b>1 tbsp</b> sherry vinegar</li>
-                                                                                                                <li><b>1/4 cup</b> extra-virgin olive oil</li>
-                                                                                                                <li>Salt and freshly ground pepper</li>
-                                                                                                                <li><b>4 ounces</b> dried Black Mission figs, thinly sliced (2/3 cup)</li>
-                                                                                                                <li><b>8 cups</b> mixed greens</li>
-                                                                                                                <li><b>1/2 cup</b> flat-leaf parsley leaves</li>
-                                                                                                                <li><b>2 tbsp</b> torn mint leaves</li>
-                                                                                                                <li><b>2 tbsp</b> chopped dill</li>
-                                                                                                                <li><b>2 tbsp</b> snipped chives</li>
-                                                                                                                <li><b>1 ounce</b> fresh pecorino, shaved</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> walnuts</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> sherry vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> extra-virgin olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt and freshly ground pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 ounces</b> dried Black Mission figs, thinly sliced (2/3 cup)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8 cups</b> mixed greens</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> flat-leaf parsley leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> torn mint leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> chopped dill</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> snipped chives</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ounce</b> fresh pecorino, shaved</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -202,7 +208,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Preheat the oven to 350°. Spread the walnuts in a pie plate and toast until golden, about 10 minutes; let cool, then coarsely chop.</li>

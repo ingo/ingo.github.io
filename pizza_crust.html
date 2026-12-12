@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Pizza Crust - Table M</title>
 </head>
 
@@ -180,14 +181,19 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 tsp</b> active dry yeast or instant yeast</li>
-                                                                                                                <li><b>7/8 to 1 1/8 cups</b> lukewarm water</li>
-                                                                                                                <li><b>2 tbsp</b> olive oil</li>
-                                                                                                                <li><b>3 cups</b> King Arthur Unbleached All-Purpose Flour</li>
-                                                                                                                <li><b>1 1/4 tsp</b> salt</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> active dry yeast or instant yeast</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>7/8 to 1 1/8 cups</b> lukewarm water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 cups</b> King Arthur Unbleached All-Purpose Flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/4 tsp</b> salt</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -196,7 +202,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>If you’re using active dry yeast, dissolve it, with a pinch of sugar, in 2 tablespoons of the lukewarm water. Let the yeast and water sit at room temperature for 15 minutes, until the mixture has bubbled and expanded. If you’re using instant yeast, you can skip this step.</li>

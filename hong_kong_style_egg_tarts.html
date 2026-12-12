@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Hong Kong Style Egg Tarts - Table M</title>
 </head>
 
@@ -180,26 +181,31 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                <b class="sub-title">Custard filling</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">Custard filling</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>4</b> eggs, beaten, reserve <b>2 tbsp</b> for your pastry dough</li>
-                                                                                                                <li><b>¾ cup</b> hot water</li>
-                                                                                                                <li><b>6 tbsp</b> sugar</li>
-                                                                                                                <li><b>⅛ tsp</b> salt, pinch</li>
-                                                                                                                <li><b>¼ cup</b> evaporated milk</li>
-                                                                                                                <li>a dash of vanilla extract, optional</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> eggs, beaten, reserve <b>2 tbsp</b> for your pastry dough</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¾ cup</b> hot water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 tbsp</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>⅛ tsp</b> salt, pinch</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup</b> evaporated milk</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>a dash of vanilla extract, optional</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Pastry dough</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>2 cups</b> cake flour, plus extra for dusting</li>
-                                                                                                                <li><b>115 g</b> unsalted butter, room temperature</li>
-                                                                                                                <li><b>¼ cup</b> powdered sugar</li>
-                                                                                                                <li><b>2 tbsp</b> beaten egg</li>
-                                                                                                                <li><b>⅛ tsp</b> salt</li>
-                                                                                                                <li>a dash of vanilla extract, optional</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> cake flour, plus extra for dusting</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>115 g</b> unsalted butter, room temperature</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup</b> powdered sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> beaten egg</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>⅛ tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>a dash of vanilla extract, optional</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -208,7 +214,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>For the pastry, in a large bowl, sift flour, sugar, and salt. Then add softened butter. Bring the mixture together with your hands, careful not to knead the pastry dough too much or you will make the pastry tough.</li>

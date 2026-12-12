@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Grilled Vegetables with Mustard Sauce - Table M</title>
 </head>
 
@@ -180,35 +181,40 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">Basting Sauce:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">Basting Sauce:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1/2 cup</b> butter, diced</li>
-                                                                                                                <li><b>1/3 cup</b> chopped shallots</li>
-                                                                                                                <li><b>1/4 cup</b> olive oil</li>
-                                                                                                                <li><b>3 tbsp</b> Dijon mustard</li>
-                                                                                                                <li><b>2 tbsp</b> fresh lemon juice</li>
-                                                                                                                <li><b>2 tbsp</b> chopped fresh thyme</li>
-                                                                                                                <li><b>1 tbsp</b> grated lemon peel</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> butter, diced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/3 cup</b> chopped shallots</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp</b> Dijon mustard</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> fresh lemon juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> chopped fresh thyme</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> grated lemon peel</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Vegetables:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>2</b> large ears fresh corn, husked, each cut crosswise into 4 pieces</li>
-                                                                                                                <li><b>1</b> small eggplant (about 1 pound), cut crosswise into 1/2-inch-thick rounds</li>
-                                                                                                                <li><b>1</b> large red onion, cut into 3/4-inch-thick wedges</li>
-                                                                                                                <li><b>1</b> large red bell pepper, seeded, cut lengthwise into 6 strips</li>
-                                                                                                                <li><b>1</b> large yellow or green bell pepper, seeded, cut lengthwise into 6 strips</li>
-                                                                                                                <li><b>1</b> large zucchini, trimmed, quartered lengthwise</li>
-                                                                                                                <li><b>8</b> asparagus spears, trimmed</li>
-                                                                                                                <li><b>1</b> large carrot, peeled, cut on deep diagonal into 1/4-inch-thick slices</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> large ears fresh corn, husked, each cut crosswise into 4 pieces</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> small eggplant (about 1 pound), cut crosswise into 1/2-inch-thick rounds</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large red onion, cut into 3/4-inch-thick wedges</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large red bell pepper, seeded, cut lengthwise into 6 strips</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large yellow or green bell pepper, seeded, cut lengthwise into 6 strips</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large zucchini, trimmed, quartered lengthwise</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8</b> asparagus spears, trimmed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large carrot, peeled, cut on deep diagonal into 1/4-inch-thick slices</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Grilling And Serving:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li>Fresh herb sprigs</li>
-                                                                                                                <li>Lemon wedges</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Fresh herb sprigs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Lemon wedges</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -217,7 +223,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Combine all ingredients in heavy medium saucepan. Whisk over medium heat until butter melts and sauce is well blended. Season to taste with salt and pepper. (Can be made 3 hours ahead. Cool. Whisk over low heat to rewarm before using.)</li>

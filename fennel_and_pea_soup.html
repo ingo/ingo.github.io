@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Fennel and Pea Soup - Table M</title>
 </head>
 
@@ -180,20 +181,25 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>4 tbsp</b> unsalted butter</li>
-                                                                                                                <li><b>1</b> medium onion, cut into ½-inch dice (about <b>1 cup</b>)</li>
-                                                                                                                <li><b>1</b> medium fennel bulb, fronds removed, cored, and cut into ¼-inch dice</li>
-                                                                                                                <li><b>1</b> bay leaf</li>
-                                                                                                                <li><b>½ tsp</b> dried thyme</li>
-                                                                                                                <li><b>¼ tsp</b> dried rosemary</li>
-                                                                                                                <li><b>4 cups</b> chicken stock or low-sodium chicken broth</li>
-                                                                                                                <li><b>1 lb</b> frozen peas (about <b>3½ cups</b>), partially thawed at room temperature for 15 minutes</li>
-                                                                                                                <li><b>15</b> fresh basil leaves, washed and dried</li>
-                                                                                                                <li>Salt and ground black pepper, to taste</li>
-                                                                                                                <li><b>1 tsp</b> olive oil</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 tbsp</b> unsalted butter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> medium onion, cut into ½-inch dice (about <b>1 cup</b>)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> medium fennel bulb, fronds removed, cored, and cut into ¼-inch dice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> bay leaf</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tsp</b> dried thyme</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ tsp</b> dried rosemary</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 cups</b> chicken stock or low-sodium chicken broth</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 lb</b> frozen peas (about <b>3½ cups</b>), partially thawed at room temperature for 15 minutes</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>15</b> fresh basil leaves, washed and dried</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt and ground black pepper, to taste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> olive oil</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -202,7 +208,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Melt the butter in a Dutch oven over medium heat until the foaming subsides. Add the onion and fennel, cover, reduce the heat to low, and cook until translucent, about 15 minutes.</li>

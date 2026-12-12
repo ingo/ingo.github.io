@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Zaalouk - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> eggplant (approx 1 1/2 lbs)</li>
-                                                                                                                <li><b>5</b> cloves garlic, peeled</li>
-                                                                                                                <li><b>3</b> large beefsteak tomatoes (ripe), or <b>2 cups</b> canned crushed tomatoes.</li>
-                                                                                                                <li><b>4 tbsp</b> olive oil</li>
-                                                                                                                <li><b>2 tbsp</b> wine vinegar (or <b>1 tbsp</b> white vinegar)</li>
-                                                                                                                <li><b>1/2 tsp</b> harissa or <b>1/2 tsp</b> paprika plus a pinch ground chili pepper</li>
-                                                                                                                <li><b>1 tsp</b> ground cumin</li>
-                                                                                                                <li><b>1/2 cup</b> chopped flat-leaf parsley</li>
-                                                                                                                <li>salt to taste</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> eggplant (approx 1 1/2 lbs)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>5</b> cloves garlic, peeled</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> large beefsteak tomatoes (ripe), or <b>2 cups</b> canned crushed tomatoes.</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 tbsp</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> wine vinegar (or <b>1 tbsp</b> white vinegar)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> harissa or <b>1/2 tsp</b> paprika plus a pinch ground chili pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> ground cumin</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> chopped flat-leaf parsley</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>salt to taste</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li><p>

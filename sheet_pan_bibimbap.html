@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Sheet-Pan Bibimbap - Table M</title>
 </head>
 
@@ -179,20 +180,25 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>6 ounces</b> oyster mushrooms, torn into bite-size pieces</li>
-                                                                                                                <li><b>1</b> medium sweet potato (about <b>6 ounces</b>), scrubbed and thinly sliced into half-moons</li>
-                                                                                                                <li><b>1</b> small red onion (about <b>6 ounces</b>), thinly sliced crosswise into half-moons</li>
-                                                                                                                <li><b>3 packed cups</b> coarsely chopped Tuscan or curly kale (from 1 small bunch)</li>
-                                                                                                                <li><b>6 tablespoons</b> olive oil</li>
-                                                                                                                <li>Kosher salt and black pepper</li>
-                                                                                                                <li><b>4 cups</b> cooked medium-grain white rice, preferably cold leftovers</li>
-                                                                                                                <li><b>4</b> large eggs</li>
-                                                                                                                <li><b>4 teaspoons</b> toasted sesame oil, plus more to taste, for serving</li>
-                                                                                                                <li><b>4 teaspoons</b> gochujang, plus more to taste, for serving</li>
-                                                                                                                <li>Kimchi, for serving (optional)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 ounces</b> oyster mushrooms, torn into bite-size pieces</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> medium sweet potato (about <b>6 ounces</b>), scrubbed and thinly sliced into half-moons</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> small red onion (about <b>6 ounces</b>), thinly sliced crosswise into half-moons</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 packed cups</b> coarsely chopped Tuscan or curly kale (from 1 small bunch)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 tablespoons</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Kosher salt and black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 cups</b> cooked medium-grain white rice, preferably cold leftovers</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> large eggs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 teaspoons</b> toasted sesame oil, plus more to taste, for serving</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 teaspoons</b> gochujang, plus more to taste, for serving</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Kimchi, for serving (optional)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Position racks in the top and bottom thirds of the oven and heat oven to 450 degrees.</li>

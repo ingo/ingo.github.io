@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Swiss Chard and Onion Tacos - Table M</title>
 </head>
 
@@ -180,20 +181,25 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 bunch</b> Swiss chard</li>
-                                                                                                                <li><b>1 and 1/2 tablespoons</b> vegetable oil or olive oil</li>
-                                                                                                                <li><b>1</b> large onion, sliced</li>
-                                                                                                                <li><b>3</b> garlic cloves, minced</li>
-                                                                                                                <li>Pinch red pepper flakes</li>
-                                                                                                                <li><b>1/2 cup</b> vegetable broth, chicken broth, or water</li>
-                                                                                                                <li>Kosher salt</li>
-                                                                                                                <li>Freshly ground black pepper</li>
-                                                                                                                <li>Corn Tortillas</li>
-                                                                                                                <li>Queso Fresco, crumbled</li>
-                                                                                                                <li>Roasted Tomatillo Salsa</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 bunch</b> Swiss chard</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 and 1/2 tablespoons</b> vegetable oil or olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large onion, sliced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> garlic cloves, minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Pinch red pepper flakes</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> vegetable broth, chicken broth, or water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Freshly ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Corn Tortillas</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Queso Fresco, crumbled</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Roasted Tomatillo Salsa</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -202,7 +208,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Remove thick stems from Swiss chard and tear into bite-size pieces.</li>

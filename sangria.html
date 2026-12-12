@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Sangria - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 bottle</b> red wine (Spanish Red. Nothing too dry)</li>
-                                                                                                                <li><b>1 1/4 cups</b> sugar syrup (1/2 sugar, 1/2 water)</li>
-                                                                                                                <li><b>2 cups</b> apple juice (not cider)</li>
-                                                                                                                <li><b>1 1/4 cups</b> silver rum</li>
-                                                                                                                <li><b>1/4 cup</b> Cointreau or Triple Sec</li>
-                                                                                                                <li><b>juice</b> of two limes</li>
-                                                                                                                <li><b>2</b> cinnamon sticks</li>
-                                                                                                                <li><b>1</b> orange, chopped</li>
-                                                                                                                <li><b>ice</b></li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 bottle</b> red wine (Spanish Red. Nothing too dry)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/4 cups</b> sugar syrup (1/2 sugar, 1/2 water)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> apple juice (not cider)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/4 cups</b> silver rum</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> Cointreau or Triple Sec</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>juice</b> of two limes</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> cinnamon sticks</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> orange, chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>ice</b></span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Mix the syrup, rum, Cointreau, lime juice, orange together.</li>

@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Hawaiian Style Macaroni Salad - Table M</title>
 </head>
 
@@ -180,19 +181,24 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 pound</b> elbow macaroni</li>
-                                                                                                                <li><b>1/2 cup</b> apple cider vinegar</li>
-                                                                                                                <li><b>2 cups</b> mayonnaise, divided</li>
-                                                                                                                <li><b>2 cups</b> whole milk, divided</li>
-                                                                                                                <li><b>1 tbsp</b> brown sugar</li>
-                                                                                                                <li><b>1 1/2 tsp</b> salt</li>
-                                                                                                                <li><b>2 tsp</b> freshly ground black pepper</li>
-                                                                                                                <li><b>1 bunch</b> scallions, sliced thin (about 5-7 scallions)</li>
-                                                                                                                <li><b>1 1/2 cups</b> shredded carrot</li>
-                                                                                                                <li><b>1 1/2 cups</b> minced celery</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 pound</b> elbow macaroni</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> apple cider vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> mayonnaise, divided</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> whole milk, divided</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> brown sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> freshly ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 bunch</b> scallions, sliced thin (about 5-7 scallions)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 cups</b> shredded carrot</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 cups</b> minced celery</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Bring a large pot of salted water to a roiling boil. Add macaroni and cook until very soft, 10 to 12 minutes. Drain, return the pasta to the pot and immediately toss with vinegar. Let cool ten minutes.</li>

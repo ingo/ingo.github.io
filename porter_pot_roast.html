@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Porter Pot Roast - Table M</title>
 </head>
 
@@ -180,23 +181,28 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>3 lbs</b> beef roast (rump (aka bottom round), top round, chuck or brisket)</li>
-                                                                                                                <li><b>1 tbsp</b> flour</li>
-                                                                                                                <li><b>salt</b> (to taste, but use generously)</li>
-                                                                                                                <li><b>pepper</b> (to taste, but use generously)</li>
-                                                                                                                <li><b>2 tbsp</b> cooking oil</li>
-                                                                                                                <li><b>1</b> onion, rough chop</li>
-                                                                                                                <li><b>3 cloves</b> garlic, minced</li>
-                                                                                                                <li><b>1 tbsp</b> (heaping) tomato paste</li>
-                                                                                                                <li><b>12 oz</b> porter ale*</li>
-                                                                                                                <li><b>2 cups</b> beef stock</li>
-                                                                                                                <li><b>1 tbsp</b> dark brown sugar</li>
-                                                                                                                <li><b>8 sprigs</b> thyme, leaves picked + more for garnish</li>
-                                                                                                                <li><b>1 lbs</b> small gold potatoes or red potatoes, cleaned</li>
-                                                                                                                <li><b>4</b> carrots, sliced in diagonal chunks</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 lbs</b> beef roast (rump (aka bottom round), top round, chuck or brisket)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>salt</b> (to taste, but use generously)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>pepper</b> (to taste, but use generously)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> cooking oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> onion, rough chop</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 cloves</b> garlic, minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> (heaping) tomato paste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>12 oz</b> porter ale*</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> beef stock</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> dark brown sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8 sprigs</b> thyme, leaves picked + more for garnish</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 lbs</b> small gold potatoes or red potatoes, cleaned</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> carrots, sliced in diagonal chunks</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -205,7 +211,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Bring the beef to room temperature before you handle it.</li>

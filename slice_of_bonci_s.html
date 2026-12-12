@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Slice of Bonci’s - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>400 g</b> of Hong Kong flour mills grade-A bread flour (or your favorite brand) + <b>100 g</b> of tapioca flour, OR use <b>500 g</b> of Burrato from Mulino Marino</li>
-                                                                                                                <li><b>3.5 g</b> (3/4 tsp) of dry instant yeast</li>
-                                                                                                                <li><b>1 tsp</b> of sugar</li>
-                                                                                                                <li><b>350 g</b> of water (+ 1~2 tbsp more)</li>
-                                                                                                                <li><b>3/4 tsp</b> of salt</li>
-                                                                                                                <li><b>20 g</b> of extra virgin olive oil</li>
-                                                                                                                <li>semolina flour for dusting</li>
-                                                                                                                <li><b>4 tbsp</b> of extra virgin olive oil for drizzling</li>
-                                                                                                                <li>sea salt</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>400 g</b> of Hong Kong flour mills grade-A bread flour (or your favorite brand) + <b>100 g</b> of tapioca flour, OR use <b>500 g</b> of Burrato from Mulino Marino</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3.5 g</b> (3/4 tsp) of dry instant yeast</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> of sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>350 g</b> of water (+ 1~2 tbsp more)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 tsp</b> of salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>20 g</b> of extra virgin olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>semolina flour for dusting</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 tbsp</b> of extra virgin olive oil for drizzling</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>sea salt</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Combine bread flour, tapioca flour, dry yeast and sugar in a large bowl. Whisk to evenly mix together. Add the water and stir with a wooden spoon until a lumpy dough forms. Do not over-stir. It is OK that the dough is unevenly mixed at this point. Then add the salt and olive oil, and stir to combine again.</li>

@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Mama Bella Carrots - Table M</title>
 </head>
 
@@ -180,17 +181,22 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 lbs</b> carrots</li>
-                                                                                                                <li><b>1</b> yellow onion</li>
-                                                                                                                <li><b>1</b> bay leaf</li>
-                                                                                                                <li><b>1</b> green bell pepper</li>
-                                                                                                                <li>ketchup or tomato paste</li>
-                                                                                                                <li>salt</li>
-                                                                                                                <li>pepper</li>
-                                                                                                                <li>a little water</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 lbs</b> carrots</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> yellow onion</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> bay leaf</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> green bell pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>ketchup or tomato paste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>a little water</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -199,7 +205,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Peel carrots and shred in food processor.</li>

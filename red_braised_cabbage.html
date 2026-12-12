@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Red Braised Cabbage - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 tbsp</b> butter</li>
-                                                                                                                <li><b>1</b> yellow onion, sliced with the grain</li>
-                                                                                                                <li><b>1/2</b> large or <b>1</b> small red cabbage, quartered, thinly sliced (core removed)</li>
-                                                                                                                <li><b>1</b> tart apple, peeled and grated</li>
-                                                                                                                <li><b>1 tbsp</b> brown sugar</li>
-                                                                                                                <li><b>1/4 cup</b> red wine</li>
-                                                                                                                <li><b>1/4 cup</b> apple cider vinegar, plus a splash</li>
-                                                                                                                <li><b>1/4 cup</b> water</li>
-                                                                                                                <li>Salt and freshly ground pepper</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> butter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> yellow onion, sliced with the grain</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2</b> large or <b>1</b> small red cabbage, quartered, thinly sliced (core removed)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> tart apple, peeled and grated</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> brown sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> red wine</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> apple cider vinegar, plus a splash</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt and freshly ground pepper</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>In a medium pot or Dutch oven, cook the onions in the butter over medium heat until softened, about 5 minutes.</li>

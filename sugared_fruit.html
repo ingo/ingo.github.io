@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Sugared Fruit - Table M</title>
 </head>
 
@@ -180,13 +181,18 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>3 cups</b> fresh blackberries, sliced peaches, or other fruit</li>
-                                                                                                                <li><b>2-3 cups</b> granulated sugar</li>
-                                                                                                                <li><b>1/2 teaspoon</b> kosher salt</li>
-                                                                                                                <li><b>juice of 1/2</b> lemon or lime (optional)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 cups</b> fresh blackberries, sliced peaches, or other fruit</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2-3 cups</b> granulated sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 teaspoon</b> kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>juice of 1/2</b> lemon or lime (optional)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -195,7 +201,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Place the fruit, 2 cups of sugar and salt into a bowl and mash together (a fork, spoon, potato masher or other implement works well) until you reach the desired consistency. It will thin a little as the juice leeches from the fruit due to the sugar.</li>

@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Pear Sorbet - Table M</title>
 </head>
 
@@ -179,14 +180,19 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>5</b> ripe pears, cored and coarsely chopped</li>
-                                                                                                                <li><b>½ to ¾ cup</b> superfine sugar (depending on pears)</li>
-                                                                                                                <li><b>3 tablespoons</b> pear brandy</li>
-                                                                                                                <li><b>3-5</b> cardamom pods, ground</li>
-                                                                                                                <li><b>pinch</b> salt</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>5</b> ripe pears, cored and coarsely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ to ¾ cup</b> superfine sugar (depending on pears)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tablespoons</b> pear brandy</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3-5</b> cardamom pods, ground</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>pinch</b> salt</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -195,7 +201,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Blend all together until mixture is smooth. Pour into ice cream freezer and freeze until firm.</li>

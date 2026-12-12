@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Asparagus and Morel Quiche - Table M</title>
 </head>
 
@@ -180,19 +181,24 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 1/2 cups</b> whole-wheat pastry flour or all-purpose flour</li>
-                                                                                                                <li><b>10 tbsp</b> cold butter, cut into chunks</li>
-                                                                                                                <li><b>3</b> large eggs</li>
-                                                                                                                <li><b>1/2 ounce</b> dried morel mushrooms</li>
-                                                                                                                <li><b>1 cup</b> slender asparagus, cut in 2-in. pieces</li>
-                                                                                                                <li><b>1 1/2 cups</b> half-and-half</li>
-                                                                                                                <li><b>3/4 tsp</b> salt</li>
-                                                                                                                <li><b>1/2 tsp</b> freshly ground black pepper</li>
-                                                                                                                <li><b>1 cup</b> shredded gruyère cheese</li>
-                                                                                                                <li><b>1</b> green onion, finely chopped</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 cups</b> whole-wheat pastry flour or all-purpose flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>10 tbsp</b> cold butter, cut into chunks</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> large eggs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 ounce</b> dried morel mushrooms</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> slender asparagus, cut in 2-in. pieces</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 cups</b> half-and-half</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> freshly ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> shredded gruyère cheese</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> green onion, finely chopped</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>In a food processor, whirl flour and butter until mixture looks like cornmeal. Add 1 egg and whirl until dough holds together. Press evenly over bottom and 1 1/4 in. up side of a 9-in. springform pan; chill.</li>

@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Vanilla Bean Gelato - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li>Cream</li>
-                                                                                                                <li>Milk</li>
-                                                                                                                <li><b>Sugar</b></li>
-                                                                                                                <li>Skimmed milk powder</li>
-                                                                                                                <li><a href="https://amzn.to/2DglNyU">Inulin</a></li>
-                                                                                                                <li>Egg yolks</li>
-                                                                                                                <li><b>1</b> large grade A (or ‘black’) <a href="https://amzn.to/2Dfty7Z">Bourbon vanilla bean</a>.</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Cream</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Milk</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Sugar</b></span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Skimmed milk powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><a href="https://amzn.to/2DglNyU">Inulin</a></span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Egg yolks</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large grade A (or ‘black’) <a href="https://amzn.to/2Dfty7Z">Bourbon vanilla bean</a>.</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -198,7 +204,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Fill a large bowl with cubes of ice. Place a zip-lock bag next to the bowl ready for later.</li>

@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Tamal Dough (Masa para Tamales) - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 pounds</b> lard</li>
-                                                                                                                <li><b>2 teaspoons</b> baking powder</li>
-                                                                                                                <li><b>2 tablespoons</b> salt</li>
-                                                                                                                <li><b>5 pounds</b> fresh ground masa, unprepared for tamales</li>
-                                                                                                                <li><b>2 to 3 cups</b> broth from cooked pork roast or chicken broth</li>
-                                                                                                                <li><b>½ cup</b> red chile sauce (only add if making red chile pork tamales)</li>
-                                                                                                                <li>corn husks</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 pounds</b> lard</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 teaspoons</b> baking powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>5 pounds</b> fresh ground masa, unprepared for tamales</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 to 3 cups</b> broth from cooked pork roast or chicken broth</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> red chile sauce (only add if making red chile pork tamales)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>corn husks</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -198,7 +204,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Place 1 pound of lard in a large stand mixer and mix until fluffy, scraping sides so the lard stays in the center of the mixing bowl.</li>

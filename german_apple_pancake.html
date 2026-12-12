@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>German Apple Pancake - Table M</title>
 </head>
 
@@ -180,9 +181,14 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">For the batter: * 1/2 cup unbleached all-purpose flour * 1 tbsp sugar * 1/2 tsp table salt * 2 large eggs * 2/3 cups half-and-half * 1 tsp vanilla extract</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">For the batter: * 1/2 cup unbleached all-purpose flour * 1 tbsp sugar * 1/2 tsp table salt * 2 large eggs * 2/3 cups half-and-half * 1 tsp vanilla extract</b>
                                                                                                                                                                                                                                                                     <b class="sub-title">For the Apple filling: * 1 1/4 lbs Granny Smith or Braeburn apples (3-4 large apples), peeled, quartered, cored, and cut into 1/2-inch thick slices * 1/4 cup packed light or dark brown sugar * 1/4 tsp ground cinnamon * 1 tsp juice from 1 lemon * 1 tbsp butter * Confectioners’ sugar for dusting</b>
                                                                                                                                                                                                                                                                     <p></p>
                                                 </div>
@@ -190,7 +196,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Set rack on upper-middle position and preheat oven to 500F.</li>

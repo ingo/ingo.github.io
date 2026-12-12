@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Skate Wing with Tomatoes and Capers - Table M</title>
 </head>
 
@@ -180,21 +181,26 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>16 ounce</b> skate wing fillet, cut into four sections</li>
-                                                                                                                <li><b>1/2 cup</b> flour for dredging</li>
-                                                                                                                <li><b>3 tablespoons</b> butter</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>16 ounce</b> skate wing fillet, cut into four sections</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> flour for dredging</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tablespoons</b> butter</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For the sauce:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1</b> shallot, finely chopped</li>
-                                                                                                                <li><b>2</b> medium sized tomatoes, finely chopped</li>
-                                                                                                                <li><b>2 tablespoons</b> capers, finely chopped</li>
-                                                                                                                <li><b>1 to 2 tablespoons</b> olive oil</li>
-                                                                                                                <li>Salt and pepper to taste</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> shallot, finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> medium sized tomatoes, finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> capers, finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 to 2 tablespoons</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt and pepper to taste</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -203,7 +209,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Dredge each section of skate wing with flour and shake the fillets to remove excess flour. Heat a skillet over medium heat and add half of the butter to the pan. Add the skate fillets to the pan and pan-fry on one side until the surface is golden brown, then add the rest of the butter to the pan and pan-fry on the other side, 1 to 2 minutes per side. Remove the fillets from the pan and keep on warmed plates.</li>

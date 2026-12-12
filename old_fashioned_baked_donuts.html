@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Old-Fashioned Baked Donuts - Table M</title>
 </head>
 
@@ -180,29 +181,34 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">For the donuts</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">For the donuts</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1/4 cup</b> unsalted butter, melted and cooled</li>
-                                                                                                                <li><b>1/4 cup</b> vegetable oil</li>
-                                                                                                                <li><b>1 cup</b> granulated sugar</li>
-                                                                                                                <li><b>2</b> large eggs</li>
-                                                                                                                <li><b>1 tsp</b> vanilla paste or extract</li>
-                                                                                                                <li><b>2 cups</b> all-purpose flour</li>
-                                                                                                                <li><b>2/3 cup</b> whole wheat flour</li>
-                                                                                                                <li><b>1 and 1/2 tsp</b> baking powder</li>
-                                                                                                                <li><b>1/2 tsp</b> salt</li>
-                                                                                                                <li><b>1/4 tsp</b> baking soda</li>
-                                                                                                                <li><b>1/4 tsp</b> ground nutmeg</li>
-                                                                                                                <li><b>1 cup</b> buttermilk</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> unsalted butter, melted and cooled</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> vegetable oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> granulated sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> large eggs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> vanilla paste or extract</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> all-purpose flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2/3 cup</b> whole wheat flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 and 1/2 tsp</b> baking powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 tsp</b> baking soda</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 tsp</b> ground nutmeg</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> buttermilk</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For the glaze</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>2 cups</b> confectioners’ sugar</li>
-                                                                                                                <li><b>2-3 tbsp</b> milk</li>
-                                                                                                                <li><b>2 tsp</b> vanilla extract</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> confectioners’ sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2-3 tbsp</b> milk</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> vanilla extract</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -211,7 +217,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Preheat the oven to 425°F. Light spray a 3 6-cavity donut pans with nonstick cooking spray.</li>

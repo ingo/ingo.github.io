@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Beet Salad - Table M</title>
 </head>
 
@@ -180,20 +181,25 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 pounds</b> golden beets (5-6 medium)</li>
-                                                                                                                <li><b>¼ cup</b> extra-virgin olive oil (some bacon grease works well too)</li>
-                                                                                                                <li><b>2 tablespoons</b> sherry vinegar, or white-wine vinegar</li>
-                                                                                                                <li><b>½ teaspoon</b> Dijon mustard</li>
-                                                                                                                <li><b>½ teaspoon</b> honey</li>
-                                                                                                                <li><b>½ teaspoon</b> salt</li>
-                                                                                                                <li>Freshly ground pepper, to taste</li>
-                                                                                                                <li><b>1</b> large shallot, finely chopped</li>
-                                                                                                                <li><b>1/4 cup</b> crushed walnuts</li>
-                                                                                                                <li>Little chopped parsley</li>
-                                                                                                                <li>Crumbled goat cheese</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 pounds</b> golden beets (5-6 medium)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup</b> extra-virgin olive oil (some bacon grease works well too)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> sherry vinegar, or white-wine vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ teaspoon</b> Dijon mustard</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ teaspoon</b> honey</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ teaspoon</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Freshly ground pepper, to taste</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large shallot, finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> crushed walnuts</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Little chopped parsley</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Crumbled goat cheese</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -202,7 +208,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Preheat oven to 400°F. Divide beets between 2 pieces of foil; bring edges together and crimp to make packets. Roast until the beets are just tender when pierced with the point of a knife, about 1¼ hours. Unwrap the beets and let cool.</li>

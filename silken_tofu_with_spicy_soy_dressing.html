@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Silken Tofu With Spicy Soy Dressing - Table M</title>
 </head>
 
@@ -180,24 +181,29 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                <b class="sub-title">For the Spicy Soy Dressing:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">For the Spicy Soy Dressing:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>¼ cup</b> soy sauce</li>
-                                                                                                                <li><b>1 tbsp</b> rice vinegar</li>
-                                                                                                                <li><b>1 tbsp</b> sesame oil</li>
-                                                                                                                <li><b>1 tbsp</b> chile oil</li>
-                                                                                                                <li><b>2 tsp</b> granulated sugar</li>
-                                                                                                                <li><b>1 tbsp</b> toasted white sesame seeds</li>
-                                                                                                                <li><b>1</b> scallion, green and white parts, finely sliced</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup</b> soy sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> rice vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> sesame oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> chile oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> granulated sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> toasted white sesame seeds</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> scallion, green and white parts, finely sliced</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For the Tofu:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>2 (14-ounce)</b> blocks silken tofu, cold</li>
-                                                                                                                <li><b>1</b> scallion, green and white parts, thinly sliced</li>
-                                                                                                                <li>Handful of cilantro leaves</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 (14-ounce)</b> blocks silken tofu, cold</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> scallion, green and white parts, thinly sliced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Handful of cilantro leaves</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -206,7 +212,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Make the dressing: Combine the soy sauce, rice vinegar, sesame oil, chile oil, sugar, sesame seeds and scallion in a small bowl. Whisk until the sugar has dissolved.</li>

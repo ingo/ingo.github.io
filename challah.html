@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Challah - Table M</title>
 </head>
 
@@ -180,24 +181,29 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                <b class="sub-title">Dough</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">Dough</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>133g</b> lukewarm water</li>
-                                                                                                                <li><b>74g</b> vegetable oil</li>
-                                                                                                                <li><b>63g</b> honey</li>
-                                                                                                                <li><b>2</b> large eggs</li>
-                                                                                                                <li><b>1</b> large egg yolk (white reserved for glazing)</li>
-                                                                                                                <li><b>540g</b> bread flour (or other high-protein all-purpose flour)</li>
-                                                                                                                <li><b>9g</b> salt</li>
-                                                                                                                <li><b>10g</b> instant yeast</li>
-                                                                                                                <li><b>80g</b> 1:1 starter</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>133g</b> lukewarm water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>74g</b> vegetable oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>63g</b> honey</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> large eggs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large egg yolk (white reserved for glazing)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>540g</b> bread flour (or other high-protein all-purpose flour)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>9g</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>10g</b> instant yeast</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>80g</b> 1:1 starter</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Glaze</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1</b> large egg white, beaten with <b>1 tbsp</b> cold water</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large egg white, beaten with <b>1 tbsp</b> cold water</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -206,7 +212,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Weigh your flour; or measure it by gently spooning it into a cup, then sweeping off any excess.</li>

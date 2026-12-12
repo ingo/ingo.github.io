@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Old Fashioned Onion Rings - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> large onion, cut into 1/4-inch slices</li>
-                                                                                                                <li><b>1 1/4 cups</b> all-purpose flour</li>
-                                                                                                                <li><b>1 teaspoon</b> baking powder</li>
-                                                                                                                <li><b>1 teaspoon</b> salt</li>
-                                                                                                                <li><b>1</b> egg</li>
-                                                                                                                <li><b>1 cup</b> milk, or as needed</li>
-                                                                                                                <li><b>3/4 cup</b> dry bread crumbs</li>
-                                                                                                                <li><b>seasoned salt to taste</b></li>
-                                                                                                                <li><b>1 quart</b> oil for frying, or as needed</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large onion, cut into 1/4-inch slices</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/4 cups</b> all-purpose flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 teaspoon</b> baking powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 teaspoon</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> egg</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> milk, or as needed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 cup</b> dry bread crumbs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>seasoned salt to taste</b></span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 quart</b> oil for frying, or as needed</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Heat the oil in a deep-fryer to 365 degrees F (185 degrees C).</li>

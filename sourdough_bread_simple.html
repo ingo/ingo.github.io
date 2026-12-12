@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Sourdough Bread (Simple) - Table M</title>
 </head>
 
@@ -180,15 +181,20 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>500g</b> type 85 malted flour</li>
-                                                                                                                <li><b>350g</b> water</li>
-                                                                                                                <li><b>80g</b> rye starter @ 100% hydration</li>
-                                                                                                                <li><b>560g</b> type 85 malted flour</li>
-                                                                                                                <li><b>350g</b> water</li>
-                                                                                                                <li><b>80g</b> white starter @ 100% hydration</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>500g</b> type 85 malted flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>350g</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>80g</b> rye starter @ 100% hydration</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>560g</b> type 85 malted flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>350g</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>80g</b> white starter @ 100% hydration</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                 <h4>Day 1: Preparing the Starter</h4>
                                                                                                                                                                                                                                                                                                                         <ul>

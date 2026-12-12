@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Chicken Basque-Style - Table M</title>
 </head>
 
@@ -180,21 +181,26 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> 3-to 3¹½-pound chicken, cut into pieces</li>
-                                                                                                                <li>Coarse salt</li>
-                                                                                                                <li><b>3/4 cup</b> olive oil</li>
-                                                                                                                <li><b>3</b> garlic cloves, minced</li>
-                                                                                                                <li><b>1</b> medium onion, cut into strips</li>
-                                                                                                                <li><b>2</b> red bell peppers, cut into strips</li>
-                                                                                                                <li><b>2</b> medium tomatoes, peeled, seeded, and diced</li>
-                                                                                                                <li>Salt</li>
-                                                                                                                <li><b>1¹½ teaspoons</b> sugar</li>
-                                                                                                                <li><b>1 cup</b> dry white wine</li>
-                                                                                                                <li>juice of <b>¹½</b> lemon</li>
-                                                                                                                <li><b>2 tablespoons</b> chopped flat-leaf parsley</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> 3-to 3¹½-pound chicken, cut into pieces</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Coarse salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 cup</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> garlic cloves, minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> medium onion, cut into strips</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> red bell peppers, cut into strips</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> medium tomatoes, peeled, seeded, and diced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1¹½ teaspoons</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> dry white wine</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>juice of <b>¹½</b> lemon</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> chopped flat-leaf parsley</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -203,7 +209,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Sprinkle the chicken generously with salt. Keep the chicken in the refrigerator or another cool place while you cook the vegetables.</li>

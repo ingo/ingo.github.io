@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Better Chocolate Babka - Table M</title>
 </head>
 
@@ -180,33 +181,38 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>4 1/4 cups</b> all-purpose flour, plus extra for dusting</li>
-                                                                                                                <li><b>1/2 cup</b> granulated sugar</li>
-                                                                                                                <li><b>2 tsp</b> instant yeast</li>
-                                                                                                                <li>Grated zest of half an orange</li>
-                                                                                                                <li><b>3</b> large eggs</li>
-                                                                                                                <li><b>1/2 cup</b> water (cold is fine) and up to <b>1 to 2 tbsp</b> extra, if needed</li>
-                                                                                                                <li><b>3/4 tsp</b> fine sea or table salt</li>
-                                                                                                                <li><b>2/3 cup</b> unsalted butter at room temperature</li>
-                                                                                                                <li>Sunflower or other neutral oil, for greasing</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 1/4 cups</b> all-purpose flour, plus extra for dusting</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> granulated sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> instant yeast</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Grated zest of half an orange</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> large eggs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> water (cold is fine) and up to <b>1 to 2 tbsp</b> extra, if needed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 tsp</b> fine sea or table salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2/3 cup</b> unsalted butter at room temperature</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Sunflower or other neutral oil, for greasing</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Filling</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>4 1/2 ounces</b> dark chocolate (or approximately <b>3/4 cup</b> chocolate chips)</li>
-                                                                                                                <li><b>1/2 cup</b> unsalted butter, cold is fine</li>
-                                                                                                                <li><b>1/2 cup</b> powdered sugar</li>
-                                                                                                                <li><b>1/3 cup</b> cocoa powder</li>
-                                                                                                                <li><b>1/4 tsp</b> cinnamon (optional)</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 1/2 ounces</b> dark chocolate (or approximately <b>3/4 cup</b> chocolate chips)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> unsalted butter, cold is fine</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> powdered sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/3 cup</b> cocoa powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 tsp</b> cinnamon (optional)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Syrup</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1/3 cup</b> water</li>
-                                                                                                                <li><b>6 tbsp</b> granulated sugar</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/3 cup</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 tbsp</b> granulated sugar</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -215,7 +221,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li><p>

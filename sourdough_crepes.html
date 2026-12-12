@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Sourdough Crepes - Table M</title>
 </head>
 
@@ -180,19 +181,24 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>6 Tbsp</b> (100 g) sourdough starter</li>
-                                                                                                                <li><b>2 cups</b> (250 g) all-purpose flour, divided</li>
-                                                                                                                <li><b>2</b> large eggs</li>
-                                                                                                                <li><b>¾ cup plus 1 Tbsp</b> (or more) milk</li>
-                                                                                                                <li><b>3 Tbsp</b> granulated sugar</li>
-                                                                                                                <li><b>½ tsp</b> baking soda</li>
-                                                                                                                <li><b>½ tsp</b> kosher salt</li>
-                                                                                                                <li><b>3 Tbsp</b> unsalted butter, melted, plus more room temperature</li>
-                                                                                                                <li>Grapeseed or vegetable oil (for pan)</li>
-                                                                                                                <li>Jam, crème fraîche, demerara sugar, and/or lox, (for serving; optional)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 Tbsp</b> (100 g) sourdough starter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> (250 g) all-purpose flour, divided</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> large eggs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¾ cup plus 1 Tbsp</b> (or more) milk</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 Tbsp</b> granulated sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tsp</b> baking soda</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tsp</b> kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 Tbsp</b> unsalted butter, melted, plus more room temperature</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Grapeseed or vegetable oil (for pan)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Jam, crème fraîche, demerara sugar, and/or lox, (for serving; optional)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Mix starter, 1 cup plus 6 Tbsp. (172 g total) flour, and ¾ cup plus 1 Tbsp. (193 g) room-temperature water (about 80°F) in a medium bowl until no lumps remain. Cover and let sit at room temperature overnight.</li>

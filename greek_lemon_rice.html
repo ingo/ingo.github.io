@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Greek Lemon Rice - Table M</title>
 </head>
 
@@ -180,19 +181,24 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 cups</b> long grain rice (uncooked)</li>
-                                                                                                                <li>Greek extra virgin olive oil</li>
-                                                                                                                <li><b>1</b> medium yellow onion, chopped (just over 1 cup chopped onions)</li>
-                                                                                                                <li><b>1</b> garlic clove, minced</li>
-                                                                                                                <li><b>½ cup</b> orzo pasta</li>
-                                                                                                                <li><b>2</b> lemons, juice of (PLUS zest of 1 lemon)</li>
-                                                                                                                <li><b>2 cups</b> low sodium broth (chicken or vegetable broth will work)</li>
-                                                                                                                <li>Pinch salt</li>
-                                                                                                                <li>Large handful chopped fresh parsley</li>
-                                                                                                                <li><b>1 tsp</b> dill weed (dry dill)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> long grain rice (uncooked)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Greek extra virgin olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> medium yellow onion, chopped (just over 1 cup chopped onions)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> garlic clove, minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> orzo pasta</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> lemons, juice of (PLUS zest of 1 lemon)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> low sodium broth (chicken or vegetable broth will work)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Pinch salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Large handful chopped fresh parsley</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> dill weed (dry dill)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Wash rice well and then soak it for about 15 to 20 minutes in plenty of cold water (enough to cover the rice by 1 inch). You should be able to easily break a grain of rice by simply placing it between your thumb and index finger. Drain well.</li>

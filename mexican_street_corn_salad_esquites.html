@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Mexican Street Corn Salad (Esquites) - Table M</title>
 </head>
 
@@ -180,20 +181,25 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 tbsp</b> vegetable oil</li>
-                                                                                                                <li><b>4 ears</b> fresh corn, shucked, kernels removed (about 3 cups fresh corn kernels)</li>
-                                                                                                                <li>Kosher salt</li>
-                                                                                                                <li><b>2 tbsp</b> mayonnaise</li>
-                                                                                                                <li><b>2 oz</b> feta or Cotija cheese, finely crumbled</li>
-                                                                                                                <li><b>1/2 cup</b> finely sliced scallions, green parts only</li>
-                                                                                                                <li><b>1/2 cup</b> fresh cilantro leaves, finely chopped</li>
-                                                                                                                <li><b>1</b> jalapeño pepper, seeded and stemmed, finely chopped</li>
-                                                                                                                <li><b>1 to 2</b> medium cloves garlic, pressed or minced on a Microplane grater (about 1 to 2 teaspoons)</li>
-                                                                                                                <li><b>1 tbsp</b> fresh juice from 1 lime</li>
-                                                                                                                <li>Chili powder or hot chili flakes, to taste</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> vegetable oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 ears</b> fresh corn, shucked, kernels removed (about 3 cups fresh corn kernels)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> mayonnaise</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 oz</b> feta or Cotija cheese, finely crumbled</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> finely sliced scallions, green parts only</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> fresh cilantro leaves, finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> jalapeño pepper, seeded and stemmed, finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 to 2</b> medium cloves garlic, pressed or minced on a Microplane grater (about 1 to 2 teaspoons)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> fresh juice from 1 lime</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Chili powder or hot chili flakes, to taste</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -202,7 +208,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Heat oil in a large nonstick skillet or wok over high heat until shimmering. Add corn kernels, season to taste with salt, toss once or twice, and cook without moving until charred on one side, about 2 minutes. Toss corn, stir, and repeat until charred on second side, about 2 minutes longer. Continue tossing and charring until corn is well charred all over, about 10 minutes total. Transfer to a large bowl.</li>

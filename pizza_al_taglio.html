@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Pizza al taglio - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>200g</b> starter (100% hydration)</li>
-                                                                                                                <li><b>464g</b> water</li>
-                                                                                                                <li><b>600g</b> flour</li>
-                                                                                                                <li><b>5.5g</b> instant yeast (for long fermentation)</li>
-                                                                                                                <li><b>8.5g</b> instant yeast (for same day)</li>
-                                                                                                                <li><b>21g</b> salt</li>
-                                                                                                                <li><b>50g</b> water</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>200g</b> starter (100% hydration)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>464g</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>600g</b> flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>5.5g</b> instant yeast (for long fermentation)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8.5g</b> instant yeast (for same day)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>21g</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>50g</b> water</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -198,7 +204,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Combine the starter, water, and flour in a large bowl. Mix until no dry flour remains. Let rest for 30 minutes.</li>

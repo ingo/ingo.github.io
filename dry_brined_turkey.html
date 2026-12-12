@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Dry-Brined Turkey - Table M</title>
 </head>
 
@@ -184,18 +185,23 @@
                                                                                                                                                             <div data-brine-widget data-category="Poultry" data-cut="Whole Bird" data-mode="dry" data-default-weight="" data-default-weight-unit="" data-salt-type=""></div>
                                                                                                     </div>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> 12- to 16-pound turkey, preferably a heritage or pasture raised bird</li>
-                                                                                                                <li>Kosher salt</li>
-                                                                                                                <li><b>1 tbsp</b> black pepper</li>
-                                                                                                                <li><b>10</b> sprigs fresh thyme</li>
-                                                                                                                <li><b>½</b> bunch flat-leaf parsley</li>
-                                                                                                                <li><b>2</b> small onions, halved</li>
-                                                                                                                <li><b>2</b> small apples, cored and halved</li>
-                                                                                                                <li><b>½ cup</b> unsalted butter, softened</li>
-                                                                                                                <li><b>2 cups</b> white wine (see tip)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> 12- to 16-pound turkey, preferably a heritage or pasture raised bird</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>10</b> sprigs fresh thyme</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½</b> bunch flat-leaf parsley</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> small onions, halved</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> small apples, cored and halved</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> unsalted butter, softened</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> white wine (see tip)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -204,7 +210,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Two days before serving, rinse turkey and pat dry. Rub all over with kosher salt, slipping salt under skin where possible and rubbing some into cavities. Use about 1 tablespoon per 4 pounds of bird.</li>

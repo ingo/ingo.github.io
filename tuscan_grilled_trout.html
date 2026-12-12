@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Tuscan Grilled Trout - Table M</title>
 </head>
 
@@ -180,17 +181,22 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1/4 cup</b> olive oil</li>
-                                                                                                                <li><b>1</b> clove garlic, cut into thin slices</li>
-                                                                                                                <li><b>1/2 tsp</b> dried sage</li>
-                                                                                                                <li><b>1/2 tsp</b> dried rosemary, crumbled</li>
-                                                                                                                <li><b>2 tbsp</b> wine vinegar</li>
-                                                                                                                <li><b>1/2 tsp</b> salt</li>
-                                                                                                                <li><b>1/4 tsp</b> fresh-ground black pepper</li>
-                                                                                                                <li><b>8</b> trout fillets (about 2 pounds in all)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> clove garlic, cut into thin slices</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> dried sage</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> dried rosemary, crumbled</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> wine vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 tsp</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 tsp</b> fresh-ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8</b> trout fillets (about 2 pounds in all)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -199,7 +205,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Light the grill or heat the broiler. In a small stainless-steel saucepan, combine the oil, garlic, sage, and rosemary. Cook over moderately low heat until the garlic just starts to brown, about 2 minutes. Remove from the heat and immediately stir in the vinegar, 1/4 teaspoon of the salt, and the pepper.</li>

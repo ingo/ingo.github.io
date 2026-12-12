@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Healthy Duck Noodle Soup - Table M</title>
 </head>
 
@@ -180,29 +181,34 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>250g</b> duck breast, skinless</li>
-                                                                                                                <li><b>120g</b> dried yellow egg noodles, thin or thick, but you can use wheat noodles if you prefer</li>
-                                                                                                                <li>small handful of fresh bean sprouts, or small handful of finely sliced iceberg lettuce</li>
-                                                                                                                <li>For the broth:</li>
-                                                                                                                <li><b>2</b> star anise, or a pinch of ground aniseed</li>
-                                                                                                                <li><b>½ tbsp</b> ground cinnamon</li>
-                                                                                                                <li><b>½ tsp</b> Chinese five-spice powder</li>
-                                                                                                                <li><b>1 tsp</b> ginger paste, or 2.5cm piece of fresh root ginger</li>
-                                                                                                                <li><b>1 tsp</b> garlic paste, or 2 garlic cloves, crushed and chopped</li>
-                                                                                                                <li><b>½ tsp</b> sea salt</li>
-                                                                                                                <li><b>1 tsp</b> finely ground black pepper</li>
-                                                                                                                <li><b>1 tbsp</b> dark soy sauce</li>
-                                                                                                                <li><b>1 tbsp</b> light soy sauce</li>
-                                                                                                                <li><b>½ tbsp</b> fish sauce</li>
-                                                                                                                <li><b>1 tbsp</b> honey or agave syrup</li>
-                                                                                                                <li><b>900ml</b> boiling water</li>
-                                                                                                                <li>For the toppings:</li>
-                                                                                                                <li>small handful of fresh coriander (cilantro), roughly chopped</li>
-                                                                                                                <li><b>1</b> spring onion (scallion), finely chopped</li>
-                                                                                                                <li><b>1 tbsp</b> fried crispy garlic or onions (optional)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>250g</b> duck breast, skinless</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>120g</b> dried yellow egg noodles, thin or thick, but you can use wheat noodles if you prefer</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>small handful of fresh bean sprouts, or small handful of finely sliced iceberg lettuce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>For the broth:</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> star anise, or a pinch of ground aniseed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tbsp</b> ground cinnamon</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tsp</b> Chinese five-spice powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> ginger paste, or 2.5cm piece of fresh root ginger</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> garlic paste, or 2 garlic cloves, crushed and chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tsp</b> sea salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> finely ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> dark soy sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> light soy sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tbsp</b> fish sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> honey or agave syrup</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>900ml</b> boiling water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>For the toppings:</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>small handful of fresh coriander (cilantro), roughly chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> spring onion (scallion), finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> fried crispy garlic or onions (optional)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -211,7 +217,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Put all the broth ingredients into a medium-sized saucepan over a medium–high heat and add the duck breast.</li>

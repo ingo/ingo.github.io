@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Lomi Lomi Salmon - Table M</title>
 </head>
 
@@ -180,13 +181,18 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1/2 pound</b> salted salmon (if you can’t find salted salmon, make your own!)</li>
-                                                                                                                <li><b>2</b> medium tomatoes</li>
-                                                                                                                <li><b>1</b> large sweet onion</li>
-                                                                                                                <li><b>6 stalks</b> green onion</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 pound</b> salted salmon (if you can’t find salted salmon, make your own!)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> medium tomatoes</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large sweet onion</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 stalks</b> green onion</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -195,7 +201,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                 <h4>Lomi lomi: 1. Dice all the ingredients (salted salmon, tomatoes, onions, and green onions) separately. You want small, bite-sized pieces, think pencil eraser size. 2. Put it all together into a big bowl. 3. Lomi aka gently knead the ingredients together until well mixed. There is no need to salt or season because the salmon is already salted. 4. Eat and enjoy!</h4>
                                                                                                                                                                                                                                                                     <h4>Salted salmon: 1. Get a nice half-pound salmon filet. Clean and pat dry. 2. Cover both sides of the salmon with Hawaiian sea salt. 3. Put the salted salmon in a shallow bowl and wrap with plastic. 4. Refrigerate for three days (you’re curing the salmon). And tadah, salted salmon. 5. Before using it to make lomi lomi salmon: wash the salmon and soak in a bowl of cold water for an hour. Then pat dry, and chop away.</h4>

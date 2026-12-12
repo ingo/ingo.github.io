@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Linguine With Crisp Chickpeas and Rosemary - Table M</title>
 </head>
 
@@ -180,19 +181,24 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>½ cup</b> extra-virgin olive oil, plus more for serving</li>
-                                                                                                                <li><b>8</b> fresh rosemary sprigs</li>
-                                                                                                                <li>Kosher salt and black pepper</li>
-                                                                                                                <li><b>1 pound</b> linguine or other long noodle</li>
-                                                                                                                <li><b>3 tbsp</b> unsalted butter</li>
-                                                                                                                <li><b>3</b> garlic cloves, peeled and smashed</li>
-                                                                                                                <li><b>1 (14-ounce)</b> can chickpeas, rinsed, drained and patted very dry</li>
-                                                                                                                <li><b>½ cup</b> coarsely chopped parsley</li>
-                                                                                                                <li><b>1</b> lemon, cut into wedges</li>
-                                                                                                                <li>Freshly grated Parmesan or pecorino, for serving (optional)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> extra-virgin olive oil, plus more for serving</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8</b> fresh rosemary sprigs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Kosher salt and black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 pound</b> linguine or other long noodle</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp</b> unsalted butter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> garlic cloves, peeled and smashed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 (14-ounce)</b> can chickpeas, rinsed, drained and patted very dry</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> coarsely chopped parsley</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> lemon, cut into wedges</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Freshly grated Parmesan or pecorino, for serving (optional)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Bring a large pot of heavily salted water (2 heaping tablespoons kosher salt to about 7 quarts water) to a boil. Meanwhile, make the rosemary oil: Pat the rosemary dry with a kitchen towel. In a large Dutch oven or skillet big enough to hold all the pasta, warm the oil over medium heat. Once shimmering, add the rosemary sprigs and fry, flipping once, until sizzling subsides and leaves are crisp, 3 or 4 minutes.</li>

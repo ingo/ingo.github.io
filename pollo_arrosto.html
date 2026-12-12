@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Pollo Arrosto - Table M</title>
 </head>
 
@@ -180,23 +181,28 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> 4 1/2- to 5-pound free-range roasting chicken with giblets</li>
-                                                                                                                <li><b>1</b> medium onion, finely chopped</li>
-                                                                                                                <li><b>1</b> garlic clove, finely minced</li>
-                                                                                                                <li><b>3 tbsp</b> extra virgin olive oil</li>
-                                                                                                                <li><b>1 cup</b> plain unflavored bread crumbs, preferably freshly grated</li>
-                                                                                                                <li><b>1 tbsp</b> coarsely chopped capers</li>
-                                                                                                                <li><b>1/4 cup</b> finely minced flat-leaf parsley</li>
-                                                                                                                <li><b>2 tbsp</b> freshly grated pecorino or Parmigiano-Reggiano</li>
-                                                                                                                <li><b>2 oz</b> Genoa salami, finely chopped</li>
-                                                                                                                <li><b>1</b> large egg</li>
-                                                                                                                <li><b>1</b> garlic clove, thinly sliced</li>
-                                                                                                                <li><b>8</b> whole leaves flat-leaf parsley</li>
-                                                                                                                <li><b>To taste</b> Sea salt and freshly ground black pepper</li>
-                                                                                                                <li><b>1 cup + 2 tbsp</b> dry white wine, at room temperature, for deglazing</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> 4 1/2- to 5-pound free-range roasting chicken with giblets</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> medium onion, finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> garlic clove, finely minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp</b> extra virgin olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> plain unflavored bread crumbs, preferably freshly grated</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> coarsely chopped capers</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> finely minced flat-leaf parsley</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> freshly grated pecorino or Parmigiano-Reggiano</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 oz</b> Genoa salami, finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> large egg</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> garlic clove, thinly sliced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8</b> whole leaves flat-leaf parsley</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>To taste</b> Sea salt and freshly ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup + 2 tbsp</b> dry white wine, at room temperature, for deglazing</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -205,7 +211,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Preheat the oven to 400 degrees F.</li>

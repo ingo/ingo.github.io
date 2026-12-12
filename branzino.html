@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Branzino - Table M</title>
 </head>
 
@@ -180,22 +181,27 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 pound</b> whole branzino, gutted and scaled</li>
-                                                                                                                <li><b>2</b> garlic cloves, crushed</li>
-                                                                                                                <li><b>½-inch knob</b> ginger, sliced</li>
-                                                                                                                <li><b>1</b> shallot, sliced</li>
-                                                                                                                <li><b>½ stalk</b> lemongrass, rough cut</li>
-                                                                                                                <li><b>4</b> Thai chilis, halved</li>
-                                                                                                                <li><b>1 cup</b> Shaoxing wine</li>
-                                                                                                                <li><b>¼ cup</b> fish sauce</li>
-                                                                                                                <li><b>½ cup</b> honey</li>
-                                                                                                                <li><b>½ cup</b> rice wine vinegar</li>
-                                                                                                                <li><b>½ cup</b> cornstarch</li>
-                                                                                                                <li><b>½ cup</b> rice flour</li>
-                                                                                                                <li><b>1 quart</b> vegetable oil for frying</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 pound</b> whole branzino, gutted and scaled</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> garlic cloves, crushed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½-inch knob</b> ginger, sliced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> shallot, sliced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ stalk</b> lemongrass, rough cut</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> Thai chilis, halved</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> Shaoxing wine</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup</b> fish sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> honey</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> rice wine vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> cornstarch</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> rice flour</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 quart</b> vegetable oil for frying</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -204,7 +210,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Heat 1½ inches of vegetable oil 350-360°F. Place a sheet tray with a wire rack or lined with paper towels next to your frying station so you can easily remove the fish from the wok after frying.</li>

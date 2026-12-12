@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Paella del Movida - Table M</title>
 </head>
 
@@ -180,30 +181,35 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1.5 kg</b> farmed white rabbit</li>
-                                                                                                                <li><b>6</b> garlic cloves, unpeeled</li>
-                                                                                                                <li><b>3</b> rosemary sprigs</li>
-                                                                                                                <li><b>1.5 litres</b> olive oil</li>
-                                                                                                                <li><b>200 g</b> mussels</li>
-                                                                                                                <li><b>12</b> raw king prawns (shrimp)</li>
-                                                                                                                <li><b>60 ml</b> extra virgin olive oil</li>
-                                                                                                                <li>pinch of saffron threads</li>
-                                                                                                                <li><b>1 tbsp</b> thyme leaves, chopped</li>
-                                                                                                                <li><b>1 tsp</b> chopped rosemary</li>
-                                                                                                                <li><b>2</b> garlic cloves, extra, finely chopped</li>
-                                                                                                                <li><b>400 g</b> Calasparra rice</li>
-                                                                                                                <li><b>250 g</b> sofrito</li>
-                                                                                                                <li><b>125 ml</b> dry white wine</li>
-                                                                                                                <li><b>1.25 litres</b> hot fish stock</li>
-                                                                                                                <li><b>600 g</b> periwinkles or snails, rinsed (optional)</li>
-                                                                                                                <li><b>200 g</b> firm-fleshed fish such as marlin, swordfish or tuna, cut into 2.5 cm pieces</li>
-                                                                                                                <li><b>100 g</b> cleaned squid, cut into 5 mm strips</li>
-                                                                                                                <li><b>185 g</b> green beans, broad (fava) beans or peas (optional)</li>
-                                                                                                                <li><b>2 tbsp</b> chopped flat-leaf (Italian) parsley, to garnish</li>
-                                                                                                                <li><b>2</b> lemons, halved</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1.5 kg</b> farmed white rabbit</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6</b> garlic cloves, unpeeled</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> rosemary sprigs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1.5 litres</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>200 g</b> mussels</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>12</b> raw king prawns (shrimp)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>60 ml</b> extra virgin olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>pinch of saffron threads</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> thyme leaves, chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> chopped rosemary</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> garlic cloves, extra, finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>400 g</b> Calasparra rice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>250 g</b> sofrito</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>125 ml</b> dry white wine</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1.25 litres</b> hot fish stock</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>600 g</b> periwinkles or snails, rinsed (optional)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>200 g</b> firm-fleshed fish such as marlin, swordfish or tuna, cut into 2.5 cm pieces</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>100 g</b> cleaned squid, cut into 5 mm strips</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>185 g</b> green beans, broad (fava) beans or peas (optional)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> chopped flat-leaf (Italian) parsley, to garnish</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> lemons, halved</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -212,7 +218,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Preheat the oven to 140°C (275°F/Gas 1).</li>

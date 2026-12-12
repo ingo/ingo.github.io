@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Smoked Turkey - Table M</title>
 </head>
 
@@ -180,17 +181,22 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> turkey (if fresh, see Brining A Turkey, otherwise basted). No bigger than 14lbs.</li>
-                                                                                                                <li><b>2</b> onions, chopped roughly</li>
-                                                                                                                <li><b>2</b> carrots, chopped roughly</li>
-                                                                                                                <li><b>1</b> celery stalk, chopped roughly</li>
-                                                                                                                <li>boiling water</li>
-                                                                                                                <li>apple or hickory smoking chips, soaked in water at least 30 mins</li>
-                                                                                                                <li><b>10-20 lbs</b> charcoal briquettes</li>
-                                                                                                                <li>water smoker</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> turkey (if fresh, see Brining A Turkey, otherwise basted). No bigger than 14lbs.</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> onions, chopped roughly</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> carrots, chopped roughly</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> celery stalk, chopped roughly</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>boiling water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>apple or hickory smoking chips, soaked in water at least 30 mins</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>10-20 lbs</b> charcoal briquettes</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>water smoker</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -199,7 +205,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Food safety is of primary concern when smoking turkey. Turkey breasts, drumsticks, wings and whole turkeys are all suited for smoking, although for safety’s sake, stick with whole turkeys that weigh 12 pounds or less. A larger turkey remains in the “Danger Zone” - between 40° F and 140° F for too long.</li>

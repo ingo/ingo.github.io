@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>My Favorite Seafood Pasta - Table M</title>
 </head>
 
@@ -180,36 +181,41 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                <b class="sub-title">Broth Base</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">Broth Base</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li>Leftover <b>seafood boil broth</b> (strained), about <b>2-3 cups</b> total. Save the rest for another use.</li>
-                                                                                                                <li><b>2 tbsp</b> olive oil</li>
-                                                                                                                <li><b>2 cloves</b> garlic, smashed or minced</li>
-                                                                                                                <li><b>½ cup</b> dry white wine</li>
-                                                                                                                <li><b>20</b> cherry tomatoes, halved</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Leftover <b>seafood boil broth</b> (strained), about <b>2-3 cups</b> total. Save the rest for another use.</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cloves</b> garlic, smashed or minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> dry white wine</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>20</b> cherry tomatoes, halved</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Aromatics &amp; Flavor</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1/4 medium</b> onion, thinly sliced</li>
-                                                                                                                <li><b>1/2 small</b> carrot, peeled and finely chopped</li>
-                                                                                                                <li><b>2 tbsp</b> chopped parsley</li>
-                                                                                                                <li>Black pepper, to taste</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 medium</b> onion, thinly sliced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 small</b> carrot, peeled and finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> chopped parsley</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Black pepper, to taste</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Pasta &amp; Seafood</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1 lb</b> spaghetti or linguine</li>
-                                                                                                                <li><b>¾–1 lb</b> shrimp, peeled and deveined</li>
-                                                                                                                <li><b>1 lb</b> mussels, scrubbed and debearded (optional)</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 lb</b> spaghetti or linguine</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¾–1 lb</b> shrimp, peeled and deveined</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 lb</b> mussels, scrubbed and debearded (optional)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">Optional Finishers</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li>Extra parsley, chopped</li>
-                                                                                                                <li>Lemon wedges</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Extra parsley, chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Lemon wedges</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -218,7 +224,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Warm the leftover seafood boil broth in a small pot over low heat. Add the onion, carrot, and parsley and let it gently simmer for 10 minutes to re-open the aromatics. Strain and keep hot. You should have about 3–4 cups total.</li>

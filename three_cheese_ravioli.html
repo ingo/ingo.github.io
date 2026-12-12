@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Three-Cheese Ravioli - Table M</title>
 </head>
 
@@ -180,17 +181,22 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2</b> eggs</li>
-                                                                                                                <li><b>1 cup</b> ricotta</li>
-                                                                                                                <li><b>1 cup</b> mozzarella (grated)</li>
-                                                                                                                <li><b>1/4 cup</b> parmesan cheese (finely grated)</li>
-                                                                                                                <li><b>2 tablespoons</b> fresh thyme</li>
-                                                                                                                <li><b>1/2 teaspoon</b> plus <b>1 tablespoon</b> salt (divided)</li>
-                                                                                                                <li><b>2 to 4 tablespoons</b> all-purpose flour (for dusting)</li>
-                                                                                                                <li><b>1</b> recipe for homemade pasta dough</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> eggs</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> ricotta</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> mozzarella (grated)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> parmesan cheese (finely grated)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> fresh thyme</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 teaspoon</b> plus <b>1 tablespoon</b> salt (divided)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 to 4 tablespoons</b> all-purpose flour (for dusting)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> recipe for homemade pasta dough</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -199,7 +205,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>In a medium bowl, beat the eggs with a whisk or a fork.</li>

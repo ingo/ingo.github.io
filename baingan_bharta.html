@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Baingan Bharta - Table M</title>
 </head>
 
@@ -180,21 +181,26 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> medium-sized eggplant, roasted and peeled</li>
-                                                                                                                <li><b>2 tbsp.</b> ghee or vegetable oil</li>
-                                                                                                                <li><b>1-2 tsp.</b> hot green chiles, seeded and minced</li>
-                                                                                                                <li><b>1/4 tsp</b> yellow asafetida powder</li>
-                                                                                                                <li><b>1 tsp.</b> cumin seeds</li>
-                                                                                                                <li><b>1 tsp.</b> ground coriander</li>
-                                                                                                                <li><b>1 tsp.</b> salt</li>
-                                                                                                                <li><b>2 tbsp.</b> chopped cilantro</li>
-                                                                                                                <li><b>2 tbsp.</b> chopped mint (optional)</li>
-                                                                                                                <li><b>2/3 cup</b> plain yogurt</li>
-                                                                                                                <li><b>1 tsp.</b> Garam Masala</li>
-                                                                                                                <li>sprinkle smoked salt</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> medium-sized eggplant, roasted and peeled</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp.</b> ghee or vegetable oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1-2 tsp.</b> hot green chiles, seeded and minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 tsp</b> yellow asafetida powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp.</b> cumin seeds</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp.</b> ground coriander</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp.</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp.</b> chopped cilantro</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp.</b> chopped mint (optional)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2/3 cup</b> plain yogurt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp.</b> Garam Masala</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>sprinkle smoked salt</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -203,7 +209,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Coarsely chop the eggplant pulp.</li>

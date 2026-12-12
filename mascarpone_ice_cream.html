@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Mascarpone Ice Cream - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2 cups</b> whole milk</li>
-                                                                                                                <li><b>1 tablespoon</b> plus one teaspoon cornstarch</li>
-                                                                                                                <li><b>1/2 cup</b> mascarpone cheese</li>
-                                                                                                                <li><b>1 and 1/2 ounces</b> cream cheese (3 tablespoons), room temperature</li>
-                                                                                                                <li><b>1/2 teaspoon</b> vanilla bean paste (or vanilla extract)</li>
-                                                                                                                <li><b>1/4 teaspoon</b> fine sea salt</li>
-                                                                                                                <li><b>1 and 1/4 cups</b> heavy cream</li>
-                                                                                                                <li><b>2/3 cups</b> granulated sugar</li>
-                                                                                                                <li><b>1/4 cup</b> light corn syrup</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 cups</b> whole milk</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tablespoon</b> plus one teaspoon cornstarch</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> mascarpone cheese</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 and 1/2 ounces</b> cream cheese (3 tablespoons), room temperature</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 teaspoon</b> vanilla bean paste (or vanilla extract)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 teaspoon</b> fine sea salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 and 1/4 cups</b> heavy cream</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2/3 cups</b> granulated sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> light corn syrup</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>In a very small bowl, stir together <b>2 tablespoons</b> of the milk with all of the cornstarch until smooth (this is the “slurry”).</li>

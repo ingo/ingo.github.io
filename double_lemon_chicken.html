@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Double Lemon Chicken - Table M</title>
 </head>
 
@@ -180,39 +181,44 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                <b class="sub-title">For the Chicken:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">For the Chicken:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>2 medium</b> egg whites (About 2 ounces/60 grams) (save the yolks for another use)</li>
-                                                                                                                <li><b>2 tbsp</b> soy sauce</li>
-                                                                                                                <li><b>2 tbsp</b> cornstarch (cornflour)</li>
-                                                                                                                <li>Salt and black pepper</li>
-                                                                                                                <li><b>4 large</b> boneless, skinless chicken breasts</li>
-                                                                                                                <li><b>⅓ cup/80 ml</b> neutral oil, such as sunflower oil</li>
-                                                                                                                <li><b>1</b> spring onion, trimmed and finely sliced at an angle</li>
-                                                                                                                <li><b>1 tbsp (about 5 grams)</b> roughly chopped cilantro (coriander) leaves</li>
-                                                                                                                <li><b>2 tbsp</b> lemon juice (from 1 to 2 lemons)</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 medium</b> egg whites (About 2 ounces/60 grams) (save the yolks for another use)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> soy sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> cornstarch (cornflour)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt and black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4 large</b> boneless, skinless chicken breasts</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>⅓ cup/80 ml</b> neutral oil, such as sunflower oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> spring onion, trimmed and finely sliced at an angle</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp (about 5 grams)</b> roughly chopped cilantro (coriander) leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> lemon juice (from 1 to 2 lemons)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For the Cheater’s Preserved Lemon Paste:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1 large</b> unwaxed (or well-scrubbed) lemon (about 4 ounces/150 grams), ends trimmed and discarded, then cut into 1/4-inch / 1/2-centimeter-thick rounds, seeds (pips) removed</li>
-                                                                                                                <li><b>¼ cup/60 ml</b> lemon juice (from 2 lemons)</li>
-                                                                                                                <li><b>2 tsp</b> flaky sea salt</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 large</b> unwaxed (or well-scrubbed) lemon (about 4 ounces/150 grams), ends trimmed and discarded, then cut into 1/4-inch / 1/2-centimeter-thick rounds, seeds (pips) removed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup/60 ml</b> lemon juice (from 2 lemons)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> flaky sea salt</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For the Lemon Sauce:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>3 cups/700 ml</b> chicken stock</li>
-                                                                                                                <li><b>1 ½ tbsp/25 grams</b> unsalted butter</li>
-                                                                                                                <li><b>2</b> garlic cloves, peeled and minced</li>
-                                                                                                                <li><b>1 tbsp</b> superfine sugar (caster sugar), or granulated sugar</li>
-                                                                                                                <li><b>⅛ tsp</b> ground turmeric</li>
-                                                                                                                <li><b>1 ½ tsp</b> cumin seeds, toasted and roughly crushed in a mortar and pestle</li>
-                                                                                                                <li><b>1 ½ tbsp</b> cornstarch (cornflour)</li>
-                                                                                                                <li><b>2 tbsp</b> lemon juice (from 1 to 2 lemons)</li>
-                                                                                                                <li>Salt and black pepper</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 cups/700 ml</b> chicken stock</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ½ tbsp/25 grams</b> unsalted butter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> garlic cloves, peeled and minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> superfine sugar (caster sugar), or granulated sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>⅛ tsp</b> ground turmeric</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ½ tsp</b> cumin seeds, toasted and roughly crushed in a mortar and pestle</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ½ tbsp</b> cornstarch (cornflour)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> lemon juice (from 1 to 2 lemons)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt and black pepper</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -221,7 +227,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Prepare the chicken: In a large bowl, whisk together the egg whites, soy sauce, cornstarch (cornflour), 1/2 teaspoon salt and a good grind of pepper just until there aren’t any lumps, about 30 seconds. Working one breast at a time, place the chicken between 2 pieces of parchment paper and use a meat mallet (or the bottom of a pan) to pound the chicken evenly so it’s a scant 1/2-inch/1-centimeter thick. Transfer to the egg white bowl and continue with the remaining. Stir everything together gently to coat, and refrigerate to marinate for at least an hour (or overnight if you’re getting ahead).</li>

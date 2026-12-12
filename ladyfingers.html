@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Ladyfingers - Table M</title>
 </head>
 
@@ -180,13 +181,18 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>3</b> Eggs, separated</li>
-                                                                                                                <li><b>6 tbs</b> granulated sugar</li>
-                                                                                                                <li><b>3/4 c</b> cake flour, sifted</li>
-                                                                                                                <li><b>6 tbs</b> Confectioner’s Sugar</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> Eggs, separated</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 tbs</b> granulated sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 c</b> cake flour, sifted</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 tbs</b> Confectioner’s Sugar</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -195,7 +201,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Preheat the oven to 350 degrees, then brush 2 baking sheets with softened butter and line with parchment paper. A Silpat works well too.</li>

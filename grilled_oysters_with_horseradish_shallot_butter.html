@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Grilled Oysters with Horseradish-Shallot Butter - Table M</title>
 </head>
 
@@ -180,21 +181,26 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">For the oysters</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">For the oysters</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>24</b> fresh oysters, scrubbed clean</li>
-                                                                                                                <li>Lemon wedges, for serving</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>24</b> fresh oysters, scrubbed clean</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Lemon wedges, for serving</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For the horseradish-shallot butter</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1/4 cup</b> (1/2 stick) unsalted butter, softened</li>
-                                                                                                                <li><b>2 tbsp</b> prepared horseradish (more if you like a kick)</li>
-                                                                                                                <li><b>1</b> small shallot, finely minced</li>
-                                                                                                                <li><b>1–2 tsp</b> lemon juice</li>
-                                                                                                                <li>Salt and freshly ground black pepper to taste</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> (1/2 stick) unsalted butter, softened</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> prepared horseradish (more if you like a kick)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> small shallot, finely minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1–2 tsp</b> lemon juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt and freshly ground black pepper to taste</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -203,7 +209,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>In a small bowl, combine the softened butter, prepared horseradish, minced shallot, lemon juice, salt, and pepper. Mix well until smooth. Refrigerate while you prepare the oysters so the flavors meld.</li>

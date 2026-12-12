@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Pizza Toppings - Table M</title>
 </head>
 
@@ -180,9 +181,14 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                <b class="sub-title">Classic: * Tomato sauce * 1 ball Fresh mozzarella (drained)</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">Classic: * Tomato sauce * 1 ball Fresh mozzarella (drained)</b>
                                                                                                                                                                                                                                                                     <b class="sub-title">Pork BBQ: * Grilled pork * TJ Korean BBQ sauce * Cheddar cheese * Parmesan cheese * Green onions * Fresh cilantro</b>
                                                                                                                                                                                                                                                                     <b class="sub-title">Garlic Cream Sauce: * Garlic cream sauce * Ricotta cheese * Green onions * Smoked salmon (laid over at the end)</b>
                                                                                                                                                                                                                                                                     <p></p>
@@ -191,7 +197,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Choose your desired pizza base.</li>

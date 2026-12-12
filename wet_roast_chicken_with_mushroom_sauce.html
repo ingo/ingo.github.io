@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Wet Roast Chicken with Mushroom Sauce - Table M</title>
 </head>
 
@@ -180,19 +181,24 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1</b> 4 lb. roasting chicken</li>
-                                                                                                                <li><b>1</b> medium onion, diced</li>
-                                                                                                                <li><b>2</b> medium carrots, peeled and cut into 1/4" rounds</li>
-                                                                                                                <li><b>2</b> stalks celery, diced</li>
-                                                                                                                <li><b>4</b> cloves garlic, smashed with the side of a knife</li>
-                                                                                                                <li><b>3-4 cups</b> chicken stock</li>
-                                                                                                                <li><b>1/2 lb.</b> mushrooms, cleaned and chopped in half</li>
-                                                                                                                <li><b>3 tbsp.</b> olive oil, 2 for pot, 1 for chicken</li>
-                                                                                                                <li><b>2 tsp.</b> paprika</li>
-                                                                                                                <li><b>to taste</b> salt</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> 4 lb. roasting chicken</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> medium onion, diced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> medium carrots, peeled and cut into 1/4" rounds</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> stalks celery, diced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> cloves garlic, smashed with the side of a knife</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3-4 cups</b> chicken stock</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 lb.</b> mushrooms, cleaned and chopped in half</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp.</b> olive oil, 2 for pot, 1 for chicken</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp.</b> paprika</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>to taste</b> salt</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Preheat oven to 375 degrees. Place rack on bottom shelf.</li>

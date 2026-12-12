@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Tamales - Table M</title>
 </head>
 
@@ -180,15 +181,20 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1/2 cup</b> of chilled vegetable shortening, plus <b>1/2 cup</b> butter (firm)</li>
-                                                                                                                <li><b>1 1/2 teaspoons</b> baking powder</li>
-                                                                                                                <li><b>3 cups</b> (1 1/2 pounds) fresh ground masa</li>
-                                                                                                                <li>About <b>1 cup</b> cool chicken broth, plus up to <b>1/2 cup</b> more for second beating</li>
-                                                                                                                <li><b>1 cup</b> cooked sweet corn kernels</li>
-                                                                                                                <li>Salt, about <b>2 teaspoons</b></li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> of chilled vegetable shortening, plus <b>1/2 cup</b> butter (firm)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 teaspoons</b> baking powder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 cups</b> (1 1/2 pounds) fresh ground masa</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>About <b>1 cup</b> cool chicken broth, plus up to <b>1/2 cup</b> more for second beating</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> cooked sweet corn kernels</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Salt, about <b>2 teaspoons</b></span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>With an electric mixer, beat the shortening/butter combination with the baking powder until light, about 1 minute. Continue beating as you add the masa in three additions.</li>

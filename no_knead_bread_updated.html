@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>No-Knead Bread (Updated) - Table M</title>
 </head>
 
@@ -180,15 +181,20 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>400 grams</b> bread flour (about 2 2/3 level cups; see Tip)</li>
-                                                                                                                <li><b>8 grams</b> salt (about 1 1/2 teaspoons table salt, 2 teaspoons Morton kosher salt or 2 1/2 teaspoons Diamond Crystal kosher salt)</li>
-                                                                                                                <li><b>2 grams</b> instant or “rapid rise” yeast (about 1/2 teaspoon; see Tip)</li>
-                                                                                                                <li><b>280 grams</b> warm water (about 1 cup plus 3 tablespoons; see Tip)</li>
-                                                                                                                <li><b>⅛ teaspoon</b> white vinegar or lemon juice</li>
-                                                                                                                <li>Rice flour or extra bread flour, for dusting</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>400 grams</b> bread flour (about 2 2/3 level cups; see Tip)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>8 grams</b> salt (about 1 1/2 teaspoons table salt, 2 teaspoons Morton kosher salt or 2 1/2 teaspoons Diamond Crystal kosher salt)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 grams</b> instant or “rapid rise” yeast (about 1/2 teaspoon; see Tip)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>280 grams</b> warm water (about 1 cup plus 3 tablespoons; see Tip)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>⅛ teaspoon</b> white vinegar or lemon juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Rice flour or extra bread flour, for dusting</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -197,7 +203,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Mix the dough: Combine the flour, salt and yeast in a large bowl and mix with your hands until mostly homogenous. Combine the water and vinegar or lemon juice, then add to the bowl. Form one hand into a stiff claw, and stir with it until no dry flour remains and the dough forms a sticky, shaggy ball. Roll the ball around the bowl until most of the dough is part of the same large mass. The mixing process should take no more than 30 to 45 seconds.</li>

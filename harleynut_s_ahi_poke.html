@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Harleynut’s Ahi Poké - Table M</title>
 </head>
 
@@ -180,26 +181,31 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1kg</b> sashimi-grade Ahi (tuna)</li>
-                                                                                                                <li><b>1</b> baby carrot finely julienned for garnish</li>
-                                                                                                                <li><b>2</b> eschallot onions finely julienned</li>
-                                                                                                                <li><b>1</b> salad onion (Pacific or Maui onion preferred but rarely obtainable here), diced</li>
-                                                                                                                <li><b>1</b> spring onion, finely sliced for garnish</li>
-                                                                                                                <li><b>1 tsp</b> ginger (fresh grated preferred or jar minced)</li>
-                                                                                                                <li><b>2 tsp</b> minced garlic (fresh grated preferred or jar minced)</li>
-                                                                                                                <li><b>1/4 cup</b> dark soy sauce</li>
-                                                                                                                <li><b>1/4 cup</b> light soy sauce</li>
-                                                                                                                <li><b>1 tbsp</b> sesame oil</li>
-                                                                                                                <li><b>2 tsp</b> toasted sesame seeds (I like more, depends on personal taste)</li>
-                                                                                                                <li><b>1 cup</b> fresh mung bean sprouts (not canned - urgh!)</li>
-                                                                                                                <li><b>1 cup</b> fresh snow pea sprouts for garnish</li>
-                                                                                                                <li>“squirt to taste” of sriracha chilli sauce</li>
-                                                                                                                <li>“small squeeze” of wasabi paste (not too much)</li>
-                                                                                                                <li><b>2-3</b> Wonton wrappers per person (optional)</li>
-                                                                                                                <li>Ground rock salt to taste (Hawaiian red or Himalayan pink)</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1kg</b> sashimi-grade Ahi (tuna)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> baby carrot finely julienned for garnish</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> eschallot onions finely julienned</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> salad onion (Pacific or Maui onion preferred but rarely obtainable here), diced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> spring onion, finely sliced for garnish</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> ginger (fresh grated preferred or jar minced)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> minced garlic (fresh grated preferred or jar minced)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> dark soy sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> light soy sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> sesame oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tsp</b> toasted sesame seeds (I like more, depends on personal taste)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> fresh mung bean sprouts (not canned - urgh!)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> fresh snow pea sprouts for garnish</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>“squirt to taste” of sriracha chilli sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>“small squeeze” of wasabi paste (not too much)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2-3</b> Wonton wrappers per person (optional)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Ground rock salt to taste (Hawaiian red or Himalayan pink)</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -208,7 +214,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Cut defrosted Ahi into 1/2” cubes, grind some salt over the fish then cover and set aside to chill in the refrigerator. Use whatever salt you want, as some say “salt is just salt”. However, I prefer using non-iodised salt and one that contains more trace minerals than just standard table salt.</li>

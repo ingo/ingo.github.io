@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>The Upgraded Paloma - Table M</title>
 </head>
 
@@ -180,24 +181,29 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">For the Salted Grapefruit Cordial:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">For the Salted Grapefruit Cordial:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>1/2 cup</b> fresh juice from 2 large Ruby Red grapefruit, plus peel of 1 Ruby Red Grapefruit (with little to no white pith) (see note)</li>
-                                                                                                                <li><b>1 cup</b> sugar</li>
-                                                                                                                <li><b>1/4 cup</b> fresh juice from about 8 limes</li>
-                                                                                                                <li><b>1/4 cup</b> water</li>
-                                                                                                                <li><b>1 1/2 teaspoons</b> kosher salt</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> fresh juice from 2 large Ruby Red grapefruit, plus peel of 1 Ruby Red Grapefruit (with little to no white pith) (see note)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> fresh juice from about 8 limes</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 cup</b> water</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 teaspoons</b> kosher salt</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For One Cocktail:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>2 ounces</b> blanco tequila, such as Chinaco</li>
-                                                                                                                <li><b>1 ounce</b> Salted Grapefruit Cordial</li>
-                                                                                                                <li><b>3/4 ounce</b> fresh juice from 2 limes</li>
-                                                                                                                <li><b>1/4 ounce</b> Campari</li>
-                                                                                                                <li>Seltzer</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 ounces</b> blanco tequila, such as Chinaco</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 ounce</b> Salted Grapefruit Cordial</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3/4 ounce</b> fresh juice from 2 limes</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/4 ounce</b> Campari</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Seltzer</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -206,7 +212,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li><strong>For the Salted Grapefruit Cordial:</strong> Bury grapefruit peel in sugar in a pint-sized container. Cover and refrigerate for 24 hours.</li>

@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Turkey Sandwich with Cranberry Relish - Table M</title>
 </head>
 
@@ -180,16 +181,21 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 serving</b> <a href="http://muschenetz.com/tablem/food/roast-turkey-with-oranges-and-onions/">Roast Turkey With Oranges And Onions</a> or <a href="http://muschenetz.com/tablem/food/smoked-turkey/">Smoked Turkey</a></li>
-                                                                                                                <li><b>1 serving</b> <a href="http://muschenetz.com/tablem/food/stuffing-with-pine-nuts/">Stuffing With Pine Nuts</a></li>
-                                                                                                                <li><b>1 serving</b> <a href="http://muschenetz.com/tablem/food/cranberry-orange-relish/">Cranberry Orange Relish</a></li>
-                                                                                                                <li><b>to taste</b> Mustard</li>
-                                                                                                                <li><b>to taste</b> Mayonnaise</li>
-                                                                                                                <li><b>2 slices</b> San Luis Sourdough</li>
-                                                                                                                <li><b>optional</b> cheese</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 serving</b> <a href="http://muschenetz.com/tablem/food/roast-turkey-with-oranges-and-onions/">Roast Turkey With Oranges And Onions</a> or <a href="http://muschenetz.com/tablem/food/smoked-turkey/">Smoked Turkey</a></span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 serving</b> <a href="http://muschenetz.com/tablem/food/stuffing-with-pine-nuts/">Stuffing With Pine Nuts</a></span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 serving</b> <a href="http://muschenetz.com/tablem/food/cranberry-orange-relish/">Cranberry Orange Relish</a></span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>to taste</b> Mustard</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>to taste</b> Mayonnaise</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 slices</b> San Luis Sourdough</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>optional</b> cheese</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -198,7 +204,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Toast the bread.</li>

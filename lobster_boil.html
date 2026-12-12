@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Lobster Boil - Table M</title>
 </head>
 
@@ -180,33 +181,38 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                <b class="sub-title">For the lobster boil:</b>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                            <b class="sub-title">For the lobster boil:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>Varies</b> Small, similarly sized potatoes</li>
-                                                                                                                <li><b>Varies</b> Boiler onions, skins removed, root cleaned and trimmed</li>
-                                                                                                                <li><b>To taste</b> Old Bay seasoning or Similar</li>
-                                                                                                                <li><b>2</b> lemons, halved, plus lemon wedges for serving</li>
-                                                                                                                <li><b>1</b> Bouquet garni</li>
-                                                                                                                <li><b>4</b> heads garlic, cut in half along their equators</li>
-                                                                                                                <li><b>To taste</b> Kosher salt</li>
-                                                                                                                <li><b>1 cup</b> distilled white vinegar (assuming 8 quarts water, or 30 to 35 grams per liter of water)</li>
-                                                                                                                <li><b>4</b> sausage, precooked, cut into 2-inch segments, scored</li>
-                                                                                                                <li><b>Varies</b> Live lobsters, 1¼ to 1½ pounds each, or box crabs (~2 lbs each)</li>
-                                                                                                                <li><b>Varies</b> Corn on the cob, cut into halves or thirds</li>
-                                                                                                                <li><b>Varies</b> Whole, unpeeled shrimp</li>
-                                                                                                                <li><b>Varies</b> Clams</li>
-                                                                                                                <li><b>To serve</b> Clarified butter, warm</li>
-                                                                                                                <li><b>To serve</b> Lemon wedges</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Varies</b> Small, similarly sized potatoes</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Varies</b> Boiler onions, skins removed, root cleaned and trimmed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>To taste</b> Old Bay seasoning or Similar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> lemons, halved, plus lemon wedges for serving</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> Bouquet garni</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> heads garlic, cut in half along their equators</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>To taste</b> Kosher salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> distilled white vinegar (assuming 8 quarts water, or 30 to 35 grams per liter of water)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> sausage, precooked, cut into 2-inch segments, scored</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Varies</b> Live lobsters, 1¼ to 1½ pounds each, or box crabs (~2 lbs each)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Varies</b> Corn on the cob, cut into halves or thirds</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Varies</b> Whole, unpeeled shrimp</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>Varies</b> Clams</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>To serve</b> Clarified butter, warm</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>To serve</b> Lemon wedges</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <b class="sub-title">For the bouquet garni:</b>
                                                                                                                                                                                                                                                                                                                         <ul>
-                                                                                                                <li><b>3</b> leek leaves</li>
-                                                                                                                <li><b>5</b> Italian parsley stems</li>
-                                                                                                                <li><b>5</b> sprigs thyme</li>
-                                                                                                                <li><b>2</b> fresh bay leaves</li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> leek leaves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>5</b> Italian parsley stems</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>5</b> sprigs thyme</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> fresh bay leaves</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -215,7 +221,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Make the bouquet garni by stacking the leek leaves and enveloping them around the Italian parsley stems, thyme sprigs, and bay leaves. Cut a length of kitchen twine using kitchen scissors or a paring knife. Wrap the twine twice around one end of the leek bundle, twice around the other end, and tie a slipknot in the center.</li>

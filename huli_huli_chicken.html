@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Huli Huli Chicken - Table M</title>
 </head>
 
@@ -180,17 +181,22 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>½ cup</b> ketchup</li>
-                                                                                                                <li><b>½ cup</b> soy sauce</li>
-                                                                                                                <li><b>½ cup</b> packed light or dark brown sugar</li>
-                                                                                                                <li><b>¼ cup</b> rice vinegar or apple cider vinegar</li>
-                                                                                                                <li><b>1 (1-inch)</b> piece fresh ginger, peeled and finely grated</li>
-                                                                                                                <li><b>2 to 3</b> garlic cloves, peeled and finely grated</li>
-                                                                                                                <li><b>3 ½ to 4 pounds</b> bone-in, skin-on chicken pieces</li>
-                                                                                                                <li>Grapeseed or canola oil, for brushing the grill grate</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> ketchup</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> soy sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ cup</b> packed light or dark brown sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup</b> rice vinegar or apple cider vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 (1-inch)</b> piece fresh ginger, peeled and finely grated</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 to 3</b> garlic cloves, peeled and finely grated</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 ½ to 4 pounds</b> bone-in, skin-on chicken pieces</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Grapeseed or canola oil, for brushing the grill grate</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -199,7 +205,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>In a large bowl or a gallon-size resealable plastic bag, combine the ketchup, soy sauce, brown sugar, rice vinegar, ginger and garlic, and stir or shake until combined. Reserve and refrigerate 1/2 cup of the mixture for basting the chicken later. Add the chicken to the remaining mixture, and stir or shake until evenly coated. If using a bowl, cover with plastic wrap. Refrigerate overnight, or at least 8 hours, turning the chicken at least once.</li>

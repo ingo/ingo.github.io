@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>German Spent Grain Bread Biertreberbrot - Table M</title>
 </head>
 
@@ -180,18 +181,23 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 1/2 cups/160 grams</b> bread flour (or all-purpose flour)</li>
-                                                                                                                <li><b>1/2 cup/65 grams</b> flour (whole-wheat)</li>
-                                                                                                                <li><b>1 teaspoon</b> salt</li>
-                                                                                                                <li><b>1 teaspoon</b> instant yeast</li>
-                                                                                                                <li><b>1 1/2 cups/300 grams</b> spent grain</li>
-                                                                                                                <li><b>2 tablespoons</b> honey (or agave or brown sugar)</li>
-                                                                                                                <li><b>2 tablespoons</b> butter</li>
-                                                                                                                <li><b>1</b> small egg</li>
-                                                                                                                <li><b>1/2 cup/100 milliliters</b> milk</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 cups/160 grams</b> bread flour (or all-purpose flour)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup/65 grams</b> flour (whole-wheat)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 teaspoon</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 teaspoon</b> instant yeast</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 1/2 cups/300 grams</b> spent grain</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> honey (or agave or brown sugar)</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tablespoons</b> butter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> small egg</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup/100 milliliters</b> milk</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -200,7 +206,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                 <h4>Make the Dough</h4>
                                                                                                                                                                                                                                                                                                                         <ul>

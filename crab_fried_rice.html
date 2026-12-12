@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Crab Fried Rice - Table M</title>
 </head>
 
@@ -180,19 +181,24 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 cup</b> uncooked Jasmine rice</li>
-                                                                                                                <li><b>2 tbsp</b> vegetable oil</li>
-                                                                                                                <li><b>6 oz</b> lump crab meat</li>
-                                                                                                                <li><b>2</b> eggs + <b>2 tsp</b> low sodium soy sauce</li>
-                                                                                                                <li><b>½ tbsp</b> oyster sauce</li>
-                                                                                                                <li><b>3</b> garlic cloves</li>
-                                                                                                                <li><b>2 tbsp</b> chopped green onion</li>
-                                                                                                                <li><b>½ tsp</b> white pepper</li>
-                                                                                                                <li><b>2-3 tbsp</b> low sodium soy sauce</li>
-                                                                                                                <li>Juice from <b>¼</b> lime</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 cup</b> uncooked Jasmine rice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> vegetable oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>6 oz</b> lump crab meat</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> eggs + <b>2 tsp</b> low sodium soy sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tbsp</b> oyster sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3</b> garlic cloves</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> chopped green onion</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½ tsp</b> white pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2-3 tbsp</b> low sodium soy sauce</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Juice from <b>¼</b> lime</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Cook rice according to the package and set aside. Be careful not to overcook it. (Or use leftover rice.)</li>

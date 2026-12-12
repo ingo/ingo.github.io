@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Stewed Chicken Taco - Table M</title>
 </head>
 
@@ -180,19 +181,24 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>3 tbsp</b> lard or olive oil</li>
-                                                                                                                <li><b>1 pinch</b> salt</li>
-                                                                                                                <li><b>1 pinch</b> pepper</li>
-                                                                                                                <li><b>4</b> bone-in skinless chicken thighs, or 4 poached chicken thighs, pulled off the bone.</li>
-                                                                                                                <li><b>1</b> dried ancho chile, roasted then ground in mortar or blender</li>
-                                                                                                                <li><b>1 tbsp</b> whole cumin seeds, toasted and ground in mortar or spice grinder</li>
-                                                                                                                <li><b>1</b> onion coarsely chopped</li>
-                                                                                                                <li><b>1 clove</b> garlic finely minced</li>
-                                                                                                                <li><b>2</b> large ripe tomatoes, seeded and pureed.</li>
-                                                                                                                <li><b>1 sprig</b> of fresh oregano preferably Mexican oregano</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tbsp</b> lard or olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 pinch</b> salt</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 pinch</b> pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>4</b> bone-in skinless chicken thighs, or 4 poached chicken thighs, pulled off the bone.</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> dried ancho chile, roasted then ground in mortar or blender</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> whole cumin seeds, toasted and ground in mortar or spice grinder</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1</b> onion coarsely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 clove</b> garlic finely minced</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> large ripe tomatoes, seeded and pureed.</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 sprig</b> of fresh oregano preferably Mexican oregano</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -201,7 +207,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Season the meat with salt and pepper</li>

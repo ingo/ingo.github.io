@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Chicken Piccata - Table M</title>
 </head>
 
@@ -180,22 +181,27 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h4 class="recipe-card__heading">Ingredients</h4>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>1 pound</b> chicken scaloppini</li>
-                                                                                                                <li>Kosher salt and freshly ground black pepper</li>
-                                                                                                                <li><b>1 tbsp + 1 tsp</b> all-purpose flour, divided</li>
-                                                                                                                <li><b>3 tsp</b> extra-virgin olive oil</li>
-                                                                                                                <li><b>2</b> garlic cloves, finely chopped</li>
-                                                                                                                <li><b>1/2 cup</b> low-sodium chicken broth</li>
-                                                                                                                <li>Finely grated zest and juice of <b>1</b> lemon, zest reserved for optional garnish, about <b>2 tbsp</b> juice</li>
-                                                                                                                <li><b>1 tsp</b> white wine vinegar</li>
-                                                                                                                <li><b>2 tbsp</b> chopped fresh parsley, plus more for garnish</li>
-                                                                                                                <li><b>1 tbsp</b> capers, drained and rinsed</li>
-                                                                                                                <li><b>1 tbsp</b> unsalted butter</li>
-                                                                                                                <li>Baby arugula for garnish</li>
-                                                                                                                <li>Whole-wheat angel hair pasta or roasted potatoes, for serving</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 pound</b> chicken scaloppini</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Kosher salt and freshly ground black pepper</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp + 1 tsp</b> all-purpose flour, divided</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>3 tsp</b> extra-virgin olive oil</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> garlic cloves, finely chopped</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1/2 cup</b> low-sodium chicken broth</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Finely grated zest and juice of <b>1</b> lemon, zest reserved for optional garnish, about <b>2 tbsp</b> juice</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tsp</b> white wine vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> chopped fresh parsley, plus more for garnish</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> capers, drained and rinsed</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>1 tbsp</b> unsalted butter</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Baby arugula for garnish</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Whole-wheat angel hair pasta or roasted potatoes, for serving</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -204,7 +210,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Season the chicken with salt and pepper and sprinkle with 1 tablespoon flour.</li>

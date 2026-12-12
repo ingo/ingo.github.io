@@ -23,6 +23,7 @@
 
       gtag('config', 'G-7135M26310');
     </script>    <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>Cheater’s Pickles - Table M</title>
 </head>
 
@@ -180,17 +181,22 @@
 
                                                 <p></p>
                                                 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h3 class="recipe-card__heading">Ingredients</h3>
-                                                                                                                                                                                                                                                                    <ul>
-                                                                                                                <li><b>2</b> English cucumbers</li>
-                                                                                                                <li><b>2 tbsp</b> sugar</li>
-                                                                                                                <li>Handful of ice cubes</li>
-                                                                                                                <li><b>¼ cup</b> rice vinegar, Champagne vinegar, apple cider vinegar or distilled white vinegar</li>
-                                                                                                                <li>Several pinches of flaky salt, such as Maldon</li>
-                                                                                                                <li>Several grinds of black pepper, optional</li>
-                                                                                                                <li><b>2 tbsp</b> snipped fresh dill, mint or chives, or a mixture, optional</li>
-                                                                                                                <li><b>½</b> Vidalia onion, sliced into thin half-moons, optional</li>
+                                                                                                        <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
+                                                                                                                                                                                                                <ul>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2</b> English cucumbers</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> sugar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Handful of ice cubes</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>¼ cup</b> rice vinegar, Champagne vinegar, apple cider vinegar or distilled white vinegar</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Several pinches of flaky salt, such as Maldon</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span>Several grinds of black pepper, optional</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>2 tbsp</b> snipped fresh dill, mint or chives, or a mixture, optional</span></label></li>
+                                                                                                                <li><label class="ingredient"><input type="checkbox"><span><b>½</b> Vidalia onion, sliced into thin half-moons, optional</span></label></li>
                                                                                                             </ul>
                                                     <br/>
                                                                                                                                                                                                                 <p></p>
@@ -199,7 +205,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                                                                                                                                                                                                                                     <ul>
                                                                                                                 <li>Cut off the ends of the cucumbers and use the tines of a fork to draw long stripes down their lengths. Slice the cucumbers like bread-and-butter pickles, about 1/8-inch thick, and pile them into a large shallow bowl. Sprinkle the sugar over the cucumbers and stir in well. Scatter the ice cubes over the slices and cover the bowl loosely with plastic wrap. Chill in the freezer for 1/2 hour.</li>
