@@ -2132,7 +2132,7 @@ div.recipe-card div.recipe-card__directions ul li:before,
 div.recipe-card div.recipe-card__directions ul li:after {
   position: absolute;
   left: 0;
-  top: -3px;
+  top: 0;
   width: 31px;
   height: 31px;
 }

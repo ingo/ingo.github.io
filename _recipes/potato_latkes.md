@@ -11,6 +11,8 @@ title: Potato Latkes
 
 A traditional Jewish dish, these potato pancakes are a delicious and versatile side that can be enjoyed with a variety of meals. 
 
+You’ll need a food processor with a grating disc, a box grater, cheesecloth, and a cast-iron skillet.
+
 ### Ingredients
 
 * `1/2` onion
@@ -22,8 +24,6 @@ A traditional Jewish dish, these potato pancakes are a delicious and versatile s
 * `1/2 teaspoon` freshly ground black pepper
 
 ### Directions
-
-Special equipment: food processor with grating disc; cheesecloth 
 
 1. Grate the onion on the side of a box grater with the largest holes until you have 1/3 cup. Place in a large bowl and reserve the rest of the onion for another use.
 2. Shred the potatoes in a food processor fitted with a grating disc with medium-sized holes. Remove and discard any large chunks. Immediately and thoroughly toss with the onion.

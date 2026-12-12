@@ -12,6 +12,8 @@ title: Skillet Caramel-Apple Crisp
 
 First, it lends sweetness to the apple filling, and second, it yields a lot of leftovers to serve alongside. Use firm, tart apples like Mutsu, Jonathan or Honeycrisp, which will hold their shape during baking.
 
+You’ll need a 3-quart saucepan, a heatproof spatula, and a 9- or 10-inch oven-safe skillet.
+
 ### Ingredients
 
 #### For the caramel sauce:
@@ -21,6 +23,7 @@ First, it lends sweetness to the apple filling, and second, it yields a lot of l
 * `1 cup/240 milliliters` heavy cream
 * `1 teaspoon` vanilla bean paste or extract
 * `1 teaspoon` kosher salt
+* `¼ cup` water
 
 #### For the filling:
 

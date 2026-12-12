@@ -11,14 +11,16 @@ time: "1 hour, plus 14 to 20 hours’ resting"
 title: No-Knead Bread (Updated)
 ---
 
-This recipe is based on Jim Lahey’s recipe from 2006, with a few modifications for the sake of precision and a touch of acid to improve dough strength. Unlike Mr. Lahey’s recipe, this one does not require handling a hot Dutch oven. You’ll need one metal heatproof bowl (no rubberized bottoms) around 11 to 12 inches in diameter, a second bowl of any material around 8 to 9 inches in diameter, a scale with gram-accurate resolution, a baking sheet and a clean cotton dish towel. (Freshly washed is fine; it doesn’t need to be brand new.)
+This recipe is based on Jim Lahey’s recipe from 2006, with a few modifications for the sake of precision and a touch of acid to improve dough strength. Unlike Mr. Lahey’s recipe, this one does not require handling a hot Dutch oven.
+
+You’ll need one metal heatproof bowl (no rubberized bottoms) around 11 to 12 inches in diameter, a second bowl of any material around 8 to 9 inches in diameter, a scale with gram-accurate resolution, a baking sheet and a clean cotton dish towel. (Freshly washed is fine; it doesn’t need to be brand new.)
 
 ### Ingredients
 
-* `400 grams` bread flour (about 2 2/3 level cups; see Tip)
+* `400 grams` bread flour (about 2 2/3 level cups; see Notes)
 * `8 grams` salt (about 1 1/2 teaspoons table salt, 2 teaspoons Morton kosher salt or 2 1/2 teaspoons Diamond Crystal kosher salt)
-* `2 grams` instant or “rapid rise” yeast (about 1/2 teaspoon; see Tip)
-* `280 grams` warm water (about 1 cup plus 3 tablespoons; see Tip)
+* `2 grams` instant or “rapid rise” yeast (about 1/2 teaspoon; see Notes)
+* `280 grams` warm water (about 1 cup plus 3 tablespoons, around 90°F; see Notes)
 * `⅛ teaspoon` white vinegar or lemon juice
 * Rice flour or extra bread flour, for dusting
 

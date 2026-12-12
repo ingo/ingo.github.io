@@ -8,7 +8,7 @@ original_title: "\u6DBC\u62CC\u82B9\u83DC"
 size: 4 servings
 source: http://www.itsmydish.com/easyrecipe-print/697-0/
 spicy: "\u2713"
-time: 11 minutes
+time: 11 minutes, plus 30-60 minutes chilling
 title: Sichuan Celery Salad
 ---
 
@@ -16,15 +16,17 @@ This Sichuan Celery Salad is served cold, making it a perfect appetizer or side 
 
 Western celery has a very mild taste when compared to Asian celery which is more herbal and earthy. The celery is quickly blanched and then marinated in a light salt and garlic dressing and placed in the refrigerator until chilled or even overnight. Even for kids that don’t like to eat raw celery are willing to give this salad a try.
 
+You’ll need a pot for blanching and a large bowl of ice water.
+
 ### Ingredients
 
-* `1` bunch of celery
-* `5` cloves of garlic
+* `1` bunch of celery, stalks separated, leaves discarded
+* `5` cloves of garlic, minced
 * `2 tsp` salt
 * `1 tsp` sugar
 * `1 tbsp` sesame oil
 * `1 tbsp` lime juice
-* `1-2` thai chili peppers
+* `1-2` thai chili peppers, thinly sliced (seeded for less heat)
 
 ### Directions
 

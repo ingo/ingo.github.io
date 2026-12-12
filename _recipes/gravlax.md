@@ -17,11 +17,13 @@ brine:
 
 Perfect for a special occasion or just a fancy brunch! Gravlax is a traditional Nordic dish made from raw salmon that's been cured with salt, sugar, and dill. It's a time-consuming process, but the result is a deliciously flavorful and unique dish.
 
+You’ll need a kitchen scale, a small sheet pan with a cooling rack, foil, and a brick or other weight.
+
 ### Ingredients
 
 * `1` side salmon (sushi-grade)
-* kosher salt
-* sugar
+* kosher salt (5% of the fillet’s weight)
+* sugar (2.5% of the fillet’s weight)
 * Fresh pepper
 * `1/2 cup` finely chopped dill
 * Vodka or aquavit for brushing

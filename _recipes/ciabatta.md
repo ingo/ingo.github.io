@@ -12,6 +12,10 @@ title: Ciabatta
 
 This ciabatta recipe crafts the loaf the traditional Italian way using a biga starter. The resulting bread has a crisp crust with an airy crumb inside. Sliced ciabatta is perfect on its own or for making sandwiches. The dough can be tricky to handle correctly as it's incredibly wet and will stick to everything it comes in contact with. But don't worry, as you make the dough again and again, you'll become practiced in how to handle it.
 
+Start the biga ([Italian Biga](italian_biga.html)) the day before; it needs to rest for 12 hours.
+
+You’ll need a stand mixer with paddle and dough hook, two baking stones, parchment paper, and a spray bottle for water.
+
 ### Ingredients
 
 * `1 tsp` active dry yeast

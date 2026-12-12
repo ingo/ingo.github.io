@@ -16,9 +16,9 @@ This garlicky, herby chicken is full-flavored and very tender, thanks to its piq
 
 ### Ingredients
 
-* `6` garlic cloves, finely grated, pressed, or minced
-* `2` lemons, zested
-* `1 cup` plain whole-milk yogurt
+* `6` garlic cloves, finely grated, pressed, or minced (5 for the marinade, 1 for the yogurt sauce)
+* `2` lemons, zested (half the zest for the marinade, half for the yogurt sauce)
+* `1 cup` plain whole-milk yogurt (⅓ cup for the marinade, ⅔ cup for the yogurt sauce)
 * `¼ cup` chopped fresh cilantro, plus more sprigs for garnish
 * `3 tbsp` extra-virgin olive oil, plus more for serving
 * `1 ½ tbsp` za’atar, plus more for serving
@@ -31,7 +31,7 @@ This garlicky, herby chicken is full-flavored and very tender, thanks to its piq
 
 1. In a large bowl or container, stir together 5 of the grated garlic cloves, half the lemon zest, 1/3 cup yogurt, the cilantro, oil, za’atar, oregano or marjoram, salt and black pepper. Add chicken and toss until well coated. Cover and refrigerate for at least 2 hours or overnight.
 2. When ready to cook, light the grill to medium or heat your broiler with the rack 3 inches from the heat source. Remove chicken from bowl, shaking off any excess marinade, and grill or broil on one side until charred in spots, 5 to 8 minutes. Flip the chicken and grill or broil for another 5 to 8 minutes, until just cooked through.
-3. While the chicken is cooking, place remaining 2/3 cup yogurt in a small bowl. Stir in the reserve grated garlic clove and lemon zest, and season to taste with salt and pepper. Cut one zested lemon in half and set aside for serving (save the other zested lemon for another use).
+3. While the chicken is cooking, place remaining 2/3 cup yogurt in a small bowl. Stir in the reserved grated garlic clove and lemon zest, and season to taste with salt and pepper. Cut one zested lemon in half and set aside for serving (save the other zested lemon for another use).
 4. To serve, place chicken on a serving platter and drizzle with olive oil and a large squeeze of the zested lemon. Top with cilantro and oregano or marjoram sprigs and serve with yogurt sauce.
 
 ### Notes

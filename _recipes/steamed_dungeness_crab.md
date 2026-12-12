@@ -22,6 +22,8 @@ title: Steamed Dungeness Crab
 
 Steaming Dungeness crabs is a culinary tradition in many coastal regions. The key to perfectly cooked crab is to steam it based on its weight, ensuring the meat is tender and sweet. This recipe provides a simple and effective method for steaming Dungeness crabs, along with a guide to steaming times based on crab weight.
 
+You’ll need a large pot with a tight-fitting lid and a steamer basket, tongs, and a large bowl for the ice bath.
+
 ### Ingredients
 * Live Dungeness crabs (any size)
 * `1–2 inches` water (or water + beer/white wine, optional)

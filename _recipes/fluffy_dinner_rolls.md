@@ -13,6 +13,8 @@ title: Fluffy Dinner Rolls
 
 This recipe is a classic dinner roll recipe that applies a bread-making method commonly called by its Chinese name, tangzhong. The rolls can be made a day ahead and refreshed before serving by wrapping them in aluminum foil and heating them in a 350-degree oven for 15 minutes.
 
+You’ll need a stand mixer with a dough hook, a microwave-safe bowl, and a 9-inch round cake pan.
+
 ### Ingredients
 
 #### Flour Paste
@@ -27,6 +29,7 @@ This recipe is a classic dinner roll recipe that applies a bread-making method c
 * `2 tbsp` sugar
 * `1 tsp` salt
 * `4 tbsp` softened butter, plus `1/2 tbsp` melted
+* Vegetable oil spray
 
 ### Directions
 

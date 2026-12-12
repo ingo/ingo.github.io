@@ -14,10 +14,10 @@ These buns are perfect for any meal, and can be filled with a variety of delicio
 
 ### Ingredients
 
-* `300 gr` all-purpose flour plus more for dusting
-* `60 gr` Wheat starch (see notes 1)
-* `180 gr` all-purpose flour plus more for dusting
-* `180 gr` cake flour
+* `300 gr` all-purpose flour plus more for dusting (option 1)
+* `60 gr` Wheat starch (option 1; see notes 1)
+* `180 gr` all-purpose flour plus more for dusting (option 2)
+* `180 gr` cake flour (option 2)
 * `4 gr` Instant yeast (About 1 1/4 tsp, see notes 2,3,4)
 * `60 gr` sugar (you can cut down on the sugar or add more to your taste)
 * `1 Tbsp` cooking oil
