@@ -25,18 +25,13 @@ See it in action! [Check out the live demo on GitHub Pages](https://muschenetz.c
 
 ### What you need
 
-* **[Python](https://www.python.org)** – version 3.7 or later
-* **[Pandoc](https://pandoc.org)** – version 2.8 or later (converts Markdown to HTML)
+The site uses Python 3, Pandoc, and Node.js with npm for the two calculators. The simplest setup on macOS uses uv to manage Python packages.
 
-That's it! No other dependencies.
-
-**Install on macOS:**
 ```bash
-brew install python3 pandoc
+brew install uv pandoc node
 ```
 
-**Install on Linux:**
-Most package managers have both. Try `apt install python3 pandoc` or equivalent.
+If you already have a Python environment and prefer pip, install the build packages once with `python3 -m pip install -r requirements-build.txt`. You can then use `python3 build.py` with the same options as `./build.sh`. The optional image and text generation tools use the larger `requirements.txt` file.
 
 ### Setup
 
@@ -184,57 +179,30 @@ The attribution appears in the bottom corner of the photo, and clicking it links
 
 ## Building your website
 
-### One-command build
-Once you've added recipes to `_recipes/`, build your site:
+### Preview while editing
+
+From the repository root, start the preview server once.
 
 ```bash
-python3 build.py
+./build.sh --serve
 ```
 
-That's it! Your website is now in the `_site/` folder, ready to view or deploy.
+Open [the local preview](http://127.0.0.1:8000/), save an edit, then refresh the page. The first visit builds the recipe data, photos and calculators. Later visits reuse that work. Editing a shared template renders just the page you visit. Changes to CSS and JavaScript show up on refresh without rendering any HTML.
 
-**What happens during the build:**
+Use `--port 4782` to choose a different port. Press Ctrl-C to stop the server. Restart it after editing the Python build scripts.
 
-- Converts all your Markdown recipes to HTML
-- Creates an index page with all recipes grouped by category
-- Generates a search index for searching recipes
-- Optimizes images and assets
-- Produces a complete, static website in `_site/`
-
-### Build options
+### Generate the full site
 
 ```bash
-# See all options
-python3 build.py --help
-
-# Build quietly (less output)
-python3 build.py --quiet
-
-# Clean up build files only (don't generate site)
-python3 build.py --clean
+./build.sh
 ```
 
-### How it works
-
-The build process:
-
-1. **Extracts metadata** from each recipe's YAML front matter
-2. **Groups recipes by category** and builds an index
-3. **Converts Markdown to HTML** using Pandoc
-4. **Creates category pages** so you can browse by type
-5. **Builds a searchable index** for the website
-
-For the technically curious: see [how the build process works](#how-the-build-process-works) below.
-
-### View your site locally
-
-After building, open `_site/index.html` in your browser to see your website. Or run a local server:
+Run this before a manual deployment to bring every page in `_site/` up to date. It reuses unchanged files and removes obsolete generated pages. A fresh checkout builds everything. GitHub Actions runs the full build on pushes to `main`.
 
 ```bash
-# Python 3
-python3 -m http.server 8000 --directory _site
-
-# Then visit: http://localhost:8000
+./build.sh --rebuild  # Clear generated files and rebuild from scratch
+./build.sh --clean    # Clear _site/ and _temp/ and stop
+./build.sh --help
 ```
 
 ### Deployment
@@ -290,17 +258,14 @@ This works automatically if you fork the repo. You may need to enable GitHub Pag
 
 ## How the build process works
 
-The build script does something interesting: it groups recipes by category and builds both a combined index and individual category pages.
+The Python builder records each generated file’s inputs in `_temp/build-state.json`. It checks source paths, sizes and modification times on the next run. Use `--rebuild` after restoring files with preserved timestamps or changing tool versions.
 
-Here's how:
+- A recipe edit updates that page and the search data. The homepage, category and all-recipes pages only need rendering when their card data changes.
+- Each photo is resized once, even when several recipes use the same placeholder.
+- A calculator rebuilds when its sources change. The brine widget also tracks the calculator’s data files.
+- When you add a new recipe field to `recipe_list_item.partial.html`, include it in `CARD_FIELDS` in `build.py`.
 
-1. **Extract metadata** – Each recipe's YAML front matter is converted to JSON
-2. **Group by category** – Python reads the categories and organizes recipes
-3. **Build indexes** – Creates a JSON structure for the index page
-4. **Convert to HTML** – Pandoc transforms Markdown to beautiful HTML
-5. **Generate pages** – Creates recipe pages, category pages, and a searchable index
-
-The search functionality works by collecting metadata from all recipes into a single JSON file that the website searches locally in your browser.
+Run the build tests with `uv run --with-requirements requirements-build.txt python -m unittest discover -s tests`.
 
 ## Tips and gotchas
 
