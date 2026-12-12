@@ -17,12 +17,12 @@ Gelato has a smoother texture than ice cream due to less air whipped in during c
 
 ### Ingredients
 
-* Cream
-* Milk
-* `Sugar`
-* Skimmed milk powder
-* [Inulin](https://amzn.to/2DglNyU)
-* Egg yolks
+* `100 g` double cream (47.5% fat)
+* `685 g` whole milk (3.7% fat)
+* `45 g` skimmed milk powder
+* `150 g` sugar
+* `45 g` [inulin](https://amzn.to/2DglNyU)
+* `2` egg yolks (about 35 g)
 * `1` large grade A (or ‘black’) [Bourbon vanilla bean](https://amzn.to/2Dfty7Z).
 
 ### Directions
@@ -33,3 +33,7 @@ Gelato has a smoother texture than ice cream due to less air whipped in during c
 4. In your pan, combine the sugar and egg yolks. Add the cream, milk, skimmed milk powder, and inulin. Stir well.
 5. Over a medium heat, bring your mix up to 75°C (167°F) whilst constantly stirring; this usually takes me between 13 and 15 minutes.
 6. Once the temperature reaches 75°C (167°F), turn the heat down to low, move your pan about 1/4 of the way off the heat, and continue heating and stirring until the temperature slowly reaches 77
+
+### Notes
+
+- The source gives target percentages rather than grams: sugar 17%, fat 8%, non-fat milk solids 12%, egg 4%, inulin 5%, with a post-heating mix weight of 871 g. The amounts above are calculated from those targets using the author's 47.5% fat double cream and 3.7% fat whole milk, built around 2 egg yolks. They are not copied from the source's spreadsheet, so check them against it. Adjust for your own cream and milk fat.

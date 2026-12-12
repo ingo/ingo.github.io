@@ -11,7 +11,7 @@ nutrition:
 - 21 g carbohydrates
 - 6 g protein
 original_title: Cheese Paratha
-size: 4-6 servings
+size: 5 servings
 source: https://www.vegrecipesofindia.com/cheese-paratha/
 spicy: "\u2713"
 time: 40 minutes
@@ -21,15 +21,18 @@ veggie: "\u2713"
 
 These cheese flatbreads make for a wholesome breakfast or brunch. This stuffed Indian flatbread is made with a flavorful cheese filling that includes cheddar, onions, green chilies and black pepper. The dough is whole wheat for a nutritious version.
 
+You’ll need a rolling pin and a hot tava, skillet or griddle.
+
 ### Ingredients
 
 * `1 cup` whole wheat flour
 * `¼ tsp` salt
 * `1 tsp` oil or ghee
-* `½ cup` tightly packed grated cheese – cheddar, mozzarella or processed cheese
-* `¼ cup` finely chopped onions
-* `1 or 2` green chilies – finely chopped
-* `¼ to ½ tsp` crushed black pepper or as required
+* Water, as needed for the dough
+* `½ cup` tightly packed grated cheese – cheddar, mozzarella or processed cheese (for the stuffing)
+* `¼ cup` finely chopped onions (for the stuffing)
+* `1 or 2` green chilies – finely chopped (for the stuffing)
+* `¼ to ½ tsp` crushed black pepper or as required (for the stuffing)
 * Ghee or oil as required for roasting paratha
 * Whole wheat flour as needed for dusting
 

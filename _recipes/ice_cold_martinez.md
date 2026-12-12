@@ -13,18 +13,21 @@ title: Ice-Cold Martinez
 
 This cocktail is a perfect blend of gin, sweet vermouth, Luxardo maraschino, Angostura bitters, and orange. It's a refreshing and balanced drink that's perfect for the early fall.
 
+You'll need a pitcher or bottle for batching, a large mixing glass, a strainer, and coupe glasses.
+
 ### Ingredients
 
 * `12 ounces` gin
 * `12 ounces` sweet vermouth
 * `2 ounces` Luxardo maraschino
 * `16 scant dashes` Angostura bitters
-* `1` orange
+* `1` orange, for twists
+* Ice
 
 ### Directions
 
 1. Mix all ingredients together the afternoon of your dinner party. Refrigerate.
-2. When guests arrive, pour the batched cocktail mixture over a large glass of ice. Stir well for 15 seconds, and strain into coupe glasses. Garnish each with an orange twist.
+2. When guests arrive, pour about 2 ounces of the batched cocktail mixture per drink over a large glass of ice. Stir well for 15 seconds, and strain into coupe glasses. Garnish each with an orange twist.
 
 ### Notes
 

@@ -13,6 +13,7 @@ Perfect for a healthy snack or appetizer. This White Miso Dip is a delightful bl
 ### Ingredients
 
 For the Dip
+
 * `3 tbsp` white miso paste
 * `⅓ cup` Greek yogurt
 * `¼` garlic clove, grated
@@ -21,6 +22,7 @@ For the Dip
 * `½ tsp` toasted sesame oil (optional)
 
 Vegetables
+
 * Carrot sticks, assorted colors
 * Sugar snap peas
 * `1` large watermelon radish, sliced thin

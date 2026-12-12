@@ -3,7 +3,7 @@ category: Entrees
 description: A simple and delicious recipe for steaming Dungeness crabs, ensuring
   they are cooked perfectly every time.
 difficulty: medium
-image: steamed_dungeness_crab.png
+image: steamed_dungeness_crab.jpg
 image_prompt: "A casually composed food photograph of a freshly steamed Dungeness\
   \ crab, its shell a vibrant orange. The crab rests on a rustic wooden surface, with\
   \ a steaming pot, tongs, and an ice bath visible in the background. Natural daylight\
@@ -21,6 +21,8 @@ title: Steamed Dungeness Crab
 
 
 Steaming Dungeness crabs is a culinary tradition in many coastal regions. The key to perfectly cooked crab is to steam it based on its weight, ensuring the meat is tender and sweet. This recipe provides a simple and effective method for steaming Dungeness crabs, along with a guide to steaming times based on crab weight.
+
+You’ll need a large pot with a tight-fitting lid and a steamer basket, tongs, and a large bowl for the ice bath.
 
 ### Ingredients
 * Live Dungeness crabs (any size)
@@ -40,7 +42,6 @@ Steaming Dungeness crabs is a culinary tradition in many coastal regions. The ke
 
 ### Notes
 * Dungeness crabs vary widely in density. Overcooking by even 2–3 minutes can dry out the leg meat. Steaming by weight preserves sweetness and tenderness.
-* Rule of thumb: ~7 minutes per pound, measured after the pot returns to a strong steam.
 * Steaming time by crab weight (Whole Crabs):
   <table>
     <tr><th>Weight</th><th>Steaming Time</th></tr>

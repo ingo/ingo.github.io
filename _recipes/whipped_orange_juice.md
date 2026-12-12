@@ -13,7 +13,7 @@ His mom would make this when friends came over or for special breakfasts. The sh
 ### Ingredients
 
 * `1 can` Orange juice concentrate
-* `1 can` Water
+* `1 can` Water (measure it with the empty concentrate can)
 
 ### Directions
 

@@ -1,7 +1,7 @@
 ---
 author: Scott Phillips
 category: Sides
-description: This simple eggplant preparation is one of the best\u2014as easy and delicious as grilling."
+description: "This simple eggplant preparation is one of the best—as easy and delicious as grilling."
 image: oven_roasted_eggplant.jpg
 size: 2 servings
 source: https://www.finecooking.com/recipes/eggplant_caviar.aspx
@@ -9,12 +9,14 @@ time: 1 hour 30 minutes
 title: Oven-Roasted Eggplant
 ---
 
-Roast small Italian eggplant as a versatile side dish and drizzle with lemon or your favorite vinaigrette. This simple eggplant preparation is one of the best—as easy and delicious as grilling. Roast small Italian eggplant as a versatile side dish and drizzle with lemon or your favorite vinaigrette. Or roast larger globe eggplant and use the flesh in other recipes like pastas, soups, or starters.
+This simple eggplant preparation is one of the best—as easy and delicious as grilling. Roast small Italian eggplant as a versatile side dish and drizzle with lemon or your favorite vinaigrette. Or roast larger globe eggplant and use the flesh in other recipes like pastas, soups, or starters.
+
+You’ll need a baking sheet and parchment paper.
 
 ### Ingredients
 
 * `2 lb` eggplant (about 2 globe or 4 Italian)
-* Kosher salt
+* Kosher salt (1 to 1½ tsp total)
 * `2 to 3 Tbs` extra-virgin olive oil
 * `8` fresh thyme sprigs
 * Lemon wedges or a vinaigrette for serving (optional)

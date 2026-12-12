@@ -24,6 +24,7 @@ class IncrementalBuild(unittest.TestCase):
         shutil.copy(ROOT / "config.yaml", ".")
         Path("scripts").mkdir()
         shutil.copy(ROOT / "scripts/add_metadata.py", "scripts")
+        shutil.copy(ROOT / "scripts/seo.py", "scripts")
         Path("_assets").mkdir()
         self.style = Path("_assets/site.css")
         self.style.write_text("body {}")
@@ -33,7 +34,7 @@ class IncrementalBuild(unittest.TestCase):
         self.recipe = Path("_recipes/apple.md")
         self.recipe.write_text("---\ntitle: Apple\ncategory: Fruit\nimage: fruit.jpg\n---\n")
         Path("_recipes/pear.md").write_text(self.recipe.read_text().replace("Apple", "Pear"))
-        self.assertEqual(Build().run(), 6)
+        self.assertEqual(Build().run(), 7)
 
     def test_asset_and_recipe_edits(self):
         self.assertEqual(Build().run(), 0)
@@ -57,7 +58,7 @@ class IncrementalBuild(unittest.TestCase):
         self.assertIn("<!-- preview -->", (SITE / "apple.html").read_text())
         self.assertNotIn("<!-- preview -->", (SITE / "pear.html").read_text())
         self.assertEqual(Build("apple.html").run(), 0)
-        self.assertEqual(Build().run(), 5)
+        self.assertEqual(Build().run(), 6)
 
     def test_category_move_and_deletion(self):
         self.recipe.write_text(self.recipe.read_text().replace("Fruit", "Snacks"))
@@ -70,3 +71,10 @@ class IncrementalBuild(unittest.TestCase):
         self.assertFalse((SITE / "snacks.html").exists())
         self.assertNotIn("apple.html", (SITE / "search.json").read_text())
         self.assertTrue((SITE / "fruit.webp").exists())
+
+    def test_recipe_head_and_404(self):
+        page = (SITE / "apple.html").read_text()
+        self.assertIn('<script type="application/ld+json">', page)
+        self.assertIn('"@type": "Recipe"', page)
+        self.assertIn('rel="canonical" href="https://muschenetz.com/apple.html"', page)
+        self.assertIn("Page not found", (SITE / "404.html").read_text())

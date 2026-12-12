@@ -15,6 +15,7 @@ This recipe is a tribute to the irresistible allure of Chinatown's barbequed mea
 ### Ingredients
 
 Marinade:
+
 * `4-5` spring (green) onions
 * `3-4` coriander roots, cleaned
 * `2-3` red shallots, peeled and bruised
@@ -34,6 +35,7 @@ Marinade:
 * `2 kg (4 lb)` pork butt, neck or shoulder
 
 Basting Syrup:
+
 * `generous 1/4 cup` maltose
 * `1/4 cup` white sugar
 * `1 tbsp` light soy sauce
@@ -42,6 +44,7 @@ Basting Syrup:
 * `dash` of red food colouring - optional
 
 Sauce for BBQ Pork and Rice:
+
 * `1 tsp` sesame seeds
 * `1 cup` light stock
 * `good pinch` of ground white pepper
@@ -53,6 +56,7 @@ Sauce for BBQ Pork and Rice:
 * `2 tsp` cornflour (cornstarch)
 
 Chillies in Soy Sauce:
+
 * `4 tbsp` dark soy sauce
 * `2 tbsp` white vinegar
 * `1/4` long red chilli, finely sliced

@@ -20,12 +20,13 @@ Despite the initial mix-up, the cocktail was an instant hit. Its blend of gin wi
 * `½ oz` (or `1/2 jigger`) Vermouth (Martini Bianco)
 * `¼ oz` (or `1/4 jigger`) Vermouth (Martini Extra Dry)
 * `Twist of Lime` for garnish
+* `Ice` for stirring and for chilling the glass
 
 ### Directions
 
 1. **Chill the Glass:** Begin by chilling a martini glass, either by filling it with ice or placing it in the freezer.
 2. **Mix Ingredients:** In a mixing glass, combine 1 ½ ounces of gin, ½ ounce of Martini Bianco vermouth, and ¼ ounce of Martini Extra Dry vermouth.
-3. **Stir:** Add ice to the mixing glass and stir the mixture gently, allowing the flavors to meld while keeping the cocktail crisp.
+3. **Stir:** Add ice to the mixing glass and stir the mixture gently until the glass is frosty, allowing the flavors to meld while keeping the cocktail crisp.
 4. **Prepare the Garnish:** Create a thin twist of lime, being careful to avoid the white pith.
 5. **Serve:** Discard the ice from your martini glass and strain the cocktail into it.
 6. **Garnish and Aroma:** Garnish with the lime twist, releasing its essential oils over the glass before adding it to the drink.

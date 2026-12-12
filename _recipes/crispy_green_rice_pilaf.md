@@ -11,7 +11,9 @@ time: 1 hour
 title: Crispy Green Rice Pilaf
 ---
 
-A true study in textures. This vibrant, springy pilaf recipe requires day-old rice, but it’s worth planning ahead. The precooked rice gets super crisp before it’s tossed with soft feta, crunchy pistachios and snap peas, and jammy golden raisins. It’s a true study in textures.
+A true study in textures. This vibrant, springy pilaf recipe requires day-old rice, but it’s worth planning ahead. The precooked rice gets super crisp before it’s tossed with soft feta, crunchy pistachios and snap peas, and jammy golden raisins.
+
+You’ll need a rimmed baking sheet, a blender, and a large nonstick skillet.
 
 ### Ingredients
 
@@ -21,7 +23,7 @@ A true study in textures. This vibrant, springy pilaf recipe requires day-old ri
 * `¼ cup` fresh lime juice
 * `2 tbsp` white miso
 * `½ tsp` kosher salt, plus more
-* `⅓ cup plus 3 tbsp` extra-virgin olive oil
+* `⅓ cup plus 3 tbsp` extra-virgin olive oil, divided (⅓ cup for the sauce, 3 tbsp for the rice)
 * `4 cups` cooked white rice, chilled overnight
 * `6 oz` sugar snap peas
 * `3` scallions

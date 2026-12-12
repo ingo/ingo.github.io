@@ -4,7 +4,7 @@ category: Entrees
 description: A delightful seafood grill recipe featuring spiny lobsters paired with
   a homemade herbed oil.
 difficulty: medium
-image: grilled_spiny_lobster_with_herbed_oil.png
+image: grilled_spiny_lobster_with_herbed_oil.jpg
 image_prompt: A casually composed food photograph of a grilled spiny lobster, split
   open to reveal the succulent meat inside, lightly charred from the grill. The lobster
   is drizzled with a vibrant green herbed oil, adding a pop of color against the white

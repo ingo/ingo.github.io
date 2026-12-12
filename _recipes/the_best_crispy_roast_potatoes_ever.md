@@ -3,7 +3,7 @@ author: "J. Kenji L\xF3pez-Alt"
 category: Sides
 description: The most flavorful crispy roast potatoes you'll ever make. Gluten-free
   and vegan friendly.
-image: the_best_crispy_roast_potatoes_ever.png
+image: the_best_crispy_roast_potatoes_ever.jpg
 image_prompt: A photojournalistic image of golden crispy roast potatoes, fresh out
   of the oven. The potatoes are tossed in a rustic metal bowl with finely chopped
   herbs, ready to be served. The natural light from a nearby window highlights the

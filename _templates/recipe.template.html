@@ -113,6 +113,9 @@
                                                     $backstory$
                                                     $endif$
                                                 </p>
+                                                $if(equipment)$
+                                                <p class="equipment-note">$equipment$</p>
+                                                $endif$
 
                                                 <p></p>
                                                 $if(brine)$
@@ -138,11 +141,12 @@
                                                 <div class="recipe-card__ingredients" id="ingredients">
                                                     <h$if(landscape)$3$else$4$endif$ class="recipe-card__heading">Ingredients</h$if(landscape)$3$else$4$endif$>
                                                     $if(ingredients)$
-                                                    <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show cooking guide</button>
                                                     <div class="prep-key">
                                                         <span class="ingredient-food">Bought</span>
                                                         <span class="ingredient-prep">Ready</span>
                                                     </div>
+                                                    <p class="guide-key">Dotted words change how you use an ingredient. Green phrases in the directions tell you when a step is done, so cook to the cue and use the time as a guide.</p>
                                                     $for(ingredients)$
                                                     $if(it.title)$
                                                     <b class="sub-title">$it.title$</b>

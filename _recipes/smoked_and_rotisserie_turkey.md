@@ -18,15 +18,18 @@ The turkey is brined with unique apple and mushroom brines, and basted with a de
 * `2.78 tbsp` salt (Morton’s kosher) or ~5 lbs per tablespoon
 
 Apple Dry Brine:
+
 * `1 tbsp` garlic powder
 * `1 package` freeze dried apples (4 oz from Trader Joe’s? blitzed to powder)
 * `1 tbsp` Herbes de Provence
 
 Mushroom Brine:
+
 * Salt - equivalent sodium from mushroom powder (so was about 2.5 tbsp)
 * `1 tbsp` Umami powder
 
 Basting Mixture:
+
 * Turkey stock
 * Apple cider
 * Garlic

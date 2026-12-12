@@ -5,7 +5,7 @@ description: "A cross-cultural seafood pasta inspired by Ruth Reichl\u2019s Spag
   \ allo Scoglio, adapted to make smart use of leftover broth from a Cajun seafood\
   \ boil with garlic butter sauce."
 favorite: "\u2713"
-image: my_favorite_seafood_pasta.png
+image: my_favorite_seafood_pasta.jpg
 image_prompt: A food photojournalism-style image of a rustic Italian seafood pasta
   dish, freshly cooked spaghetti tossed with shrimp and mussels in a rich seafood
   broth, served in a deep ceramic bowl on a wooden kitchen table, natural window light,

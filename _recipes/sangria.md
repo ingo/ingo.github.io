@@ -13,11 +13,11 @@ My recipe discovery happened unexpectedly in a small Andalusian town during a gr
 ### Ingredients
 
 * `1 bottle` red wine (Spanish Red. Nothing too dry)
-* `1 1/4 cups` sugar syrup (1/2 sugar, 1/2 water)
+* `1 1/4 cups` sugar syrup (equal parts sugar and water)
 * `2 cups` apple juice (not cider)
 * `1 1/4 cups` silver rum
 * `1/4 cup` Cointreau or Triple Sec
-* `juice` of two limes
+* `juice` of 2 limes
 * `2` cinnamon sticks
 * `1` orange, chopped
 * `ice`

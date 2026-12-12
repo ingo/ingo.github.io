@@ -14,6 +14,8 @@ brine:
 
 Perfect for smoking and grilling. This brine recipe is perfect for enhancing the flavor of your favorite fish before smoking or grilling. The combination of soy sauce, brown sugar, and seasonings creates a savory and slightly sweet profile that complements the natural taste of the fish.
 
+You’ll need a large bowl, containers with lids, drying racks, and a smoker.
+
 ### Ingredients
 
 * `8-10 pounds` fillets, skin on, rinsed, patted dry, cut into small pieces. A good size is about 3″ x 6″, but smaller or slightly larger is fine. Small trout can be cleaned and smoked whole.
@@ -25,7 +27,7 @@ Perfect for smoking and grilling. This brine recipe is perfect for enhancing the
 
 ### Directions
 
-1. Mix brining ingredients together in a large bowl.
+1. Mix brining ingredients together in a large bowl until the salt and sugar dissolve.
 2. Pour mixture over fillets, making sure they are covered, or until they float.
 3. Cover containers and marinate for about 4 hours in the refrigerator.
 4. Remove fillets from brine, pat dry with paper towels, and arrange on racks to dry for about an hour – until a glaze forms on the surface of the fish.

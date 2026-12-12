@@ -9,14 +9,16 @@ time: 1 hour 10 minutes
 title: Cucumber Salad With Caraway Seeds
 ---
 
-With just a few ingredients, it's a refreshing accompaniment to rich or spicy dishes. Let the sliced cucumbers marinate at least 15 minutes
+With just a few ingredients, it's a refreshing accompaniment to rich or spicy dishes. The salted cucumbers need an hour to drain, so plan ahead.
+
+You'll need a mandoline and a colander.
 
 ### Ingredients
 
-* `2-3` cucumbers
+* `2-3` cucumbers, peeled
 * `To taste` Kosher salt
-* `To taste` Sugar
-* `To taste` Distilled vinegar
+* `1 tsp` Sugar, to start (adjust to taste)
+* `1 tbsp` Distilled vinegar, to start (adjust to taste)
 * `To taste` Pepper
 * `To taste` Caraway seeds (optional)
 

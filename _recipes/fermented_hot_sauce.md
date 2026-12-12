@@ -60,6 +60,7 @@ After fermenting, add optional seasonings to taste. Keep in mind the “heat” 
 - You could easily halve this recipe or use two, quart-sized jars.
 
 CLOUDY BRINE:
+
 - A cloudy brine is a natural by-product of the fermentation process-a combination of lactic acid and yeast and is the reason why they call it Lacto-fermentation.
 - Various strains of bacteria are present on the surface of all plants, especially ones growing close to the ground. Lactobacillus bacteria converts sugar into lactic acid, preserving the peppers.
 - Lactic acid prevents the growth of harmful bacteria. Over time the cloudiness can settle out of the brine to the bottom of the jar. Some batches are naturally cloudier than others, but all are safe to consume and taste delicious. A cloudy brine is a sign that you have a safe and successful ferment.

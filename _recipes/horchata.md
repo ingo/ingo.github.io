@@ -1,21 +1,25 @@
 ---
-author: Julia Child
+author: Ingo Muschenetz
 category: Beverages
 description: Horchata is a creamy, refreshing beverage originating in Latin America,
   made from soaked rice and spices like cinnamon and vanilla.
 image: horchata.jpg
 original_title: null
 size: 4 servings
+source: https://www.facebook.com/lasuperricataqueria
+time: Overnight
 title: Horchata
 vegan: null
 ---
 
 This version is lightly sweetened and perfect to accompany Mexican food on a hot day. This is our attempt to replicate the one from La Super-Rica Taqueria.
 
+You'll need a blender and cheesecloth.
+
 ### Ingredients
 
-* `1 c.` long grain rice
-* `4 c.` whole milk
+* `1 c.` long grain rice, soaked overnight (see step 1)
+* `4 c.` whole milk, divided (2 cups per blender batch)
 * `½ c.` sugar
 * `1 tsp.` vanilla extract or paste (you can buy the vanilla paste at Trader Joe's, or use the seeds of a vanilla bean and let the bean soak overnight)
 * `1` cinnamon stick, broken into large pieces (Mexican cinnamon, not Chinese--it's the brittle kind)

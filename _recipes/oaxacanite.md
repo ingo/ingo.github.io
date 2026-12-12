@@ -5,7 +5,7 @@ description: A delightful cocktail with strong chocolate notes and a nice underl
   agave spirit warmth.
 image: oaxacanite.jpg
 size: 1 serving
-source: https://drunkendiplomacy.com/blog/2018/07/08/oaxacanite/
+source: https://anatomyofadrink.com/cocktails/oaxacanite
 time: 5 minutes
 title: Oaxacanite
 ---
@@ -19,13 +19,16 @@ This cocktail was created by Ben Long at the John Dory Oyster Bar in Manhattan a
 * `0.75 oz` Lime Juice
 * `0.75 oz` Honey Syrup
 * `2 dashes` Angostura Bitters
-* `1` 2 inch Grapefruit Twist
+* `1` 2 inch Grapefruit Twist, for shaking
+* Ice
 
 ### Directions
 
-1. Add all ingredients to a shaker, shake and strain.
-2. Garnish with the grapefruit twist.
+1. Add all ingredients, including the grapefruit twist, to a shaker with ice.
+2. Shake hard until the shaker is frosty.
+3. Fine strain into a chilled coupe or Nick and Nora glass. No garnish.
 
 ### Notes
 
+- The anatomyofadrink.com version of this recipe uses 3 dashes of Angostura instead of 2.
 - Make sure to shake with the grapefruit peel. The pith of the peel here is actually acting as the bittering agent. Shaking the hell out of it releases oils and is essential for creating a balanced drink.

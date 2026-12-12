@@ -14,6 +14,8 @@ title: The Upgraded Paloma
 
 This summer refresher from Zac Overman at Seattle's Sitka & Spruce is the perfect example of delayed gratification. Put in some advance work to make a rich, almost buttery sweet-tart grapefruit cordial and you have the makings of a whole pitcher's worth of drinks at a moment's notice.
 
+You'll need a pint-sized container with a lid, a cocktail shaker, and a highball glass.
+
 ### Ingredients
 
 **For the Salted Grapefruit Cordial:**

@@ -3,9 +3,9 @@ author: Unknown
 category: Entrees
 description: This recipe produces beautifully flaky, succulent hot-smoked salmon with
   a lovely hint of wood smoke flavor.
-image: hot_smoked_salmon.png
+image: hot_smoked_salmon.jpg
 size: Varies with fillet size
-time: 4-5 hours
+time: About 2 days (3 hours brining, 24-36 hours drying, 2-3 hours smoking)
 title: Hot Smoked Salmon
 brine:
   note: "Gradient brine — the brine is much saltier than the target internal saltiness, and you stop the clock early. The cooking-log default below (5% salt + 5% sugar in water, 3 hours, 1″ fillet) lands at roughly 1.75% internal salt, which has consistently turned out well. Dial salt or time down for a milder cure; longer/saltier moves toward lox."
@@ -19,6 +19,8 @@ brine:
 ---
 
 Salmon fillets are cured in a brown sugar brine, then smoked over smoldering wood chips just until cooked through, without drying them out. The fish stays moist, with its natural oils and richness intensified by the smoke.
+
+You'll need a kitchen scale, a non-reactive container or zipper bag, a wire rack and sheet pan, tweezers or needle-nose pliers, a grill or smoker with wood chips, and an instant-read thermometer.
 
 ### Ingredients
 
@@ -35,11 +37,11 @@ Salmon fillets are cured in a brown sugar brine, then smoked over smoldering woo
 4. If you brine in a zipper bag, periodically grab the bag and squish things around and flip the meat so the brine can get in from all sides. Place the bag in a pan to catch leaks.
 5. Brine for ~3 hours for a 2-2.5 lb piece of fish. Longer if larger (see Notes).
 6. Remove fish from brine. Place on a wire rack over a sheet pan, and pat dry.
-7. Place in refrigerator for 24-36 hours.
+7. Place in refrigerator for 24-36 hours, until the surface is dry and tacky to the touch (this is the pellicle).
 8. Cut pieces of paper bag or plain white paper about the same size as each hunk of fish and place the fish on the paper, skin side down.
 9. Set up the grill in a 2-zone configuration or get the smoker started, and get the indirect zone up to about 150°F. Put the fish in and add the wood.
 10. After 1.5-2 hours, raise the temperature to 225°F.
-11. Start spot-checking the meat temps after about 30 minutes. Remove the meat when it is at about 120°F internal. Total cooking time will be about 2-3 hours, depending on the actual temperature of your oven and the thickness of the meat.
+11. Start spot-checking the meat temps after about 30 minutes. Remove the meat when it is at about 120°F internal. Total cooking time will be about 2-3 hours, depending on the actual temperature of your grill or smoker and the thickness of the meat.
 12. Remove the fillet once smoked and let it cool for about 15 minutes, until you can handle it. You can then cut the paper to match the outline of the fillet, and serve it as is. The skin will stick to the paper, and the meat will slide right off when serving.
 
 ### Notes

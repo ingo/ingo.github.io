@@ -55,10 +55,18 @@ def extract(source):
     if not data.get("difficulty"):
         data.update(difficulty="medium", size="TBD", time="TBD")
 
-    soup = BeautifulSoup(markdown.markdown(text), "html.parser")
-    paragraphs = soup.find_all("p", limit=2)
-    if len(paragraphs) == 2:
-        data["backstory"] = html2text.HTML2Text().handle(paragraphs[1].prettify())
+    soup = BeautifulSoup(markdown.markdown(text[front.end():]), "html.parser")
+    # The headnote is every paragraph before the first section heading. A line
+    # that starts "You'll need" lists equipment and gets its own callout.
+    first_section = soup.find("h3")
+    headnote = [
+        p for p in soup.find_all("p")
+        if first_section is None or p in first_section.find_all_previous("p")
+    ]
+    for paragraph in headnote:
+        key = "equipment" if re.match(r"You(?:'|\u2019)ll need\b", paragraph.get_text().strip()) else "backstory"
+        converted = html2text.HTML2Text().handle(paragraph.prettify()).strip()
+        data[key] = f"{data[key]}\n\n{converted}" if data.get(key) else converted
 
     for header in soup.find_all("h3"):
         groups = []

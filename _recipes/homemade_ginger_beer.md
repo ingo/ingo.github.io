@@ -15,11 +15,13 @@ title: Homemade Ginger Beer
 
 To get the full aromatic flush and fizzy burn of fresh ginger, you have to make your own ginger beer. It is amazingly simple. There’s no sterilization needed, and this method is forgiving — you can actually play about with the levels and ingredients. Moreover, the resulting ginger beer blows anything else you’ve ever had straight out of contention. Take a pinch of packaged yeast and something acidic for the yeast to thrive in (like lemon or lime juice or cream of tartar) along with some sugar syrup and grated ginger, lob it all in a plastic bottle of distilled or spring water, shake it up and stash it somewhere dark and warm for two days. After two days you stop the fermentation by chilling it in the fridge. That’s it. The result is a cloudy, dry mixer with pinprick carbonation and a straight-up goose of fresh ginger. That is thrilling come dark ’n’ stormy hour, not just for its authenticity and superior flavor but also because you can now brag about your homemade ginger beer.
 
+You'll need a clean 1.5-liter plastic bottle with a cap (the one your spring water comes in works), a pitcher, a funnel, and a strainer.
+
 ### Ingredients
 
 * `2 oz` freshly grated ginger
 * `4 oz` lemon juice
-* `6 oz` simple syrup
+* `6 oz` simple syrup (1/2 pound sugar dissolved in 1 cup hot water; see step 1)
 * `⅛ tsp` commercial baker’s, brewer’s or Red Star Pasteur Champagne yeast
 * `20 oz` non-chlorinated water (filtered, distilled or spring)
 * `1 to 4 g` cream of tartar (not necessary, but traditional, to help the yeast and bacteria thrive)

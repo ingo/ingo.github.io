@@ -11,14 +11,16 @@ title: Chocolate Sorbet
 
 This recipe was inspired by the chocolate sorbet by Double Rainbow ice cream, a San Francisco company. It uses both chopped chocolate and cocoa powder, a combination that reminds me of the fantastic hot chocolate recipe from Pierre Hermé in Jeffrey Steingarten's _[It Must've Been Something I Ate](http://www.amazon.com/Mustve-Been-Something-I-Ate/dp/0375727124/ref=pd_bbs_sr_1?ie=UTF8&s=books&qid=1230264290&sr=8-1)._ The result is an incredibly rich concoction--almost like eating frozen fudge.
 
+You'll need a 4-quart saucepan, a blender, and an ice cream machine.
+
 ### Ingredients
 
-* `2 1/4 cups` water
+* `2 1/4 cups` water, divided (1 1/2 cups for the saucepan, 3/4 cup added later)
 * `1 cup` sugar
 * `3/4 cup` unsweetened Dutch-process cocoa powder
 * A pinch of salt
 * `6 ounces` bittersweet or semisweet chocolate, finely chopped (the bittersweet Pound Plus bar from Trader Joe's is fine)
-* `1/2 tsp` vanilla extract, or 1/2 a vanilla bean. If using a vanilla beam split and scrape out the seeds with a knife.
+* `1/2 tsp` vanilla extract, or `1/2` vanilla bean, split lengthwise with the seeds scraped out with a knife
 
 ### Directions
 

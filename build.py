@@ -8,6 +8,7 @@ import json
 import os
 import shutil
 import subprocess
+import sys
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -20,6 +21,7 @@ import yaml
 
 from scripts.add_metadata import photo_path, resize_photo, write_metadata
 from scripts.filter_index import homepage
+from scripts.seo import recipe_head
 
 SITE = Path("_site")
 TEMP = Path("_temp")
@@ -29,6 +31,8 @@ EMPTY = TEMPLATES / "technical/empty.md"
 CONFIG = Path("config.yaml")
 FEATURED = Path("featured.yaml")
 METADATA = Path("scripts/add_metadata.py")
+SEO = Path("scripts/seo.py")
+REDIRECTS = Path("redirects.yaml")
 WORKERS = min(12, (os.cpu_count() or 4) * 2)
 # Keep the large recipe body out of Pandoc's listing pages. Search still gets
 # the complete metadata. These are the fields used by recipe_list_item.partial.
@@ -52,8 +56,12 @@ def slug(category):
     return category.lower().replace(" ", "_").replace("/", "_")
 
 
-def pandoc(source, target, template, metadata, **values):
+def pandoc(source, target, template, metadata, head=None, **values):
     command = ["pandoc", str(source), "-t", "html", "--template", str(template)]
+    if head:
+        header = target.with_name(f".{target.name}.{os.getpid()}.head.html")
+        header.write_text(head(), encoding="utf-8")
+        command.extend(["--include-in-header", str(header)])
     for path in metadata:
         command.extend(["--metadata-file", str(path)])
     for key, value in values.items():
@@ -64,6 +72,8 @@ def pandoc(source, target, template, metadata, **values):
         temporary.replace(target)
     finally:
         temporary.unlink(missing_ok=True)
+        if head:
+            header.unlink(missing_ok=True)
 
 
 class Build:
@@ -144,7 +154,7 @@ class Build:
         if self.stale(target, [source, METADATA]):
             resize_photo(source, target)
 
-    def html(self, name, template_name, source=EMPTY, data=None, **values):
+    def html(self, name, template_name, source=EMPTY, data=None, head=None, **values):
         target = SITE / f"{name}.html"
         if self.page is not None and self.page != target.name:
             if str(target) in self.previous:
@@ -153,10 +163,12 @@ class Build:
         template = TEMPLATES / template_name
         metadata = [CONFIG] + ([data] if data else [])
         deps = [source, template, *metadata, *self.partials]
+        if head:
+            deps.append(SEO)
         if "search" in values:
             deps.append(self.card)
         if self.stale(target, deps):
-            self.pages.append(partial(pandoc, source, target, template, metadata, **values))
+            self.pages.append(partial(pandoc, source, target, template, metadata, head, **values))
 
     def listings(self, recipes, categories):
         featured = (yaml.safe_load(FEATURED.read_text()) or {}) if FEATURED.exists() else {}
@@ -176,7 +188,22 @@ class Build:
         self.listing("index_all", "index.template.all.html", index)
         self.listing("index", "index.template.html", homepage(index, featured.get("homepage", []), 28))
         self.html("about", "about.template.html", title="dummy")
+        self.html("404", "404.template.html", title="dummy")
+        self.redirects()
         self.json(SITE / "search.json", recipes)
+
+    def redirects(self):
+        """Stub pages for recipes that were renamed or removed, listed in redirects.yaml."""
+        for old, new in sorted((yaml.safe_load(REDIRECTS.read_text()) or {}).items()) if REDIRECTS.exists() else []:
+            target = SITE / f"{old}.html"
+            stub = (f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8">'
+                    f'<title>Moved - Table M</title><meta name="robots" content="noindex">'
+                    f'<link rel="canonical" href="https://muschenetz.com/{new}.html">'
+                    f'<meta http-equiv="refresh" content="0; url={new}.html"></head>'
+                    f'<body><p>This recipe moved to <a href="{new}.html">{new}.html</a>.</p></body></html>\n')
+            self.outputs[str(target)] = hashlib.sha256(stub.encode()).hexdigest()
+            if self.outputs[str(target)] != self.previous.get(str(target)) or not target.exists():
+                write_if_changed(target, stub)
 
     def json(self, target, data):
         text = json.dumps(data, ensure_ascii=False, indent=2)
@@ -204,8 +231,9 @@ class Build:
                 category = recipe.get("category") or config["strings"]["uncategorized_label"]
                 card = {key: recipe[key] for key in CARD_FIELDS if key in recipe}
                 categories.setdefault(category, {})[source.stem] = card
-                self.html(source.stem, "recipe.template.html", source, TEMP / source.with_suffix(".yml").name,
-                          basename=source.stem, category_faux_urlencoded=slug(category), updatedtime=recipe["updated"])
+                fields = TEMP / source.with_suffix(".yml").name
+                self.html(source.stem, "recipe.template.html", source, fields,
+                          head=partial(recipe_head, fields, source.stem, source), basename=source.stem, category_faux_urlencoded=slug(category), updatedtime=recipe["updated"])
             self.listings(recipes, categories)
             jobs = [pool.submit(render) for render in self.pages]
             for job in jobs:

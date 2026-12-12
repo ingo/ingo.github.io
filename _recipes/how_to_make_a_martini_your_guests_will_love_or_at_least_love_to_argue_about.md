@@ -6,13 +6,15 @@ description: A guide on how to make the perfect martini, with variations to suit
 image: how_to_make_a_martini_your_guests_will_love_or_at_least_love_to_argue_about.jpg
 image_attribution: Laura Chase de Formigny
 image_source: The Washington Post
-size: Varies
+size: One 750 ml bottle, about 8 martinis
 source: https://www.washingtonpost.com/recipes/martini/16039/
-time: Varies
+time: 5 minutes, plus at least 90 minutes in the freezer
 title: How to make a martini your guests will love
 ---
 
 The martini is a classic cocktail that has sparked many debates over the years. From the gin vs. vodka argument to the shaken vs stirred controversy, everyone seems to have their own opinion on how to make the perfect martini. This guide will help you navigate these debates and make a martini that your guests will love — or at least love to argue about.
+
+You'll need a 750-milliliter bottle, a funnel, and room in the freezer.
 
 ### Ingredients
 

@@ -1,7 +1,7 @@
 ---
 category: Entrees
 difficulty: medium
-image: grilled_lemon_chicken.png
+image: grilled_lemon_chicken.jpg
 description: This recipe, perfect for a casual outdoor gathering, focuses on the simple yet flavorful combination of chicken parts, herbs, and lemon. 
 image_prompt: A photojournalistic image of a rustic outdoor grilling scene, with chicken
   parts sizzling over charcoal. The chicken, coated in a lemon and herb sauce, is

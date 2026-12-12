@@ -3,9 +3,9 @@ author: The Fresh Loaf
 category: Breads
 description: A fluffy and wonderful 100% sourdough bread with no commercial yeast.
 image: sourdough_potato_bread.jpg
-size: 8 servings
+size: 2 loaves (serves 8)
 source: http://www.grouprecipes.com/52698/my-sourdough-potato-bread.html
-time: 45 minutes
+time: 45 minutes, plus several hours of rising (overnight sponge)
 title: Sourdough Potato Bread
 ---
 
@@ -13,15 +13,15 @@ This bread has a creamy white moist interior and excellent taste and texture and
 
 ### Ingredients
 
-* `1 cup` sourdough starter- left out at room temp and bubbly
-* `1 1/2 cups` warm water
-* `2 cups` bread flour
-* `1 cup` plain prepared mashed potatoes
-* `3/4 cup` warm water
+* `1 cup` sourdough starter- left out at room temp and bubbly (sponge)
+* `1 1/2 cups` warm water (sponge)
+* `2 cups` bread flour (sponge)
+* `1 cup` plain prepared mashed potatoes (sponge)
+* `3/4 cup` warm water (dough)
 * `2 teaspoons` salt (could use a little more)
 * `1/3 cup` oil or melted margarine or butter
 * `1/3 cup` sugar
-* `6 1/2 to 7 cups` bread flour
+* `6 1/2 to 7 cups` bread flour (dough)
 
 ### Directions
 
@@ -34,7 +34,7 @@ This bread has a creamy white moist interior and excellent taste and texture and
 7. When doubled, lightly punch down the dough and divide it into two equal portions.
 8. Shape the dough and place into oiled bread pans. Cover and let the dough rise in the pans until doubled or well above the rim of the pans. This will take hours.
 9. Bake in a 375 F degree oven until golden and tested done about 45 minutes or more.
-10. When done carefully remove form the pans and let cool completely on a cooling rack.
+10. When done carefully remove from the pans and let cool completely on a cooling rack.
 11. Bread freezes well.
 
 ### Notes

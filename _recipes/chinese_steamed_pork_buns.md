@@ -3,7 +3,7 @@ author: Nagi
 category: Entrees
 description: Pillowy soft steamed buns filled with a sweet, savoury saucy pork filling.
   Homemade Chinese Pork Buns are truly just like what you get at dim sum / yum cha!
-image: chinese_steamed_pork_buns.png
+image: chinese_steamed_pork_buns.jpg
 image_prompt: A food photojournalism-style image of freshly made Chinese Steamed Pork
   Buns in a bamboo steamer, capturing the authenticity of Chinese cuisine. The buns,
   filled with sweet and savory pork, are showcased in their traditional cooking method,

@@ -2,7 +2,7 @@
 title: Roasted Chicken with Clementines & Arak
 category: Entrees
 description: An Ottolenghi favourite, this roasted chicken dish combines intense flavours resulting in a sweetly comforting dish.
-image: roasted_chicken_with_clementines_arak.png
+image: roasted_chicken_with_clementines_arak.jpg
 author: Ottolenghi
 source: https://ottolenghi.co.uk/pages/recipes roasted-chicken-clementines-arak
 difficulty: medium

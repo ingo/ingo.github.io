@@ -11,6 +11,9 @@ title: Turmeric Rice
 ---
 
 This Turmeric Rice recipe was inspired by the delicious food from a local Mediterranean restaurant. After having a baby and spending a week in the hospital, the author's brother brought them some "real food" from this restaurant. The turmeric rice was so good that they decided to recreate it at home.
+
+You’ll need a medium saucepan with a tight-fitting lid.
+
 ### Ingredients
 
 * `1 tbsp` butter
@@ -30,7 +33,7 @@ This Turmeric Rice recipe was inspired by the delicious food from a local Medite
 2. In a medium saucepan over medium heat, add olive oil and butter.
 3. When butter is melted, add onion and garlic, saute until softened.
 4. Add rice and turmeric. Stir until combined. Add chicken broth and bay leaf, cover pan. Increase heat and bring to a boil.
-5. Reduce heat, allow to simmer 15-20 minutes, or until liquid is absorbed. Remove from heat and allow to sit for 5 minutes. Remove bay leaf, fluff with a fork and serve.
+5. Reduce heat, allow to simmer 15-20 minutes, or until liquid is absorbed. Remove from heat and allow to sit for 5 minutes. Remove bay leaf, fluff with a fork, season with salt and pepper to taste, and serve.
 
 ### Notes
 

@@ -12,7 +12,7 @@ time: About 45 minutes
 title: "Cheater’s Pickles"
 ---
 
-These quick refrigerator pickles allow you to enjoy crunchy pickled vegetables in under 30 minutes. Raw vegetables are tossed with vinegar, sugar, and fragrant spices, then shocked in an ice bath to quick-pickle them. The end result lands somewhere between a fresh salad and a fully pickled pickle. A perfect way to use up garden vegetables. Fresh herbs other than dill, like basil or a bit of mint or chive, can be used. A few slivers of sweet onion are nice, too.
+These quick refrigerator pickles allow you to enjoy crunchy pickled vegetables in under an hour. Raw vegetables are tossed with vinegar, sugar, and fragrant spices, then shocked in an ice bath to quick-pickle them. The end result lands somewhere between a fresh salad and a fully pickled pickle. A perfect way to use up garden vegetables. Fresh herbs other than dill, like basil or a bit of mint or chive, can be used. A few slivers of sweet onion are nice, too.
 
 ### Ingredients
 
