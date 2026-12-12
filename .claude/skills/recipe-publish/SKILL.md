@@ -12,7 +12,7 @@ Run `tm` from the `table-m-polls` checkout (`node bin/tm.mjs ...`).
 
 ## Steps
 
-1. **Fetch** the stored recipe (`node bin/tm.mjs show <id>`, or open `/r/<id>`): title, ingredients, steps, notes,
+1. **Fetch** the stored recipe (open `/r/<id>` in the browser, or read it from `node bin/tm.mjs list`; there is no `tm show`): title, ingredients, steps, notes,
    times tried, the cook's own notes from cooking it.
 2. **Rewrite the steps** into a file `steps.txt` (one step per line), in a plain, spoken voice:
    - Keep every fact: temperatures, times, quantities, doneness cues, order of operations, safety points.
