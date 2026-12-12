@@ -1932,6 +1932,13 @@ div.recipe-card .recipe-card__ingredients ul li {
   display: none;
 }
 
+.equipment-note {
+  padding: .5em .9em;
+  border-left: 3px solid #667891;
+  background: rgba(102, 120, 145, .1);
+  font-size: .95em;
+}
+
 @media screen {
   .guide-on .guide-key {
     display: block;
