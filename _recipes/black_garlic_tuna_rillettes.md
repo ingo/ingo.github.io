@@ -3,7 +3,7 @@ category: Appetizers
 description: A silky, savory spread inspired by sous-vide tuna confit, with the sweet
   depth of black garlic and a subtle sesame finish.
 difficulty: medium
-image: black_garlic_tuna_rillettes.png
+image: black_garlic_tuna_rillettes.jpg
 image_prompt: A food photojournalism-style image of a bowl of Black Garlic Tuna Rillettes,
   freshly mixed and served on a rustic wooden table. The tuna is flaked into small
   chunks, not a paste, and is mixed with sesame oil, lemon juice, and sliced green

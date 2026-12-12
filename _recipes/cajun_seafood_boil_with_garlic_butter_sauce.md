@@ -5,7 +5,7 @@ description: A hearty and flavorful seafood boil loaded with shrimp, crab, andou
   sausage, potatoes, eggs, and corn on the cob, all smothered in an epic garlic butter
   sauce.
 difficulty: medium
-image: cajun_seafood_boil_with_garlic_butter_sauce.png
+image: cajun_seafood_boil_with_garlic_butter_sauce.jpg
 image_prompt: A food photojournalism-style image of a Cajun seafood boil spread out
   on a large table. The table is covered with newspaper and the seafood, potatoes,
   corn, and hard-boiled eggs are scattered across it, smothered in a rich, golden

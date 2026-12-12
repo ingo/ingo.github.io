@@ -6,7 +6,7 @@ description: A creamy, homemade macaroni and cheese with fewer ingredients than 
   boxed version, ready in no time.
 difficulty: easy
 favorite: null
-image: 3_ingredient_stovetop_mac_and_cheese.png
+image: 3_ingredient_stovetop_mac_and_cheese.jpg
 image_attribution: null
 image_prompt: A photojournalistic image of a homely kitchen scene where a pot of elbow
   macaroni is boiling on the stove. The steam rises in the warm, natural light filtering

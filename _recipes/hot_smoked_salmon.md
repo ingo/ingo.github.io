@@ -3,7 +3,7 @@ author: Unknown
 category: Entrees
 description: This recipe produces beautifully flaky, succulent hot-smoked salmon with
   a lovely hint of wood smoke flavor.
-image: hot_smoked_salmon.png
+image: hot_smoked_salmon.jpg
 size: Varies with fillet size
 time: About 2 days (3 hours brining, 24-36 hours drying, 2-3 hours smoking)
 title: Hot Smoked Salmon

@@ -4,7 +4,7 @@ category: Entrees
 description: A delightful recipe for grilled oysters topped with a tangy horseradish-shallot
   butter.
 difficulty: medium
-image: grilled_oysters_with_horseradish_shallot_butter.png
+image: grilled_oysters_with_horseradish_shallot_butter.jpg
 image_prompt: A food photojournalism-style image of freshly grilled oysters, topped
   with a dollop of horseradish-shallot butter, served on a rustic wooden platter.
   The oysters are nestled in their shells, steam rising from the melted butter. A

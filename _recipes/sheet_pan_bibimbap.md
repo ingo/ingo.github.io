@@ -3,7 +3,7 @@ title: Sheet-Pan Bibimbap
 source: https://cooking.nytimes.com/recipes/1022131-sheet-pan-bibimbap
 author: Eric Kim
 description: A fun and convenient way to prepare Bibimbap, the popular Korean mixed rice dish, using a sheet pan for roasting vegetables and oven-frying eggs.
-image: sheet_pan_bibimbap.png
+image: sheet_pan_bibimbap.jpg
 image_attribution: Linda Xiao
 image_source: Judy Kim
 size: 4 servings

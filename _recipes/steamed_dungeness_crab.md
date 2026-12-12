@@ -3,7 +3,7 @@ category: Entrees
 description: A simple and delicious recipe for steaming Dungeness crabs, ensuring
   they are cooked perfectly every time.
 difficulty: medium
-image: steamed_dungeness_crab.png
+image: steamed_dungeness_crab.jpg
 image_prompt: "A casually composed food photograph of a freshly steamed Dungeness\
   \ crab, its shell a vibrant orange. The crab rests on a rustic wooden surface, with\
   \ a steaming pot, tongs, and an ice bath visible in the background. Natural daylight\
