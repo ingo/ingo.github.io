@@ -14,6 +14,8 @@ title: Sourdough Bread (Simple)
 
 Sourdough bread is made using a sourdough starter, which is a mixture of flour and water that captures wild yeast and beneficial bacteria from the environment. This natural fermentation process gives sourdough its distinct tangy flavor and chewy texture.
 
+You’ll need a kitchen scale, a Dutch oven with lid, a 500 g oval banneton, parchment paper, a bench scraper, and a lame or sharp knife.
+
 ### Ingredients
 
 * `500g` type 85 malted flour
@@ -22,6 +24,7 @@ Sourdough bread is made using a sourdough starter, which is a mixture of flour a
 * `560g` type 85 malted flour
 * `350g` water
 * `80g` white starter @ 100% hydration
+* `10g` kosher salt (the source uses 10 g for 450 g of flour)
 
 ### Directions
 
@@ -32,13 +35,13 @@ Sourdough bread is made using a sourdough starter, which is a mixture of flour a
 #### Day 2: Preparing the Dough
 
 1. Mix flour and water; rest for 1 hour at room temperature (“autolyse”)
-2. Prepare the proofing area
+2. Prepare a warm proofing area (80–90°F)
 3. Stir in the starter and proof for 30 minutes
 4. Add salt, mix with your hands, and proof for 30 minutes
 5. Fold and proof for 30 minutes
 6. Fold and proof for 45 minutes
 7. Gently fold and proof for 1 hour 30 minutes
-8. Pre-shape the dough and rest for 30 minutes at room temperature
+8. Pre-shape the dough (it should be bubbly on top and wiggle when shaken; if not, proof a few more minutes) and rest for 30 minutes at room temperature
 9. Shape the dough, place it in the banneton, and rest for 30 minutes at room temperature
 10. Refrigerate overnight
 

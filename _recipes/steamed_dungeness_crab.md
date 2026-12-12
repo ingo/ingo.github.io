@@ -42,7 +42,6 @@ You’ll need a large pot with a tight-fitting lid and a steamer basket, tongs, 
 
 ### Notes
 * Dungeness crabs vary widely in density. Overcooking by even 2–3 minutes can dry out the leg meat. Steaming by weight preserves sweetness and tenderness.
-* Rule of thumb: ~7 minutes per pound, measured after the pot returns to a strong steam.
 * Steaming time by crab weight (Whole Crabs):
   <table>
     <tr><th>Weight</th><th>Steaming Time</th></tr>
