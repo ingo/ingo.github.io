@@ -21,10 +21,11 @@ The Paloma is a classic Mexican cocktail usually made with lime juice, tequila a
 * `1 measure` smoky mezcal
 * `1 measure` fresh grapefruit juice
 * `1 measure` Cocchi Americano
+* Ice
 
 ### Directions
 
-1. Combine all ingredients in a cocktail shaker.
+1. Combine all ingredients in a cocktail shaker with ice.
 2. Shake well and strain into a glass.
 3. Garnish with a slice of grapefruit or lime, if desired.
 4. Serve and enjoy.

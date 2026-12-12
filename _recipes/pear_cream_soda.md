@@ -11,7 +11,8 @@ We drank four liters of it in less than a week. The directions here are somewhat
 
 ### Ingredients
 
-* `4 lbs.` ripe pears
+* `4 lbs.` ripe pears, washed
+* `4 1/2 liters` good water (spring or filtered tap)
 * `1` vanilla bean
 * `1 2/3 c.` sugar
 * `1/8 tsp.` Cream of Tartar

@@ -16,8 +16,11 @@ Made with vodka, triple sec, cranberry juice and lime juice, it's tangy, sweet-t
 * `1/2 cup` triple sec
 * `1/2 cup` cranberry juice
 * `1/4 cup` lime juice
+* Ice
+* Lime wheels, for garnish
 
 ### Directions
 
-1. Mix all the ingredients in a shaker.
-2. Shake with ice and serve.
+1. Chill four martini glasses.
+2. Combine the vodka, triple sec, cranberry juice and lime juice in a shaker. Add ice and shake until the shaker is frosty (work in two batches if your shaker is small).
+3. Strain into the chilled glasses and garnish each with a lime wheel.

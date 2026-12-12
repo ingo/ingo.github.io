@@ -13,13 +13,16 @@ title: Ice-Cold Martinez
 
 This cocktail is a perfect blend of gin, sweet vermouth, Luxardo maraschino, Angostura bitters, and orange. It's a refreshing and balanced drink that's perfect for the early fall.
 
+You'll need a pitcher or bottle for batching, a large mixing glass, a strainer, and coupe glasses.
+
 ### Ingredients
 
 * `12 ounces` gin
 * `12 ounces` sweet vermouth
 * `2 ounces` Luxardo maraschino
 * `16 scant dashes` Angostura bitters
-* `1` orange
+* `1` orange, for twists
+* Ice
 
 ### Directions
 

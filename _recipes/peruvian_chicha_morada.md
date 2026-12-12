@@ -13,6 +13,8 @@ title: Peruvian Chicha Morada
 
 Its deep purple color comes from the corn. Lightly sweet and refreshing, with a touch of spice. Often served over ice with raw pineapple chunks. A tangy, invigorating drink.
 
+You'll need a large pot, a fine strainer, and a pitcher.
+
 ### Ingredients
 
 * `1 pound` dried Peruvian purple corn on the cob (approximately 4 medium-sized ears)
@@ -20,8 +22,8 @@ Its deep purple color comes from the corn. Lightly sweet and refreshing, with a 
 * `1 stick` cinnamon (about 4 to 5 inches long)
 * `6` whole cloves
 * `1/2 cup` white sugar
-* `3` green apples (or crisp pears; can use yellow apples or pears)
-* `4` key limes
+* `3` green apples (or crisp pears; can use yellow apples or pears), cut into small cubes right before serving
+* `4` key limes, juiced just before serving
 
 ### Directions
 

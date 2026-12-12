@@ -20,10 +20,11 @@ This cocktail was created by Ben Long at the John Dory Oyster Bar in Manhattan a
 * `0.75 oz` Honey Syrup
 * `2 dashes` Angostura Bitters
 * `1` 2 inch Grapefruit Twist
+* Ice
 
 ### Directions
 
-1. Add all ingredients to a shaker, shake and strain.
+1. Add all ingredients to a shaker with ice. Shake hard until the shaker is frosty, then strain.
 2. Garnish with the grapefruit twist.
 
 ### Notes

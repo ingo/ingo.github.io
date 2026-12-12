@@ -5,7 +5,7 @@ description: This recipe produces beautifully flaky, succulent hot-smoked salmon
   a lovely hint of wood smoke flavor.
 image: hot_smoked_salmon.png
 size: Varies with fillet size
-time: 4-5 hours
+time: About 2 days (3 hours brining, 24-36 hours drying, 2-3 hours smoking)
 title: Hot Smoked Salmon
 brine:
   note: "Gradient brine — the brine is much saltier than the target internal saltiness, and you stop the clock early. The cooking-log default below (5% salt + 5% sugar in water, 3 hours, 1″ fillet) lands at roughly 1.75% internal salt, which has consistently turned out well. Dial salt or time down for a milder cure; longer/saltier moves toward lox."
@@ -19,6 +19,8 @@ brine:
 ---
 
 Salmon fillets are cured in a brown sugar brine, then smoked over smoldering wood chips just until cooked through, without drying them out. The fish stays moist, with its natural oils and richness intensified by the smoke.
+
+You'll need a kitchen scale, a non-reactive container or zipper bag, a wire rack and sheet pan, tweezers or needle-nose pliers, a grill or smoker with wood chips, and an instant-read thermometer.
 
 ### Ingredients
 

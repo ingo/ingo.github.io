@@ -9,14 +9,19 @@ title: Margarita
 
 
 
+You'll need a blender.
+
 ### Ingredients
 
 * `1/2 cup` fresh lime juice
-* `1` juice from lemon
+* `1` lemon, juiced
 * `1 cup` triple sec
 * `1 cup` cheap, white tequila
 * `2 cups` ice
+* Kosher salt, for rimming
 
 ### Directions
 
-1. Blend. Pour into glasses rimmed with Kosher salt.
+1. Rim the glasses with kosher salt.
+2. Blend all of the ingredients until smooth and slushy.
+3. Pour into the rimmed glasses.

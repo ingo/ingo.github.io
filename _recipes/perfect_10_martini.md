@@ -11,10 +11,12 @@ The martini is one of the most famous and iconic cocktails in the world. Its pre
 
 ### Ingredients
 
-* `1 c.` Tanquery 10 Gin
+* `1 c.` Tanqueray 10 Gin
 * `1/2 c.` Grapefruit juice
 * `1/2 c.` Rose's Sweetened lime juice
+* Cracked ice
 
 ### Directions
 
-1. Shake all ingredients together in a cocktail shaker with cracked ice.
+1. Shake all ingredients together in a cocktail shaker with cracked ice until well chilled.
+2. Strain into chilled martini glasses.

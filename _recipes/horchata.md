@@ -12,10 +12,12 @@ vegan: null
 
 This version is lightly sweetened and perfect to accompany Mexican food on a hot day. This is our attempt to replicate the one from La Super-Rica Taqueria.
 
+Plan ahead: the rice soaks overnight, and the finished horchata is better after a second night in the refrigerator. You'll need a blender and cheesecloth.
+
 ### Ingredients
 
-* `1 c.` long grain rice
-* `4 c.` whole milk
+* `1 c.` long grain rice, soaked overnight (see step 1)
+* `4 c.` whole milk, divided (2 cups per blender batch)
 * `½ c.` sugar
 * `1 tsp.` vanilla extract or paste (you can buy the vanilla paste at Trader Joe's, or use the seeds of a vanilla bean and let the bean soak overnight)
 * `1` cinnamon stick, broken into large pieces (Mexican cinnamon, not Chinese--it's the brittle kind)

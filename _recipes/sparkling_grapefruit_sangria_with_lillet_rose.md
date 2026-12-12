@@ -11,13 +11,17 @@ title: "Sparkling Grapefruit Sangria With Lillet Rosé"
 
 Grapefruit adds crisp tartness, just right for a hot day. **Note:** To make simple syrup, combine `1 cup` water with `1 cup` sugar in a small saucepan and heat over medium heat, stirring constantly, until sugar is dissolved. Cool before using. Simple syrup will keep in a sealed container in the refrigerator for up to 5 days.
 
+You'll need a pitcher and a muddler.
+
 ### Ingredients
 
 * `15` fresh mint leaves
 * `1/4 cup` simple syrup (see note above)
-* `1 cup` fresh grapefruit juice, from about 2 Ruby Red grapefruits, plus `1/2` of one grapefruit, peel intact, cut into rough chunks
+* `1 cup` fresh grapefruit juice, from about 2 Ruby Red grapefruits
+* `1/2` of one Ruby Red grapefruit, peel intact, cut into rough chunks
 * `1 cup` Lillet Rosé
 * `1 bottle` Cava, chilled
+* Ice, for serving
 
 ### Directions
 

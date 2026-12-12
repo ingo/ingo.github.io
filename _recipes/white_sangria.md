@@ -9,18 +9,20 @@ title: White Sangria
 
 
 
+You'll need a large pitcher or bowl.
+
 ### Ingredients
 
 * `2 bottles` light white wine, on the sweet side (Pinot Grigio and a Moscato are what we last used)
 * `1/2 pkg` frozen mango chunks
-* `2` peaches (sliced)
-* `1` lime (very thinly sliced, with rind on)
-* `2` navel oranges (very thinly sliced--with rind on)
+* `2` peaches, sliced
+* `1` lime, very thinly sliced, rind on
+* `2` navel oranges, very thinly sliced, rind on
 * `1/2 cup` peach schnapps
 * `1/2 cup` brandy
 * `1/4 cup` sugar
-* ginger ale
-* ice
+* Ginger ale, to top
+* Ice, as needed
 
 ### Directions
 

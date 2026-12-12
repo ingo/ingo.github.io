@@ -23,6 +23,8 @@ title: Black Garlic Tuna Rillettes
 
 This recipe is a fusion of French and Japanese flavors, creating a unique appetizer that is sure to impress your guests. The savory spread is inspired by sous-vide tuna confit, with the sweet depth of black garlic and a subtle sesame finish. It's a perfect example of French rillettes meeting izakaya flavors.
 
+You'll need a sous vide circulator (or another way to hold a water bath at 121°F), a vacuum or zip-top bag, and two forks.
+
 ### Ingredients
 
 #### Black Garlic Marinade (Skip this if using pre-marinated black garlic tuna)
