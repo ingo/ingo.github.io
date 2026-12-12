@@ -1,4 +1,5 @@
 ---
+author: Bella Veitzman
 category: Beverages
 description: Kompote is a pleasant lightly-sweetened fruit drink, best served cool
   as a summertime refreshment.
@@ -16,6 +17,7 @@ In Russia, it's made with apples, pears, plums, and berries. Compared to juice, 
 * `About 3 quarts` water (enough to fill a 4-quart pot 3/4 full)
 * Fruit to taste. A sample ingredient list might be:
 * `4` apples
+* `2` pears
 * `4` plums (red or black preferred--they give better color)
 * `2` nectarines
 * `2` peaches

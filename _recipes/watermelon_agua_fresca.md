@@ -3,7 +3,8 @@ author: Ingo Muschenetz
 category: Beverages
 description: Watermelon is fun to eat, but even more fun to drink.
 image: watermelon_agua_fresca.jpg
-size: 2 cups
+size: About 2 quarts
+time: 20 minutes, plus chilling
 title: Watermelon Agua Fresca
 ---
 

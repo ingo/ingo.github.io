@@ -27,7 +27,7 @@ You'll need a pitcher or bottle for batching, a large mixing glass, a strainer, 
 ### Directions
 
 1. Mix all ingredients together the afternoon of your dinner party. Refrigerate.
-2. When guests arrive, pour the batched cocktail mixture over a large glass of ice. Stir well for 15 seconds, and strain into coupe glasses. Garnish each with an orange twist.
+2. When guests arrive, pour about 2 ounces of the batched cocktail mixture per drink over a large glass of ice. Stir well for 15 seconds, and strain into coupe glasses. Garnish each with an orange twist.
 
 ### Notes
 

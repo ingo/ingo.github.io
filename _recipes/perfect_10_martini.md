@@ -4,10 +4,11 @@ category: Beverages
 description: A great martini courtesy of Howard Tang, a friend of Jane's.
 image: perfect_10_martini.jpg
 size: 4 servings
+time: 5 minutes
 title: Perfect 10 Martini
 ---
 
-The martini is one of the most famous and iconic cocktails in the world. Its precise origin is a subject of debate, but it is believed to have evolved from a mix of ingredients that included gin and vermouth. Over the years, the classic martini has undergone variations, such as the addition of vodka, and a range of garnishes and flavors. 
+A gin martini made with Tanqueray 10, grapefruit juice and Rose's sweetened lime juice, from Howard Tang, a friend of Jane's. It's shaken with cracked ice and served in a chilled martini glass. You'll need a cocktail shaker and a strainer.
 
 ### Ingredients
 

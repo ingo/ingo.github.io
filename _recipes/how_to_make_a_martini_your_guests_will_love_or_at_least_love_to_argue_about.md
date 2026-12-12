@@ -6,7 +6,7 @@ description: A guide on how to make the perfect martini, with variations to suit
 image: how_to_make_a_martini_your_guests_will_love_or_at_least_love_to_argue_about.jpg
 image_attribution: Laura Chase de Formigny
 image_source: The Washington Post
-size: Varies
+size: One 750 ml bottle, about 8 martinis
 source: https://www.washingtonpost.com/recipes/martini/16039/
 time: 5 minutes, plus at least 90 minutes in the freezer
 title: How to make a martini your guests will love

@@ -5,6 +5,7 @@ description: A classic cosmo cocktail recipe contributed by Emily Lubien.
 favorite: "\u2713"
 image: cosmopolitan.jpg
 size: 4 servings
+time: 5 minutes
 title: Cosmopolitan
 ---
 

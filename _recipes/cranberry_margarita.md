@@ -3,6 +3,7 @@ category: Beverages
 description: Fantastic margarita recipe.
 image: cranberry_margarita.jpg
 size: 4 servings
+time: 5 minutes
 title: Cranberry Margarita
 ---
 

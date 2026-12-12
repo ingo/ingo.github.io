@@ -4,6 +4,7 @@ category: Beverages
 description: Emily Lubien's favorite margarita recipe. Nothing fancy, just good.
 image: margarita.jpg
 size: 4 servings
+time: 5 minutes
 title: Margarita
 ---
 

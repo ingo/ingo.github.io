@@ -12,14 +12,15 @@ The mixture of citrus and herbaceous agave flavors makes a nicely balanced drink
 
 ### Ingredients
 
-* `2 shots` tequila
+* `2 shots` tequila (about 3 oz)
 * `Juice of 1` cocktail grapefruit (approximately `¾ cup`)
 * `1 tsp` grenadine
 * `1 tsp` sugar
 * `2 tsp` cointreau
+* Ice
 
 ### Directions
 
-1. Combine all ingredients in a cocktail shaker.
-2. Shake well until all ingredients are well mixed.
-3. Pour into a glass and serve.
+1. Combine all ingredients in a cocktail shaker with ice.
+2. Shake well until the shaker is frosty.
+3. Strain into a glass and serve.

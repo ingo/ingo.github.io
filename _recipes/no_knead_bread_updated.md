@@ -6,7 +6,7 @@ image: no_knead_bread_updated.jpg
 image_attribution: Ryan Liebe for The New York Times
 original_title: Updated No-Knead Bread
 size: 1 loaf
-source: https://cooking.nytimes.com/recipes/1022147-updated-no-knead-breadundefined
+source: https://cooking.nytimes.com/recipes/1022147-updated-no-knead-bread
 time: "1 hour, plus 14 to 20 hours’ resting"
 title: No-Knead Bread (Updated)
 ---

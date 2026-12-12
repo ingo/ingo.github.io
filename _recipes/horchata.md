@@ -1,18 +1,20 @@
 ---
-author: Julia Child
+author: Ingo Muschenetz
 category: Beverages
 description: Horchata is a creamy, refreshing beverage originating in Latin America,
   made from soaked rice and spices like cinnamon and vanilla.
 image: horchata.jpg
 original_title: null
 size: 4 servings
+source: https://www.facebook.com/lasuperricataqueria
+time: Overnight
 title: Horchata
 vegan: null
 ---
 
 This version is lightly sweetened and perfect to accompany Mexican food on a hot day. This is our attempt to replicate the one from La Super-Rica Taqueria.
 
-Plan ahead: the rice soaks overnight, and the finished horchata is better after a second night in the refrigerator. You'll need a blender and cheesecloth.
+You'll need a blender and cheesecloth.
 
 ### Ingredients
 
