@@ -4,6 +4,7 @@
 <head>
     ${head.partial.html()}
     <script src="assets/title-wrap.js" defer></script>
+    <script src="assets/ingredient-guide.js" defer></script>
     <title>$title$$if(index_title)$ - $index_title$$endif$</title>
 </head>
 
@@ -134,9 +135,14 @@
                                                 </div>
                                                 $endif$
 
-                                                <div class="recipe-card__ingredients">
+                                                <div class="recipe-card__ingredients" id="ingredients">
                                                     <h$if(landscape)$3$else$4$endif$ class="recipe-card__heading">Ingredients</h$if(landscape)$3$else$4$endif$>
                                                     $if(ingredients)$
+                                                    <button type="button" class="prep-toggle" role="switch" aria-checked="false" hidden>Show prep guide</button>
+                                                    <div class="prep-key">
+                                                        <span class="ingredient-food">Bought</span>
+                                                        <span class="ingredient-prep">Ready</span>
+                                                    </div>
                                                     $for(ingredients)$
                                                     $if(it.title)$
                                                     <b class="sub-title">$it.title$</b>
@@ -144,7 +150,7 @@
                                                     $if(it.list)$
                                                     <ul>
                                                         $for(it.list)$
-                                                        <li>$it$</li>
+                                                        <li><label class="ingredient"><input type="checkbox"><span>$it$</span></label></li>
                                                         $endfor$
                                                     </ul>
                                                     <br/>
@@ -157,7 +163,7 @@
 
 
                                                 <p></p>
-                                                <div class="recipe-card__directions">
+                                                <div class="recipe-card__directions" id="directions">
                                                     <h3 class="recipe-card__heading">Directions</h3>
                                                     $if(directions)$
                                                     $for(directions)$

@@ -132,10 +132,15 @@ searchInput.addEventListener('keydown', e => {
         }
     }
     highlightSearchSelection();
+    if (e.key === "ArrowUp" || e.key === "ArrowDown") {
+        document.getElementById(`${searchSelection}`)?.scrollIntoView({block: "nearest"});
+    }
 })
 
 // allow, in conjunction with keyboard naviation (otherwise this would be a job for css), highlighting on mouseover
 searchOutput.addEventListener('mousemove', e => {
-    searchSelection = parseInt(e.target.closest("a.searchresult").id);
+    const result = e.target.closest("a.searchresult");
+    if (!result) return;
+    searchSelection = parseInt(result.id);
     highlightSearchSelection();
 });
