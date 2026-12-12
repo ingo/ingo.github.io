@@ -563,8 +563,8 @@ input[type="checkbox"] {
   left: 0;
   border: 1px solid rgba(0, 0, 0, 0.2);
   border-radius: 0;
-  width: 1.5rem !important;
-  height: 1.5rem !important;
+  width: 1.5rem;
+  height: 1.5rem;
   margin-right: 1rem;
   margin-bottom: 1rem;
   background-color: #FFFFFF;
@@ -1740,6 +1740,11 @@ a[rel='home'] {
     display: none;
   }
 
+  .nav__button,
+  .nav__spacer {
+    flex: 0 0 44px;
+  }
+
   .nav__button {
     position: relative;
     top: 0;
@@ -1748,12 +1753,9 @@ a[rel='home'] {
     display: flex;
     align-items: center;
     cursor: pointer;
-    justify-content: center;
+    justify-content: flex-start;
     height: 100%;
-    padding-left: 28px;
     min-height: 30px;
-    flex: 1;
-    max-width: 28px;
     margin: 0;
   }
 
@@ -1774,13 +1776,9 @@ a[rel='home'] {
   }
 
   .site-header {
-    position: fixed;
+    position: sticky;
     top: 0;
     z-index: 1000;
-    left: 0;
-    width: 100%;
-    padding-bottom: 0;
-    background: #F7F6F5;
     border-bottom: solid 1px rgba(0, 0, 0, 0.1);
   }
 
@@ -1912,7 +1910,7 @@ div.recipe-card .recipe-card__content p {
 div.recipe-card .recipe-card__ingredients {
   padding-bottom: var(--f30);
   padding-right: var(--f27);
-  font-size: var(--f39);
+  font-size: max(14px, var(--f39));
   flex: 1 1 33%;
   order: 1;
 }
@@ -1926,8 +1924,158 @@ div.recipe-card .recipe-card__ingredients ul li {
   list-style-type: none;
 }
 
-div.recipe-card .recipe-card__ingredients h3 {
-  font-size: 1.2em;
+.prep-key {
+  display: none;
+}
+
+@media screen {
+  .recipe-card__ingredients {
+    --buy-tint: #dcebf3;
+    --prep-tint: #f5e3ce;
+  }
+
+  .ingredient {
+    display: flex;
+    align-items: baseline;
+    gap: .55em;
+    padding: 3px 0;
+    margin: -3px 0;
+    cursor: pointer;
+  }
+
+  .ingredient input[type="checkbox"] {
+    appearance: none;
+    flex: none;
+    width: 13px;
+    height: 13px;
+    margin: 0;
+    top: 1px;
+    border: 1px solid rgba(56, 60, 80, .35);
+    border-radius: 50%;
+    color: #535e74;
+  }
+
+  .ingredient:hover input[type="checkbox"],
+  .ingredient input[type="checkbox"]:checked {
+    border-color: currentColor;
+  }
+
+  .ingredient input[type="checkbox"]:indeterminate,
+  .prep-key span:not(:last-of-type)::before {
+    border: 1px solid #667891;
+    background: radial-gradient(circle, #535e74 3px, transparent 3.5px);
+  }
+
+  .prep-toggle[aria-checked="true"] ~ ul .ingredient input:checked,
+  .prep-key span:last-of-type::before {
+    background: #535e74;
+    color: white;
+    border: 1px solid #535e74;
+  }
+
+  .ingredient input:checked::after,
+  .prep-key span:last-of-type::after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 7px;
+    height: 4px;
+    border: solid currentColor;
+    border-width: 0 0 1.5px 1.5px;
+    transform: rotate(-45deg);
+  }
+
+  .ingredient input:checked + span {
+    opacity: .75;
+    text-decoration: line-through;
+    text-decoration-color: rgba(56, 60, 80, .55);
+  }
+
+  .prep-toggle:not([hidden]) {
+    display: flex;
+    align-items: center;
+    gap: .6em;
+    margin: -.55em 0 .65em;
+    padding: .4em 0;
+    border: 0;
+    background: transparent;
+    color: #535e74;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+  }
+
+  .prep-toggle::before {
+    content: "";
+    width: 24px;
+    height: 14px;
+    border-radius: 14px;
+    background: radial-gradient(circle at 7px 50%, white 4.5px, transparent 5px) #a4a8b1;
+  }
+
+  .prep-toggle[aria-checked="true"]::before {
+    background-color: #535e74;
+    transform: rotate(180deg);
+  }
+
+  .ingredient input:focus-visible,
+  .prep-toggle:focus-visible {
+    outline: 2px solid #535e74;
+    outline-offset: 3px;
+  }
+
+  .prep-toggle[aria-checked="true"] ~ .prep-key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5em 1em;
+    margin: -.25em 0 1em;
+    font-size: 13px;
+  }
+
+  .prep-key span {
+    position: relative;
+    margin-left: 19px;
+  }
+
+  .prep-key span::before {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: -19px;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+  }
+
+  .prep-key span:last-of-type::after {
+    top: 7px;
+    left: -16px;
+    color: white;
+  }
+
+  .prep-toggle[aria-checked="true"] ~ * .ingredient-food {
+    background-color: var(--buy-tint);
+  }
+
+  .prep-toggle[aria-checked="true"] ~ * .ingredient-prep {
+    background-color: var(--prep-tint);
+    font-style: italic;
+  }
+
+  .ingredient input:indeterminate + span,
+  .ingredient input:checked + span {
+    --buy-tint: transparent;
+  }
+
+  .ingredient input:checked + span {
+    --prep-tint: transparent;
+  }
+
+  #ingredients,
+  #directions {
+    scroll-margin-top: 5rem;
+  }
 }
 
 div.recipe-card div.recipe-card__directions {
@@ -2046,6 +2194,8 @@ div.recipe-card .recipe-card__print[class] a:hover:after {
 }
 
 @media print {
+  .prep-toggle,
+  .ingredient input[type="checkbox"],
   div.recipe-card .recipe-card__print[class] {
     display: none;
   }
@@ -2096,6 +2246,10 @@ div.recipe-card .recipe-card__notes {
   div.recipe-card .recipe-card__ingredients,
   div.recipe-card .recipe-card__directions {
     flex-basis: 100%;
+  }
+
+  div.recipe-card .recipe-card__ingredients {
+    padding-right: 0;
   }
 }
 
@@ -2420,6 +2574,8 @@ body.nav--is-open {
   }
 
   .site {
+    /* Clip the off-canvas menu without trapping the sticky header. */
+    overflow: clip;
     background-color: inherit;
     border-width: 0 !important;
   }
@@ -2497,7 +2653,15 @@ body {
 
 @media not screen and (min-width: 62.5em) {
   .site-header.band {
-    background-color: inherit;
+    background-color: #F7F6F5;
+  }
+
+  .gutter-wide .layout__main {
+    padding-top: 2rem;
+  }
+
+  .layout__main > .section-title:first-child {
+    margin-top: 0;
   }
 }
 
@@ -2555,12 +2719,6 @@ body {
   font-weight: 600;
   letter-spacing: 0.083em;
   text-transform: uppercase;
-}
-
-@media not screen and (min-width: 62.5em) {
-  .site-content {
-    padding-top: 60px;
-  }
 }
 
 .recipe--portrait .recipe-photo {
@@ -2646,7 +2804,6 @@ input[type=text] {
   .nav__spacer[class] {
     position: relative;
     z-index: 10;
-    max-width: 30px;
     padding: 0;
   }
 }
@@ -2654,17 +2811,6 @@ input[type=text] {
 @media only screen and (min-width: 62.5em) {
   .nav__spacer {
     display: none;
-  }
-}
-
-@media not screen and (min-width: 62.5em) {
-  .nav__spacer {
-    flex: 1;
-    display: flex;
-    justify-content: center;
-    padding-top: 0;
-    padding-bottom: 0;
-    max-width: 50px;
   }
 }
 
@@ -2708,12 +2854,6 @@ input[type=text] {
 
 .recipe-card__notes {
   font-style: italic;
-}
-
-@media only screen and (max-width: 1024px) {
-  .search {
-    opacity: 50;
-  }
 }
 
 .search input {
@@ -2760,6 +2900,53 @@ input[type=text] {
 
 .search .results a.selected h3 {
   background-color: #EEEEEE;
+}
+
+@media screen and (width < 62.5em) {
+  /* Keep the menu, search, cards and recipe titles on the same edge. */
+  .site-header > .nav-gutter,
+  .gutter-wide {
+    padding-inline: var(--f19);
+  }
+
+  .about .site-header .container {
+    max-width: 720px;
+  }
+
+  .search {
+    margin: 0 var(--f19) 1rem;
+  }
+
+  .search input[type="text"] {
+    background-color: #fff;
+    border: 1px solid rgba(56, 60, 80, .22);
+    border-radius: 4px;
+    font-size: 16px;
+    padding: .55em .85em;
+  }
+
+  .search input[type="text"]:focus {
+    border-color: #60687e;
+  }
+
+  .search .results {
+    max-height: 50vh;
+    max-height: 50dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .search .results h3 {
+    margin: 0;
+    padding: .7em .85em;
+    background-color: transparent;
+    border-color: rgba(56, 60, 80, .14);
+    font-size: 1em;
+  }
+
+  .search .results a.selected h3 {
+    background-color: #E7F2F8;
+  }
 }
 
 .brine-comparison {
