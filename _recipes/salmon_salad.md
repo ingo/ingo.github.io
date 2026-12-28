@@ -13,14 +13,14 @@ Delightful spooned over sushi rice. A must-have accompaniment at any sushi dinne
 
 ### Ingredients
 
-* `1 lb` center-cut sushi-grade salmon
+* `1 lb` center-cut sushi-grade salmon, skin removed
 * `2 tbsp` tobiko
 * `2 tbsp` masago
 * `2 tbsp` mayonnaise (Kewpie brand preferred)
 * `1 tbsp` sesame oil
 * `1 tsp` Aleppo pepper flakes
 * `2` green onions
-* `to taste` sale
+* salt `to taste`
 
 ### Directions
 
