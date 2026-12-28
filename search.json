@@ -20827,14 +20827,14 @@
       {
         "title": "",
         "list": [
-          "<b>1 lb</b> center-cut sushi-grade salmon",
+          "<b>1 lb</b> center-cut sushi-grade salmon, skin removed",
           "<b>2 tbsp</b> tobiko",
           "<b>2 tbsp</b> masago",
           "<b>2 tbsp</b> mayonnaise (Kewpie brand preferred)",
           "<b>1 tbsp</b> sesame oil",
           "<b>1 tsp</b> Aleppo pepper flakes",
           "<b>2</b> green onions",
-          "<b>to taste</b> sale"
+          "salt <b>to taste</b>"
         ]
       }
     ],
@@ -20849,7 +20849,7 @@
     "htmlfile": "salmon_salad.html",
     "difficulty": "medium",
     "size": "Serves 4",
-    "updated": "2023-08-01",
+    "updated": "2026-12-28",
     "time": "15 mins"
   },
   {
