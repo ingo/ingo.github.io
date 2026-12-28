@@ -16,10 +16,14 @@ from PIL import Image
 
 def updated_date(source):
     if os.environ.get("GITHUB_ACTIONS") == "true":
-        return subprocess.check_output(
+        # Empty for a file git doesn't know (the tests build sample recipes in a temporary folder): use the file's own date.
+        committed = subprocess.run(
             ["git", "log", "-1", "--date=short", "--pretty=format:%cd", str(source)],
+            capture_output=True,
             text=True,
-        ).strip()
+        ).stdout.strip()
+        if committed:
+            return committed
     return datetime.fromtimestamp(source.stat().st_mtime, timezone.utc).date().isoformat()
 
 
